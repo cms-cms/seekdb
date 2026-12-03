@@ -1,0 +1,23 @@
+src/observer/vector_index/ob_ivf_async_task_executor.cpp
+  s_fa53ea079f3123::t_9fd4d8937bbc85 411-441,451-452,469
+src/observer/vector_index/ob_ivf_async_task_executor.h
+  s_fa53ea079f3123::t_41d1f03419733b 31,34
+src/observer/vector_index/ob_plugin_vector_index_scheduler.cpp
+  s_fa53ea079f3123::t_db96296abfd5d3 488-490,492-495
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "0757e0da60ee2752f4999d2a38423206bf01eb73",
+  "prompts": {},
+  "sessions": {
+    "s_fa53ea079f3123": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20771-0c72-7270-8c9b-f05d3eb07e79",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "文田 <wentian@U-QLPQTXHR-0107.local>"
+    }
+  }
+}
