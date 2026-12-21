@@ -1,0 +1,200 @@
+rust/parser/src/ast/node_kind.rs
+  s_11351a0f294d0e::t_611a7248ee5ad1 345
+tests/pgtest/cases/concurrency/r/drop_role_publish_owner_commit.result
+  s_11351a0f294d0e::t_611a7248ee5ad1 1-2
+tests/pgtest/cases/concurrency/t/role_rename_same_destination.test
+  s_11351a0f294d0e::t_611a7248ee5ad1 1-19
+rust/parser/src/ddl.rs
+  s_11351a0f294d0e::t_611a7248ee5ad1 2477-2484,2489-2492
+  s_11351a0f294d0e::t_a3bb223f81aa4e 2493
+tests/pgtest/cases/concurrency/t/drop_role_publish_owner_commit.test
+  s_11351a0f294d0e::t_611a7248ee5ad1 1-17
+rust/sql/src/session/ddl/block.rs
+  s_11351a0f294d0e::t_611a7248ee5ad1 407
+tests/pgtest/cases/concurrency/r/role_rename_wait_restore.result
+  s_11351a0f294d0e::t_611a7248ee5ad1 1-4
+rust/ddl/src/relation.rs
+  s_11351a0f294d0e::t_611a7248ee5ad1 34
+tests/pgtest/cases/concurrency/t/role_name_released_rr_rollback.test
+  s_11351a0f294d0e::t_611a7248ee5ad1 1-21
+tests/pgtest/cases/concurrency/t/drop_role_batch_rebind.test
+  s_11351a0f294d0e::t_611a7248ee5ad1 1-22
+tests/pgtest/cases/concurrency/t/role_rename_visibility.test
+  s_11351a0f294d0e::t_611a7248ee5ad1 1-23
+tests/pgtest/cases/ddl/r/role_lifecycle_aliases.result
+  s_11351a0f294d0e::t_611a7248ee5ad1 1-8
+rust/catalog-storage/src/lib.rs
+  s_11351a0f294d0e::t_611a7248ee5ad1 37,116-121,127-128
+rust/sql/src/session.rs
+  s_11351a0f294d0e::t_611a7248ee5ad1 57-59,351-377,382,441,477-479,533-534,769,771,811,813
+rust/transaction/src/txn/object_locks.rs
+  s_11351a0f294d0e::t_611a7248ee5ad1 36,56
+tests/pgtest/cases/concurrency/r/role_rename_wait_rollback.result
+  s_11351a0f294d0e::t_611a7248ee5ad1 1-4
+rust/sql/src/rows.rs
+  s_11351a0f294d0e::t_611a7248ee5ad1 101,136-147
+  s_11351a0f294d0e::t_2c115fcaa40b82 148-149
+rust/ddl/src/namespace.rs
+  s_11351a0f294d0e::t_611a7248ee5ad1 120-123,128,133-136,138,157,159,163,176,186,195,204,219,234
+rust/transaction/src/txn.rs
+  s_11351a0f294d0e::t_611a7248ee5ad1 4049-4053,4119
+tests/pgtest/cases/concurrency/t/drop_role_batch_rollback.test
+  s_11351a0f294d0e::t_611a7248ee5ad1 1-24
+tests/pgtest/cases/concurrency/r/role_independent_writes.result
+  s_11351a0f294d0e::t_611a7248ee5ad1 1-4
+rust/catalog/src/storage.rs
+  s_11351a0f294d0e::t_611a7248ee5ad1 293-294,298,303,309
+tests/pgtest/cases/concurrency/r/role_rename_repeatable_read.result
+  s_11351a0f294d0e::t_611a7248ee5ad1 1-8
+tests/pgtest/cases/ddl/t/role_rename_identity.test
+  s_11351a0f294d0e::t_611a7248ee5ad1 1-24
+tests/pgtest/cases/concurrency/t/drop_role_batch_missing.test
+  s_11351a0f294d0e::t_611a7248ee5ad1 1-22
+rust/variable-types/src/session.rs
+  s_11351a0f294d0e::t_611a7248ee5ad1 76-77,91,263-270,272-274,282-284
+rust/sql/src/ddl.rs
+  s_11351a0f294d0e::t_611a7248ee5ad1 198,201,274-277,299-306
+tests/pgtest/cases/ddl/r/role_rename_identity.result
+  s_11351a0f294d0e::t_611a7248ee5ad1 1-12
+tests/pgtest/cases/ddl/t/drop_role_spec_order.test
+  s_11351a0f294d0e::t_611a7248ee5ad1 1-25
+tests/pgtest/cases/concurrency/r/drop_role_batch_rollback.result
+  s_11351a0f294d0e::t_611a7248ee5ad1 1-4
+tests/pgtest/cases/ddl/t/role_lifecycle_permissions.test
+  s_11351a0f294d0e::t_611a7248ee5ad1 1-20
+tests/pgtest/cases/ddl/t/role_rename_protection.test
+  s_11351a0f294d0e::t_611a7248ee5ad1 1-30
+tests/pgtest/cases/concurrency/r/drop_role_publish_owner_rollback.result
+  s_11351a0f294d0e::t_611a7248ee5ad1 1-2
+tests/pgtest/cases/concurrency/r/role_rename_visibility.result
+  s_11351a0f294d0e::t_611a7248ee5ad1 1-8
+tests/pgtest/cases/concurrency/r/drop_role_refind_oid.result
+  s_11351a0f294d0e::t_611a7248ee5ad1 1-4
+rust/catalog/src/edit/role.rs
+  s_11351a0f294d0e::t_611a7248ee5ad1 58-80,82-94,119-121,125-163,170,191,202-208,216-222,228-229,231-234,236-240,243,245-254,286-291
+tests/pgtest/cases/concurrency/r/drop_role_batch_refind.result
+  s_11351a0f294d0e::t_611a7248ee5ad1 1-2
+tests/pgtest/cases/ddl/t/role_lifecycle_aliases.test
+  s_11351a0f294d0e::t_611a7248ee5ad1 1-18
+tests/pgtest/cases/concurrency/r/role_name_released_rr_commit.result
+  s_11351a0f294d0e::t_611a7248ee5ad1 1-3
+tests/pgtest/cases/concurrency/t/role_rename_repeatable_read.test
+  s_11351a0f294d0e::t_611a7248ee5ad1 1-19
+rust/engine/src/access.rs
+  s_11351a0f294d0e::t_611a7248ee5ad1 334
+tests/pgtest/cases/concurrency/t/drop_role_publish_owner_rollback.test
+  s_11351a0f294d0e::t_611a7248ee5ad1 1-17
+tests/pgtest/cases/concurrency/t/role_rename_wait_rollback.test
+  s_11351a0f294d0e::t_611a7248ee5ad1 1-23
+tests/pgtest/cases/concurrency/r/role_rename_rr_ddl.result
+  s_11351a0f294d0e::t_611a7248ee5ad1 1-2
+rust/sql/src/session/ddl.rs
+  s_11351a0f294d0e::t_611a7248ee5ad1 464-467
+rust/catalog/src/resolve/namespace.rs
+  s_11351a0f294d0e::t_611a7248ee5ad1 27,33-38,200
+tests/pgtest/cases/ddl/r/drop_role_spec_order.result
+  s_11351a0f294d0e::t_611a7248ee5ad1 1-2
+rust/sql/src/session/environment.rs
+  s_11351a0f294d0e::t_611a7248ee5ad1 20
+tests/pgtest/cases/concurrency/t/drop_role_owner_commit.test
+  s_11351a0f294d0e::t_611a7248ee5ad1 1-18
+rust/catalog/src/edit/acl.rs
+  s_11351a0f294d0e::t_611a7248ee5ad1 565
+rust/sql/src/session/ddl/partition.rs
+  s_11351a0f294d0e::t_611a7248ee5ad1 237
+tests/pgtest/cases/concurrency/r/drop_role_batch_rebind.result
+  s_11351a0f294d0e::t_611a7248ee5ad1 1-2
+tests/pgtest/cases/concurrency/t/drop_role_refind_oid.test
+  s_11351a0f294d0e::t_611a7248ee5ad1 1-23
+rust/sql/src/session/tests.rs
+  s_11351a0f294d0e::t_611a7248ee5ad1 1088-1359
+tests/pgtest/cases/concurrency/t/role_rename_wait_commit.test
+  s_11351a0f294d0e::t_611a7248ee5ad1 1-24
+tests/pgtest/cases/concurrency/t/role_independent_writes.test
+  s_11351a0f294d0e::t_611a7248ee5ad1 1-20
+tests/pgtest/cases/concurrency/r/drop_role_batch_missing.result
+  s_11351a0f294d0e::t_611a7248ee5ad1 1-3
+rust/engine/src/catalog.rs
+  s_11351a0f294d0e::t_611a7248ee5ad1 140-145,155-193,198,208-212,226-242,259-281
+tests/pgtest/cases/ddl/r/role_lifecycle_permissions.result
+  s_11351a0f294d0e::t_611a7248ee5ad1 1-5
+tests/pgtest/cases/ddl/r/role_rename_protection.result
+  s_11351a0f294d0e::t_611a7248ee5ad1 1-2
+rust/catalog/src/edit/membership.rs
+  s_11351a0f294d0e::t_611a7248ee5ad1 215-248,273-280,282,287,302-308,326-332,337,341,445-459
+rust/sql/src/diagnostic.rs
+  s_11351a0f294d0e::t_611a7248ee5ad1 282-286
+rust/sql/src/session/ddl/alter_table.rs
+  s_11351a0f294d0e::t_611a7248ee5ad1 34
+rust/catalog/src/edit/settings.rs
+  s_11351a0f294d0e::t_611a7248ee5ad1 34
+rust/sql/src/session/write.rs
+  s_11351a0f294d0e::t_611a7248ee5ad1 347
+tests/pgtest/cases/concurrency/t/drop_role_owner_rollback.test
+  s_11351a0f294d0e::t_611a7248ee5ad1 1-16
+tests/pgtest/cases/concurrency/t/role_name_released_rr_commit.test
+  s_11351a0f294d0e::t_611a7248ee5ad1 1-21
+tests/pgtest/cases/recovery/r/role_lifecycle_transaction.result
+  s_11351a0f294d0e::t_611a7248ee5ad1 1-9
+rust/parser/src/grammar.rs
+  s_11351a0f294d0e::t_611a7248ee5ad1 4286-4288,4298
+tests/pgtest/cases/concurrency/r/role_name_released_rr_rollback.result
+  s_11351a0f294d0e::t_611a7248ee5ad1 1-3
+tests/pgtest/cases/concurrency/r/drop_role_owner_commit.result
+  s_11351a0f294d0e::t_611a7248ee5ad1 1-2
+rust/catalog/src/bootstrap.rs
+  s_11351a0f294d0e::t_611a7248ee5ad1 138,773
+tests/pgtest/cases/concurrency/t/role_rename_wait_restore.test
+  s_11351a0f294d0e::t_611a7248ee5ad1 1-25
+tests/pgtest/cases/concurrency/t/role_rename_wait_reuse.test
+  s_11351a0f294d0e::t_611a7248ee5ad1 1-29
+rust/sql/src/session/point_reads.rs
+  s_11351a0f294d0e::t_611a7248ee5ad1 240
+tests/pgtest/cases/recovery/t/role_lifecycle_transaction.test
+  s_11351a0f294d0e::t_611a7248ee5ad1 1-19
+tests/pgtest/cases/concurrency/r/role_rename_same_destination.result
+  s_11351a0f294d0e::t_611a7248ee5ad1 1-3
+tests/pgtest/cases/concurrency/r/role_rename_wait_reuse.result
+  s_11351a0f294d0e::t_611a7248ee5ad1 1-8
+tests/pgtest/cases/concurrency/t/drop_role_batch_refind.test
+  s_11351a0f294d0e::t_611a7248ee5ad1 1-22
+tests/pgtest/cases/concurrency/t/role_rename_rr_ddl.test
+  s_11351a0f294d0e::t_611a7248ee5ad1 1-17
+rust/catalog/src/edit/ownership.rs
+  s_11351a0f294d0e::t_611a7248ee5ad1 96-98
+rust/catalog/src/settings.rs
+  s_11351a0f294d0e::t_611a7248ee5ad1 70-71
+tests/pgtest/cases/concurrency/r/role_rename_wait_commit.result
+  s_11351a0f294d0e::t_611a7248ee5ad1 1-4
+rust/sql-error/src/lib.rs
+  s_11351a0f294d0e::t_611a7248ee5ad1 142
+rust/sql/src/session/functions.rs
+  s_11351a0f294d0e::t_611a7248ee5ad1 264-266,289,348,538
+rust/catalog/src/storage/records.rs
+  s_11351a0f294d0e::t_611a7248ee5ad1 55,66
+rust/transaction/src/txn/statement.rs
+  s_11351a0f294d0e::t_611a7248ee5ad1 25-34,40-51
+tests/pgtest/cases/concurrency/r/drop_role_owner_rollback.result
+  s_11351a0f294d0e::t_611a7248ee5ad1 1-2
+rust/catalog/src/lib.rs
+  s_11351a0f294d0e::t_611a7248ee5ad1 340-353
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "cc31039db658b31545665bf647acfbfdc5469d49",
+  "prompts": {},
+  "sessions": {
+    "s_11351a0f294d0e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a263b7-c404-7532-98d2-145214bafaa2",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "文田 <wentian@U-QLPQTXHR-0107.local>"
+    }
+  },
+  "trace_turns": {
+    "t_611a7248ee5ad1": 72
+  }
+}
