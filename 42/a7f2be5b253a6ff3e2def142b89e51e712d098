@@ -1,0 +1,119 @@
+rust/catalog-storage/src/lib.rs
+  s_11351a0f294d0e::t_bc5c2e3fb41f4d 37
+rust/sql/src/session/ddl.rs
+  s_11351a0f294d0e::t_bc5c2e3fb41f4d 208-210
+tests/pgtest/cases/catalog/r/system_columns.result
+  s_11351a0f294d0e::t_bc5c2e3fb41f4d 99,101
+rust/sql/src/session/tests.rs
+  s_11351a0f294d0e::t_bc5c2e3fb41f4d 96-195
+rust/transaction/src/txn/object_locks.rs
+  s_11351a0f294d0e::t_bc5c2e3fb41f4d 36,56,275-295
+rust/catalog/src/descriptor.rs
+  s_11351a0f294d0e::t_bc5c2e3fb41f4d 39,42
+rust/catalog/src/resolve/metadata.rs
+  s_11351a0f294d0e::t_bc5c2e3fb41f4d 274
+rust/catalog/src/integrity.rs
+  s_11351a0f294d0e::t_bc5c2e3fb41f4d 29,33,38,45-46
+rust/catalog/src/races.rs
+  s_11351a0f294d0e::t_bc5c2e3fb41f4d 133,257,323
+rust/parser/src/ddl.rs
+  s_11351a0f294d0e::t_bc5c2e3fb41f4d 2438,2494
+rust/catalog/src/cache.rs
+  s_11351a0f294d0e::t_bc5c2e3fb41f4d 168,199,225
+rust/catalog/src/resolve/declaration/tests.rs
+  s_11351a0f294d0e::t_bc5c2e3fb41f4d 161
+rust/parser/src/grammar.rs
+  s_11351a0f294d0e::t_bc5c2e3fb41f4d 4272
+rust/catalog/src/records.rs
+  s_11351a0f294d0e::t_bc5c2e3fb41f4d 546
+rust/catalog/src/edit/database.rs
+  s_11351a0f294d0e::t_212d288129461b 30
+  s_11351a0f294d0e::t_bc5c2e3fb41f4d 28-29,31-47,49-57,61-69,74
+  s_c84c60aede5aa0::t_31a2d292f78d70 70-71,79
+tests/pgtest/cases/catalog/r/shared_catalog.result
+  s_11351a0f294d0e::t_bc5c2e3fb41f4d 3-9
+rust/sql/src/ddl.rs
+  s_11351a0f294d0e::t_bc5c2e3fb41f4d 277
+rust/catalog/src/bootstrap.rs
+  s_11351a0f294d0e::t_212d288129461b 33
+  s_11351a0f294d0e::t_bc5c2e3fb41f4d 130,134-136,139,289-290,298
+rust/engine/src/access.rs
+  s_11351a0f294d0e::t_bc5c2e3fb41f4d 334
+rust/catalog/src/edit/role.rs
+  s_11351a0f294d0e::t_bc5c2e3fb41f4d 48,60-70,92,115-117,159,161
+  s_11351a0f294d0e::t_083efa3facfaa9 160
+  s_11351a0f294d0e::t_40d36f4fd323be 162-164
+tests/pgtest/cases/concurrency/r/createdb_drop_replace.result
+  s_11351a0f294d0e::t_0f69cdae0d979b 1-2
+tests/pgtest/cases/concurrency/r/createdb_drop_rollback.result
+  s_11351a0f294d0e::t_1b233b1119b305 1-2
+tests/pgtest/cases/concurrency/r/createdb_duplicate_owner.result
+  s_11351a0f294d0e::t_cbec749ef82f0d 1-2
+tests/pgtest/cases/concurrency/r/createdb_grant_pending.result
+  s_11351a0f294d0e::t_091d9f9309a4dd 1-2
+tests/pgtest/cases/concurrency/r/createdb_owner_dependency.result
+  s_11351a0f294d0e::t_3241b6d96c6259 1-4
+tests/pgtest/cases/concurrency/r/createdb_revoke_commit.result
+  s_11351a0f294d0e::t_866576980e3eee 1-2
+tests/pgtest/cases/concurrency/t/createdb_drop_replace.test
+  s_11351a0f294d0e::t_a130adb8a1b90d 1-20
+tests/pgtest/cases/concurrency/t/createdb_drop_rollback.test
+  s_11351a0f294d0e::t_5ed5e0e6cfbcd7 1-19
+tests/pgtest/cases/concurrency/t/createdb_duplicate_owner.test
+  s_11351a0f294d0e::t_8ec679519def06 1-17
+tests/pgtest/cases/concurrency/t/createdb_grant_pending.test
+  s_11351a0f294d0e::t_a9b60a16f5a258 1-15
+tests/pgtest/cases/concurrency/t/createdb_owner_dependency.test
+  s_11351a0f294d0e::t_e22b1e3717fd28 1-17
+tests/pgtest/cases/concurrency/t/createdb_revoke_commit.test
+  s_11351a0f294d0e::t_b510f7007f47ae 1-19
+tests/pgtest/cases/ddl/r/role_createdb.result
+  s_c84c60aede5aa0::t_3792f5733b4359 1-8
+tests/pgtest/cases/ddl/t/role_createdb.test
+  s_c84c60aede5aa0::t_3aa02f20ca49aa 1-36
+tests/pgtest/cases/recovery/r/createdb_concurrent_restart.result
+  s_11351a0f294d0e::t_b0fe2f2645a40c 1-4
+tests/pgtest/cases/recovery/t/createdb_concurrent_restart.test
+  s_11351a0f294d0e::t_fac53407ca919d 1-23
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "42a7f2be5b253a6ff3e2def142b89e51e712d098",
+  "prompts": {},
+  "sessions": {
+    "s_11351a0f294d0e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a263b7-c404-7532-98d2-145214bafaa2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "文田 <wentian@U-QLPQTXHR-0107.local>"
+    },
+    "s_c84c60aede5aa0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27458-f994-7d51-8ccd-7fb54b48ad6e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "文田 <wentian@U-QLPQTXHR-0107.local>"
+    }
+  },
+  "trace_turns": {
+    "t_083efa3facfaa9": 25,
+    "t_210a2d2447d88d": 21,
+    "t_212d288129461b": 21,
+    "t_2aff1345f6d09e": 23,
+    "t_420ee793fcf599": 23,
+    "t_56547041432585": 23,
+    "t_82dfb064e58d4d": 25,
+    "t_8492c5122d8b76": 21,
+    "t_8d39f86d5a6f40": 25,
+    "t_94975ceae69bf8": 23,
+    "t_b8b40567234879": 21,
+    "t_bc5c2e3fb41f4d": 21,
+    "t_bc8e32db6cddee": 25,
+    "t_d2e9c52a9a1462": 21,
+    "t_e6836d0bfd4610": 21
+  }
+}
