@@ -1,0 +1,84 @@
+rust/transaction/src/txn.rs
+  s_11351a0f294d0e::t_9c59ed50a5ad16 4049-4053,4119
+tests/pgtest/cases/concurrency/t/drop_role_independent.test
+  s_11351a0f294d0e::t_9c59ed50a5ad16 1-17
+tests/pgtest/cases/concurrency/t/drop_role_owner_commit.test
+  s_11351a0f294d0e::t_9c59ed50a5ad16 1-18
+tests/pgtest/cases/concurrency/t/drop_role_wait_rollback.test
+  s_11351a0f294d0e::t_9c59ed50a5ad16 1-26
+tests/pgtest/cases/concurrency/r/drop_role_owner_commit.result
+  s_11351a0f294d0e::t_9c59ed50a5ad16 1-2
+tests/pgtest/cases/concurrency/t/drop_role_owner_rollback.test
+  s_11351a0f294d0e::t_9c59ed50a5ad16 1-16
+tests/pgtest/cases/concurrency/r/drop_role_independent.result
+  s_11351a0f294d0e::t_9c59ed50a5ad16 1-2
+tests/pgtest/cases/concurrency/r/drop_role_wait_commit.result
+  s_11351a0f294d0e::t_9c59ed50a5ad16 1-5
+tests/pgtest/cases/concurrency/t/drop_role_refind_oid.test
+  s_11351a0f294d0e::t_9c59ed50a5ad16 1-23
+tests/pgtest/cases/concurrency/r/drop_role_publish_owner_commit.result
+  s_11351a0f294d0e::t_9c59ed50a5ad16 1-2
+rust/catalog/src/edit/role.rs
+  s_11351a0f294d0e::t_9c59ed50a5ad16 58-80,187,210-211,214-224,281
+rust/catalog/src/settings.rs
+  s_11351a0f294d0e::t_9c59ed50a5ad16 70-71
+tests/pgtest/cases/concurrency/r/drop_role_owner_rollback.result
+  s_11351a0f294d0e::t_9c59ed50a5ad16 1-2
+tests/pgtest/cases/concurrency/t/drop_role_publish_owner_commit.test
+  s_11351a0f294d0e::t_9c59ed50a5ad16 1-17
+tests/pgtest/cases/concurrency/t/drop_role_publish_owner_rollback.test
+  s_11351a0f294d0e::t_9c59ed50a5ad16 1-17
+tests/pgtest/cases/concurrency/r/role_name_released_rr_rollback.result
+  s_11351a0f294d0e::t_9c59ed50a5ad16 1-3
+rust/catalog-storage/src/lib.rs
+  s_11351a0f294d0e::t_9c59ed50a5ad16 37
+tests/pgtest/cases/concurrency/r/drop_role_publish_owner_rollback.result
+  s_11351a0f294d0e::t_9c59ed50a5ad16 1-2
+tests/pgtest/cases/concurrency/t/drop_role_wait_commit.test
+  s_11351a0f294d0e::t_9c59ed50a5ad16 1-27
+tests/pgtest/cases/concurrency/r/drop_role_refind_oid.result
+  s_11351a0f294d0e::t_9c59ed50a5ad16 1-4
+rust/catalog/src/edit/ownership.rs
+  s_11351a0f294d0e::t_9c59ed50a5ad16 96-98
+rust/engine/src/access.rs
+  s_11351a0f294d0e::t_9c59ed50a5ad16 334
+tests/pgtest/cases/concurrency/t/role_name_released_rr_commit.test
+  s_11351a0f294d0e::t_9c59ed50a5ad16 1-21
+tests/pgtest/cases/concurrency/t/role_name_released_rr_rollback.test
+  s_11351a0f294d0e::t_9c59ed50a5ad16 1-21
+tests/pgtest/cases/concurrency/r/role_name_released_rr_commit.result
+  s_11351a0f294d0e::t_9c59ed50a5ad16 1-3
+rust/sql/src/session/tests.rs
+  s_11351a0f294d0e::t_9c59ed50a5ad16 1252-1304
+rust/transaction/src/txn/object_locks.rs
+  s_11351a0f294d0e::t_9c59ed50a5ad16 36,56
+rust/catalog/src/edit/acl.rs
+  s_11351a0f294d0e::t_9c59ed50a5ad16 565
+rust/catalog/src/edit/settings.rs
+  s_11351a0f294d0e::t_9c59ed50a5ad16 34
+rust/engine/src/catalog.rs
+  s_11351a0f294d0e::t_9c59ed50a5ad16 193,208-212,226-242
+tests/pgtest/cases/concurrency/r/drop_role_wait_rollback.result
+  s_11351a0f294d0e::t_9c59ed50a5ad16 1-3
+rust/catalog/src/edit/membership.rs
+  s_11351a0f294d0e::t_9c59ed50a5ad16 253,268-274,292-298,303,307
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "bbf9142b16e334e9e868c51bb97fcc056d1d6ced",
+  "prompts": {},
+  "sessions": {
+    "s_11351a0f294d0e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a263b7-c404-7532-98d2-145214bafaa2",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "文田 <wentian@U-QLPQTXHR-0107.local>"
+    }
+  },
+  "trace_turns": {
+    "t_9c59ed50a5ad16": 52
+  }
+}

@@ -1,0 +1,117 @@
+rust/ddl/src/namespace.rs
+  s_11351a0f294d0e::t_3697bdeec1c6fe 133-139,141-149,233-236
+  s_11351a0f294d0e::t_3d31b96b08df93 237-239,242
+rust/catalog/src/cache.rs
+  s_11351a0f294d0e::t_3697bdeec1c6fe 168
+tests/pgtest/cases/concurrency/t/database_owner_replaced.test
+  s_11351a0f294d0e::t_3697bdeec1c6fe 1-20
+tests/pgtest/cases/concurrency/t/database_reassign_rollback.test
+  s_11351a0f294d0e::t_3697bdeec1c6fe 1-21
+tests/pgtest/cases/concurrency/t/database_owner_commit.test
+  s_11351a0f294d0e::t_3697bdeec1c6fe 1-22
+tests/pgtest/cases/concurrency/r/database_reassign_rollback.result
+  s_11351a0f294d0e::t_3697bdeec1c6fe 1-4
+tests/pgtest/cases/ddl/r/createdb_explicit_owner.result
+  s_11351a0f294d0e::t_3697bdeec1c6fe 1-4
+tests/pgtest/cases/ddl/t/database_reassign_owned.test
+  s_11351a0f294d0e::t_3697bdeec1c6fe 1-35
+tests/pgtest/cases/concurrency/t/database_owner_vs_reassign.test
+  s_11351a0f294d0e::t_3697bdeec1c6fe 1-23
+rust/catalog/src/races.rs
+  s_11351a0f294d0e::t_3697bdeec1c6fe 133,257,323
+tests/pgtest/cases/recovery/r/database_owner_acl.result
+  s_11351a0f294d0e::t_3697bdeec1c6fe 1-6
+rust/catalog/src/edit/database.rs
+  s_11351a0f294d0e::t_bc5c2e3fb41f4d 35-36
+  s_11351a0f294d0e::t_3697bdeec1c6fe 29-34,37-50,54,60-101,111-119,124-132,137
+  s_11351a0f294d0e::t_bd4bfd9efde6fe 133,135-136,146
+tests/pgtest/cases/ddl/t/database_owner.test
+  s_11351a0f294d0e::t_3697bdeec1c6fe 1-40
+rust/catalog/src/lib.rs
+  s_11351a0f294d0e::t_3697bdeec1c6fe 334-337
+tests/pgtest/cases/concurrency/r/database_owner_replaced.result
+  s_11351a0f294d0e::t_3697bdeec1c6fe 1-2
+rust/catalog/src/resolve/declaration/tests.rs
+  s_11351a0f294d0e::t_3697bdeec1c6fe 161
+rust/catalog/src/edit/ownership.rs
+  s_11351a0f294d0e::t_3697bdeec1c6fe 164-166,169
+  s_11351a0f294d0e::t_bc5c2e3fb41f4d 155-156,167-168,170-171
+tests/pgtest/cases/concurrency/r/database_owner_vs_alter.result
+  s_11351a0f294d0e::t_3697bdeec1c6fe 1-2
+tests/pgtest/cases/ddl/t/createdb_explicit_owner.test
+  s_11351a0f294d0e::t_3697bdeec1c6fe 1-38
+tests/pgtest/cases/concurrency/t/database_owner_vs_grant.test
+  s_11351a0f294d0e::t_3697bdeec1c6fe 1-23
+tests/pgtest/cases/recovery/t/database_owner_acl.test
+  s_11351a0f294d0e::t_3697bdeec1c6fe 1-25
+rust/sql/src/ddl.rs
+  s_11351a0f294d0e::t_3697bdeec1c6fe 203,206,682-692,696,708
+rust/catalog/src/bootstrap.rs
+  s_11351a0f294d0e::t_3697bdeec1c6fe 290-292,294
+tests/pgtest/cases/concurrency/r/createdb_name_reserved.result
+  s_11351a0f294d0e::t_3697bdeec1c6fe 1-2
+rust/sql/src/diagnostic.rs
+  s_11351a0f294d0e::t_3697bdeec1c6fe 209
+tests/pgtest/cases/concurrency/t/createdb_name_reserved.test
+  s_11351a0f294d0e::t_3697bdeec1c6fe 1-24
+rust/catalog/src/edit/acl.rs
+  s_11351a0f294d0e::t_3697bdeec1c6fe 501-503
+tests/pgtest/cases/concurrency/r/createdb_owner_replaced.result
+  s_11351a0f294d0e::t_3697bdeec1c6fe 1-4
+tests/pgtest/cases/concurrency/r/database_owner_independent.result
+  s_11351a0f294d0e::t_3697bdeec1c6fe 1-3
+tests/pgtest/cases/concurrency/r/database_owner_vs_grant.result
+  s_11351a0f294d0e::t_3697bdeec1c6fe 1-2
+rust/sql/src/session/ddl.rs
+  s_11351a0f294d0e::t_3697bdeec1c6fe 489-494
+tests/pgtest/cases/concurrency/t/createdb_owner_replaced.test
+  s_11351a0f294d0e::t_3697bdeec1c6fe 1-25
+tests/pgtest/cases/concurrency/t/database_owner_vs_alter.test
+  s_11351a0f294d0e::t_3697bdeec1c6fe 1-23
+rust/engine/src/catalog.rs
+  s_11351a0f294d0e::t_94975ceae69bf8 150-178,245-265
+rust/sql/src/session/ddl/tests.rs
+  s_11351a0f294d0e::t_3697bdeec1c6fe 446-447
+tests/pgtest/cases/concurrency/r/database_owner_commit.result
+  s_11351a0f294d0e::t_3697bdeec1c6fe 1-4
+rust/parser/src/grammar.rs
+  s_11351a0f294d0e::t_3697bdeec1c6fe 2269-2275,3172-3179
+tests/pgtest/cases/concurrency/t/database_reassign_replaced.test
+  s_11351a0f294d0e::t_3697bdeec1c6fe 1-20
+tests/pgtest/cases/ddl/r/database_reassign_owned.result
+  s_11351a0f294d0e::t_3697bdeec1c6fe 1-12
+rust/sql/src/session/tests.rs
+  s_11351a0f294d0e::t_3697bdeec1c6fe 132,196-314
+  s_11351a0f294d0e::t_b0f6c5280b1717 315-316
+tests/pgtest/cases/concurrency/t/database_owner_independent.test
+  s_11351a0f294d0e::t_3697bdeec1c6fe 1-22
+rust/catalog-storage/src/lib.rs
+  s_11351a0f294d0e::t_94975ceae69bf8 115-121,127-128
+tests/pgtest/cases/concurrency/r/database_reassign_replaced.result
+  s_11351a0f294d0e::t_3697bdeec1c6fe 1-2
+tests/pgtest/cases/concurrency/r/database_owner_vs_reassign.result
+  s_11351a0f294d0e::t_3697bdeec1c6fe 1-2
+tests/pgtest/cases/ddl/r/database_owner.result
+  s_11351a0f294d0e::t_3697bdeec1c6fe 1-2
+rust/parser/src/ddl.rs
+  s_11351a0f294d0e::t_3697bdeec1c6fe 1607-1608,1638,1643
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "a19e133066ac863f1cb57e081b206da6ac18c036",
+  "prompts": {},
+  "sessions": {
+    "s_11351a0f294d0e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a263b7-c404-7532-98d2-145214bafaa2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "文田 <wentian@U-QLPQTXHR-0107.local>"
+    }
+  },
+  "trace_turns": {
+    "t_3697bdeec1c6fe": 32
+  }
+}
