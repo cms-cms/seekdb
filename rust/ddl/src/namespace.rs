@@ -143,7 +143,7 @@ impl<S: catalog_storage::SchemaChange> Ddl<'_, S> {
         &self, roles: &[&str], behavior: catalog::DropBehavior, path: catalog::SearchPath<'_>,
     ) -> error::Result<Vec<String>> {
         self.execute(|catalog| {
-            let roots = catalog.prepare_drop_owned(roles)?;
+            let roots = catalog.prepare_drop_owned(&self.storage, roles)?;
             // A CASCADE may remove a relation whose ACL was just rewritten.
             // Read the staged ACL and its dependencies in the same savepoint.
             self.with_catalog(|catalog| {
