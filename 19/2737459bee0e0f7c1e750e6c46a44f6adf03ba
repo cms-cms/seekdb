@@ -1,0 +1,89 @@
+tests/pgtest/cases/ddl/r/drop_role_spec_order.result
+  s_11351a0f294d0e::t_053d88f48ea873 1-2
+tests/pgtest/cases/concurrency/t/role_independent_writes.test
+  s_11351a0f294d0e::t_053d88f48ea873 1-20
+rust/sql/src/session.rs
+  s_11351a0f294d0e::t_053d88f48ea873 57-59,351-358,365,441,533-534,769,771,811,813
+rust/parser/src/ddl.rs
+  s_11351a0f294d0e::t_053d88f48ea873 2477-2484
+rust/parser/src/grammar.rs
+  s_11351a0f294d0e::t_053d88f48ea873 4298
+rust/catalog/src/storage/records.rs
+  s_11351a0f294d0e::t_053d88f48ea873 55,66
+tests/pgtest/cases/ddl/t/drop_role_spec_order.test
+  s_11351a0f294d0e::t_053d88f48ea873 1-25
+rust/catalog-storage/src/lib.rs
+  s_11351a0f294d0e::t_053d88f48ea873 115-120,126-127
+rust/sql/src/ddl.rs
+  s_11351a0f294d0e::t_053d88f48ea873 201,299-306
+rust/sql/src/rows.rs
+  s_11351a0f294d0e::t_053d88f48ea873 101,136-147
+  s_11351a0f294d0e::t_3b3b2df362fd9b 148-149
+rust/sql/src/session/ddl/block.rs
+  s_11351a0f294d0e::t_053d88f48ea873 407
+rust/catalog/src/resolve/namespace.rs
+  s_11351a0f294d0e::t_053d88f48ea873 27,33-38,200
+rust/sql/src/session/point_reads.rs
+  s_11351a0f294d0e::t_053d88f48ea873 240
+rust/sql/src/session/write.rs
+  s_11351a0f294d0e::t_053d88f48ea873 347
+tests/pgtest/cases/concurrency/t/role_rename_same_destination.test
+  s_11351a0f294d0e::t_053d88f48ea873 1-19
+tests/pgtest/cases/concurrency/r/role_rename_repeatable_read.result
+  s_11351a0f294d0e::t_053d88f48ea873 1-8
+rust/sql/src/session/ddl/alter_table.rs
+  s_11351a0f294d0e::t_053d88f48ea873 34
+rust/sql/src/session/ddl/partition.rs
+  s_11351a0f294d0e::t_053d88f48ea873 237
+rust/sql/src/diagnostic.rs
+  s_11351a0f294d0e::t_053d88f48ea873 286
+tests/pgtest/cases/concurrency/r/role_rename_same_destination.result
+  s_11351a0f294d0e::t_053d88f48ea873 1-3
+rust/engine/src/catalog.rs
+  s_11351a0f294d0e::t_053d88f48ea873 140-145,155-193,198,257-279
+tests/pgtest/cases/concurrency/t/role_rename_repeatable_read.test
+  s_11351a0f294d0e::t_053d88f48ea873 1-19
+rust/ddl/src/namespace.rs
+  s_11351a0f294d0e::t_053d88f48ea873 117-119,124,131
+tests/pgtest/cases/concurrency/r/role_independent_writes.result
+  s_11351a0f294d0e::t_053d88f48ea873 1-4
+rust/sql/src/session/tests.rs
+  s_11351a0f294d0e::t_053d88f48ea873 1191-1251
+tests/pgtest/cases/concurrency/r/role_rename_rr_ddl.result
+  s_11351a0f294d0e::t_053d88f48ea873 1-2
+rust/catalog/src/storage.rs
+  s_11351a0f294d0e::t_053d88f48ea873 293-294,298,303,309
+tests/pgtest/cases/concurrency/t/role_rename_rr_ddl.test
+  s_11351a0f294d0e::t_053d88f48ea873 1-17
+rust/sql/src/session/functions.rs
+  s_11351a0f294d0e::t_053d88f48ea873 264-266,289,348,538
+rust/catalog/src/lib.rs
+  s_11351a0f294d0e::t_053d88f48ea873 340-341
+rust/transaction/src/txn/statement.rs
+  s_11351a0f294d0e::t_053d88f48ea873 25-34,40-51
+rust/catalog/src/edit/role.rs
+  s_11351a0f294d0e::t_053d88f48ea873 86,110-112,115-121,131,152,165-166,187
+rust/sql/src/session/environment.rs
+  s_11351a0f294d0e::t_053d88f48ea873 20
+rust/catalog/src/bootstrap.rs
+  s_11351a0f294d0e::t_053d88f48ea873 138,773
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "192737459bee0e0f7c1e750e6c46a44f6adf03ba",
+  "prompts": {},
+  "sessions": {
+    "s_11351a0f294d0e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a263b7-c404-7532-98d2-145214bafaa2",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "文田 <wentian@U-QLPQTXHR-0107.local>"
+    }
+  },
+  "trace_turns": {
+    "t_053d88f48ea873": 50
+  }
+}
