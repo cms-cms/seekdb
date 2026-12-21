@@ -1,0 +1,36 @@
+tests/pgtest/cases/concurrency/t/drop_owned_selected_dependency.test
+  s_11351a0f294d0e::t_2e403fb50cdb2a 1-94
+rust/sql/src/session/ddl.rs
+  s_11351a0f294d0e::t_2e403fb50cdb2a 223-225,231
+rust/sql/src/session/tests.rs
+  s_11351a0f294d0e::t_2e403fb50cdb2a 1643-1672
+rust/catalog/src/edit/ownership.rs
+  s_11351a0f294d0e::t_2e403fb50cdb2a 105-110,112-122,125-128,132-157,160-161,163-171,173-177,179-194,197-206,208-216,218-222,225-226
+tests/pgtest/cases/concurrency/r/drop_owned_selected_dependency.result
+  s_11351a0f294d0e::t_2e403fb50cdb2a 1-9
+rust/ddl/src/namespace.rs
+  s_11351a0f294d0e::t_2e403fb50cdb2a 146
+tests/pgtest/cases/concurrency/r/drop_owned_role_scan_order.result
+  s_11351a0f294d0e::t_2e403fb50cdb2a 1-8
+tests/pgtest/cases/concurrency/t/drop_owned_role_scan_order.test
+  s_11351a0f294d0e::t_2e403fb50cdb2a 1-81
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "afab5af0b705262985f3cf56dbd82587d1fa2e79",
+  "prompts": {},
+  "sessions": {
+    "s_11351a0f294d0e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a263b7-c404-7532-98d2-145214bafaa2",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "文田 <wentian@U-QLPQTXHR-0107.local>"
+    }
+  },
+  "trace_turns": {
+    "t_2e403fb50cdb2a": 65
+  }
+}

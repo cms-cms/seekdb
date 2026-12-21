@@ -1,0 +1,55 @@
+rust/sql-types/src/postgres/acl.rs
+  s_11351a0f294d0e::t_61d75c2aed27fb 133,135-136
+rust/catalog/src/edit/acl/column.rs
+  s_11351a0f294d0e::t_61d75c2aed27fb 34,155-156,262,290,299,342
+  s_11351a0f294d0e::t_fe1df2b3070a8e 227,341
+rust/sql/src/rows/scan.rs
+  s_11351a0f294d0e::t_bfb7b9037565eb 160
+  s_11351a0f294d0e::t_3e2fb4efed0bc0 33,99-104,142-148,158-159,161-167,169,201,204,206,265,270,311,317-318,320,332,338
+  s_11351a0f294d0e::t_fe1df2b3070a8e 43-46,149-157,205,269,316
+rust/catalog/src/bootstrap/acl.rs
+  s_11351a0f294d0e::t_4965004987848f 59-103
+  s_11351a0f294d0e::t_5ff53e98ac31f0 1-58
+rust/catalog/src/edit/acl/defaults.rs
+  s_11351a0f294d0e::t_61d75c2aed27fb 82,175,179,233,237
+rust/catalog/src/bootstrap.rs
+  s_11351a0f294d0e::t_5ff53e98ac31f0 30,34-35,67-73,77,79-84,95-101
+rust/sql/src/session/copy.rs
+  s_11351a0f294d0e::t_fe1df2b3070a8e 265-267,269-271
+rust/catalog/src/edit/acl/scope.rs
+  s_11351a0f294d0e::t_61d75c2aed27fb 54,57
+rust/catalog/src/resolve/metadata.rs
+  s_11351a0f294d0e::t_61d75c2aed27fb 39-42,45,57
+rust/catalog/src/edit/acl.rs
+  s_11351a0f294d0e::t_61d75c2aed27fb 79-80,84,89-90,96-97,104-105,113-126,130-135,138,151-153,156,170-171,174,182,189,198-199,228-229,233,239,251,268-271,277-282,285-291,317-318,345,348,386,467,484,489-490,492,500,508-509,535-536,542,546,549,572
+  s_11351a0f294d0e::t_fe1df2b3070a8e 272-276,283-284
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "a36e97f731bc964db85d66d153290065e467580a",
+  "prompts": {},
+  "sessions": {
+    "s_11351a0f294d0e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a263b7-c404-7532-98d2-145214bafaa2",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "文田 <wentian@U-QLPQTXHR-0107.local>"
+    }
+  },
+  "trace_turns": {
+    "t_18b7fa4b35281d": 74,
+    "t_388dc1036b99bd": 74,
+    "t_3ca70a9ba08797": 74,
+    "t_3e2fb4efed0bc0": 75,
+    "t_4965004987848f": 75,
+    "t_5ff53e98ac31f0": 75,
+    "t_61d75c2aed27fb": 75,
+    "t_bfb7b9037565eb": 75,
+    "t_dcf93ef87ce239": 74,
+    "t_e9a4715d03166a": 75,
+    "t_fe1df2b3070a8e": 75
+  }
+}

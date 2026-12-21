@@ -1,0 +1,139 @@
+tests/pgtest/cases/concurrency/t/role_settings_distinct.test
+  s_11351a0f294d0e::t_c9acf252b48ee7 1-14
+rust/sql/src/session/tests.rs
+  s_11351a0f294d0e::t_c9acf252b48ee7 1433-1575
+tests/pgtest/cases/concurrency/r/role_grant_scope_initial.result
+  s_11351a0f294d0e::t_c9acf252b48ee7 1-4
+rust/catalog/src/edit/settings.rs
+  s_11351a0f294d0e::t_c9acf252b48ee7 52-62
+tests/pgtest/cases/concurrency/r/role_settings_key_insert.result
+  s_11351a0f294d0e::t_c9acf252b48ee7 1-4
+tests/pgtest/cases/concurrency/r/role_settings_key_update.result
+  s_11351a0f294d0e::t_c9acf252b48ee7 1-4
+tests/pgtest/cases/concurrency/t/role_grant_scope_initial.test
+  s_11351a0f294d0e::t_c9acf252b48ee7 1-20
+tests/pgtest/cases/concurrency/t/role_repeat_grant_independent.test
+  s_11351a0f294d0e::t_c9acf252b48ee7 1-27
+rust/ddl/src/lib.rs
+  s_11351a0f294d0e::t_c9acf252b48ee7 151-152
+rust/catalog/src/edit/membership.rs
+  s_11351a0f294d0e::t_c9acf252b48ee7 275-278,364,388,391,427-471,485-487,493-494,499-501,511-516
+tests/pgtest/cases/concurrency/r/role_settings_grant_independent.result
+  s_11351a0f294d0e::t_c9acf252b48ee7 1-2
+tests/pgtest/cases/concurrency/t/role_revoke_batch_reuse.test
+  s_11351a0f294d0e::t_c9acf252b48ee7 1-27
+tests/pgtest/cases/ddl/r/owned_concurrent.result
+  s_11351a0f294d0e::t_dd78b4c2f83bb8 1-2
+tests/pgtest/cases/concurrency/r/role_grant_batch_reuse.result
+  s_11351a0f294d0e::t_c9acf252b48ee7 1-4
+tests/pgtest/cases/concurrency/t/role_grant_scope_set.test
+  s_11351a0f294d0e::t_c9acf252b48ee7 1-20
+tests/pgtest/cases/concurrency/t/drop_role_member_rescan_rollback.test
+  s_11351a0f294d0e::t_c9acf252b48ee7 1-26
+tests/pgtest/cases/concurrency/t/role_revoke_batch_missing.test
+  s_11351a0f294d0e::t_c9acf252b48ee7 1-26
+tests/pgtest/cases/concurrency/r/drop_role_member_rescan_commit.result
+  s_11351a0f294d0e::t_c9acf252b48ee7 1-5
+tests/pgtest/cases/concurrency/r/role_grant_option_after_revoke.result
+  s_11351a0f294d0e::t_c9acf252b48ee7 1-2
+tests/pgtest/cases/concurrency/r/role_repeat_grant_independent.result
+  s_11351a0f294d0e::t_c9acf252b48ee7 1-6
+tests/pgtest/cases/concurrency/t/role_settings_grant_independent.test
+  s_11351a0f294d0e::t_c9acf252b48ee7 1-18
+tests/pgtest/cases/ddl/t/default_acl_concurrent.test
+  s_11351a0f294d0e::t_dd78b4c2f83bb8 3-5,9-10,13-15,20-21,24-26,31
+tests/pgtest/cases/concurrency/t/role_grant_batch_missing.test
+  s_11351a0f294d0e::t_c9acf252b48ee7 1-25
+tests/pgtest/cases/concurrency/t/role_settings_key_update.test
+  s_11351a0f294d0e::t_c9acf252b48ee7 1-18
+tests/pgtest/cases/concurrency/r/role_settings_distinct.result
+  s_11351a0f294d0e::t_c9acf252b48ee7 1-2
+tests/pgtest/cases/concurrency/r/role_default_acl_create_independent.result
+  s_11351a0f294d0e::t_c9acf252b48ee7 1-2
+tests/pgtest/cases/concurrency/r/role_grant_scope_set.result
+  s_11351a0f294d0e::t_c9acf252b48ee7 1-4
+tests/pgtest/cases/concurrency/r/role_grant_scope_inherit.result
+  s_11351a0f294d0e::t_c9acf252b48ee7 1-4
+tests/pgtest/cases/concurrency/r/role_grant_scope_duplicate.result
+  s_11351a0f294d0e::t_c9acf252b48ee7 1-6
+tests/pgtest/cases/concurrency/r/role_settings_owner_reuse.result
+  s_11351a0f294d0e::t_c9acf252b48ee7 1-2
+rust/catalog/src/edit/role.rs
+  s_11351a0f294d0e::t_c9acf252b48ee7 83,232-234,236-238
+tests/pgtest/cases/concurrency/t/drop_role_member_rescan_commit.test
+  s_11351a0f294d0e::t_c9acf252b48ee7 1-26
+tests/pgtest/cases/concurrency/r/role_revoke_batch_missing.result
+  s_11351a0f294d0e::t_c9acf252b48ee7 1-4
+tests/pgtest/cases/concurrency/r/role_default_acl_grant_independent.result
+  s_11351a0f294d0e::t_c9acf252b48ee7 1-2
+tests/pgtest/cases/concurrency/r/role_grant_batch_missing.result
+  s_11351a0f294d0e::t_c9acf252b48ee7 1-4
+tests/pgtest/cases/concurrency/t/role_grant_batch_reuse.test
+  s_11351a0f294d0e::t_c9acf252b48ee7 1-25
+tests/pgtest/cases/concurrency/t/role_grant_option_after_revoke.test
+  s_11351a0f294d0e::t_c9acf252b48ee7 1-17
+tests/pgtest/cases/ddl/r/default_acl_concurrent.result
+  s_11351a0f294d0e::t_dd78b4c2f83bb8 1-4
+tests/pgtest/cases/concurrency/r/role_grant_mixed_edges.result
+  s_11351a0f294d0e::t_c9acf252b48ee7 1-3
+tests/pgtest/cases/concurrency/t/role_default_acl_schema_independent.test
+  s_11351a0f294d0e::t_c9acf252b48ee7 1-19
+tests/pgtest/cases/concurrency/t/role_grant_scope_duplicate.test
+  s_11351a0f294d0e::t_c9acf252b48ee7 1-20
+tests/pgtest/cases/concurrency/r/role_settings_owner_independent.result
+  s_11351a0f294d0e::t_c9acf252b48ee7 1-2
+tests/pgtest/cases/concurrency/t/role_settings_owner_independent.test
+  s_11351a0f294d0e::t_c9acf252b48ee7 1-18
+tests/pgtest/cases/ddl/t/owned_concurrent.test
+  s_11351a0f294d0e::t_dd78b4c2f83bb8 4-7,15,18-19,27
+tests/pgtest/cases/concurrency/t/role_default_acl_create_independent.test
+  s_11351a0f294d0e::t_c9acf252b48ee7 1-19
+tests/pgtest/cases/concurrency/r/role_default_acl_schema_independent.result
+  s_11351a0f294d0e::t_c9acf252b48ee7 1-2
+tests/pgtest/cases/concurrency/r/role_grant_scope_admin.result
+  s_11351a0f294d0e::t_c9acf252b48ee7 1-4
+tests/pgtest/cases/concurrency/t/role_default_acl_grant_independent.test
+  s_11351a0f294d0e::t_c9acf252b48ee7 1-18
+tests/pgtest/cases/concurrency/r/role_settings_key_rollback.result
+  s_11351a0f294d0e::t_c9acf252b48ee7 1-4
+tests/pgtest/cases/concurrency/t/role_grant_scope_admin.test
+  s_11351a0f294d0e::t_c9acf252b48ee7 1-20
+tests/pgtest/cases/concurrency/t/role_grant_mixed_edges.test
+  s_11351a0f294d0e::t_c9acf252b48ee7 1-18
+rust/ddl/src/namespace.rs
+  s_11351a0f294d0e::t_c9acf252b48ee7 133,145-146,157,159,174,184,193-196,205,232,237-238
+tests/pgtest/cases/concurrency/t/role_grant_scope_inherit.test
+  s_11351a0f294d0e::t_c9acf252b48ee7 1-20
+tests/pgtest/cases/concurrency/t/role_settings_key_insert.test
+  s_11351a0f294d0e::t_c9acf252b48ee7 1-17
+tests/pgtest/cases/concurrency/t/role_settings_owner_reuse.test
+  s_11351a0f294d0e::t_c9acf252b48ee7 1-18
+tests/pgtest/cases/concurrency/r/role_revoke_batch_reuse.result
+  s_11351a0f294d0e::t_c9acf252b48ee7 1-4
+tests/pgtest/cases/concurrency/t/role_settings_key_rollback.test
+  s_11351a0f294d0e::t_c9acf252b48ee7 1-17
+rust/catalog/src/settings.rs
+  s_11351a0f294d0e::t_c9acf252b48ee7 59-62,65-72
+tests/pgtest/cases/concurrency/r/drop_role_member_rescan_rollback.result
+  s_11351a0f294d0e::t_c9acf252b48ee7 1-5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "c98ae8e196d98c1a6c20458be508c7bb109911f9",
+  "prompts": {},
+  "sessions": {
+    "s_11351a0f294d0e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a263b7-c404-7532-98d2-145214bafaa2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "文田 <wentian@U-QLPQTXHR-0107.local>"
+    }
+  },
+  "trace_turns": {
+    "t_c9acf252b48ee7": 56,
+    "t_dd78b4c2f83bb8": 56
+  }
+}

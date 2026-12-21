@@ -1,0 +1,124 @@
+rust/catalog/src/edit/acl.rs
+  h_d52e93c5978515 547-558
+rust/catalog/src/edit/acl/defaults.rs
+  h_d52e93c5978515 203
+rust/catalog/src/edit/acl/scope.rs
+  h_d52e93c5978515 182,231
+rust/catalog/src/edit/database.rs
+  h_d52e93c5978515 43
+rust/catalog/src/edit/dependencies.rs
+  h_d52e93c5978515 877-879
+rust/catalog/src/edit/settings.rs
+  h_d52e93c5978515 52-62
+rust/catalog/src/settings.rs
+  h_d52e93c5978515 59-62
+rust/ddl/src/lib.rs
+  h_d52e93c5978515 151-152
+rust/ddl/src/namespace.rs
+  h_d52e93c5978515 133,155,157,172,182,224,229
+rust/sql/src/session/tests.rs
+  h_d52e93c5978515 1514-1533,1554-1575,1610-1642
+tests/pgtest/cases/concurrency/r/default_acl_distinct_owner.result
+  h_d52e93c5978515 1-2
+tests/pgtest/cases/concurrency/r/default_acl_key_insert.result
+  h_d52e93c5978515 1-2
+tests/pgtest/cases/concurrency/r/default_acl_key_rollback.result
+  h_d52e93c5978515 1-2
+tests/pgtest/cases/concurrency/r/default_acl_key_update.result
+  h_d52e93c5978515 1-2
+tests/pgtest/cases/concurrency/r/drop_owned_acl_tuple_delete.result
+  h_d52e93c5978515 1-4
+tests/pgtest/cases/concurrency/r/drop_owned_acl_tuple_update.result
+  h_d52e93c5978515 1-4
+tests/pgtest/cases/concurrency/r/drop_owned_database_tuple_update.result
+  h_d52e93c5978515 1-4
+tests/pgtest/cases/concurrency/r/drop_owned_wait_database_acl.result
+  h_d52e93c5978515 1-2
+tests/pgtest/cases/concurrency/r/drop_owned_wait_default_acl.result
+  h_d52e93c5978515 1-2
+tests/pgtest/cases/concurrency/r/drop_role_acl_independent.result
+  h_d52e93c5978515 1-2
+tests/pgtest/cases/concurrency/r/drop_role_owner_create_table.result
+  h_d52e93c5978515 1-2
+tests/pgtest/cases/concurrency/r/role_default_acl_create_independent.result
+  h_d52e93c5978515 1-2
+tests/pgtest/cases/concurrency/r/role_default_acl_grant_independent.result
+  h_d52e93c5978515 1-2
+tests/pgtest/cases/concurrency/r/role_default_acl_schema_independent.result
+  h_d52e93c5978515 1-2
+tests/pgtest/cases/concurrency/r/role_settings_distinct.result
+  h_d52e93c5978515 1-2
+tests/pgtest/cases/concurrency/r/role_settings_grant_independent.result
+  h_d52e93c5978515 1-2
+tests/pgtest/cases/concurrency/r/role_settings_key_insert.result
+  h_d52e93c5978515 1-4
+tests/pgtest/cases/concurrency/r/role_settings_key_rollback.result
+  h_d52e93c5978515 1-4
+tests/pgtest/cases/concurrency/r/role_settings_key_update.result
+  h_d52e93c5978515 1-4
+tests/pgtest/cases/concurrency/r/role_settings_owner_independent.result
+  h_d52e93c5978515 1-2
+tests/pgtest/cases/concurrency/r/role_settings_owner_reuse.result
+  h_d52e93c5978515 1-2
+tests/pgtest/cases/concurrency/t/default_acl_distinct_owner.test
+  h_d52e93c5978515 1-18
+tests/pgtest/cases/concurrency/t/default_acl_key_insert.test
+  h_d52e93c5978515 1-21
+tests/pgtest/cases/concurrency/t/default_acl_key_rollback.test
+  h_d52e93c5978515 1-21
+tests/pgtest/cases/concurrency/t/default_acl_key_update.test
+  h_d52e93c5978515 1-22
+tests/pgtest/cases/concurrency/t/drop_owned_acl_tuple_delete.test
+  h_d52e93c5978515 1-24
+tests/pgtest/cases/concurrency/t/drop_owned_acl_tuple_update.test
+  h_d52e93c5978515 1-24
+tests/pgtest/cases/concurrency/t/drop_owned_database_tuple_update.test
+  h_d52e93c5978515 1-24
+tests/pgtest/cases/concurrency/t/drop_owned_wait_database_acl.test
+  h_d52e93c5978515 1-20
+tests/pgtest/cases/concurrency/t/drop_owned_wait_default_acl.test
+  h_d52e93c5978515 1-20
+tests/pgtest/cases/concurrency/t/drop_role_acl_independent.test
+  h_d52e93c5978515 1-22
+tests/pgtest/cases/concurrency/t/drop_role_owner_create_table.test
+  h_d52e93c5978515 1-23
+tests/pgtest/cases/concurrency/t/role_default_acl_create_independent.test
+  h_d52e93c5978515 1-19
+tests/pgtest/cases/concurrency/t/role_default_acl_grant_independent.test
+  h_d52e93c5978515 1-18
+tests/pgtest/cases/concurrency/t/role_default_acl_schema_independent.test
+  h_d52e93c5978515 1-19
+tests/pgtest/cases/concurrency/t/role_settings_distinct.test
+  h_d52e93c5978515 1-14
+tests/pgtest/cases/concurrency/t/role_settings_grant_independent.test
+  h_d52e93c5978515 1-18
+tests/pgtest/cases/concurrency/t/role_settings_key_insert.test
+  h_d52e93c5978515 1-17
+tests/pgtest/cases/concurrency/t/role_settings_key_rollback.test
+  h_d52e93c5978515 1-17
+tests/pgtest/cases/concurrency/t/role_settings_key_update.test
+  h_d52e93c5978515 1-18
+tests/pgtest/cases/concurrency/t/role_settings_owner_independent.test
+  h_d52e93c5978515 1-18
+tests/pgtest/cases/concurrency/t/role_settings_owner_reuse.test
+  h_d52e93c5978515 1-18
+tests/pgtest/cases/ddl/r/default_acl_concurrent.result
+  h_d52e93c5978515 1-4
+tests/pgtest/cases/ddl/r/owned_concurrent.result
+  h_d52e93c5978515 1-2
+tests/pgtest/cases/ddl/t/default_acl_concurrent.test
+  h_d52e93c5978515 3-5,9-10,13-15,20-21,24-26,31
+tests/pgtest/cases/ddl/t/owned_concurrent.test
+  h_d52e93c5978515 4-7,15,18-19,27
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "b96ffc1ae0bcc84308b99dda560d05d65b4404f8",
+  "prompts": {},
+  "humans": {
+    "h_d52e93c5978515": {
+      "author": "文田 <wentian@U-QLPQTXHR-0107.local>"
+    }
+  }
+}

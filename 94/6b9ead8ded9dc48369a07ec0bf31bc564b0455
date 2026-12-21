@@ -1,0 +1,51 @@
+rust/sql/src/diagnostic.rs
+  s_11351a0f294d0e::t_0defbaca23f525 282
+tests/pgtest/cases/concurrency/t/role_rename_wait_commit.test
+  s_11351a0f294d0e::t_0defbaca23f525 1-24
+rust/engine/src/catalog.rs
+  s_11351a0f294d0e::t_0defbaca23f525 65-70
+tests/pgtest/cases/concurrency/t/role_rename_wait_reuse.test
+  s_11351a0f294d0e::t_0defbaca23f525 1-29
+tests/pgtest/cases/concurrency/r/role_rename_wait_commit.result
+  s_11351a0f294d0e::t_0defbaca23f525 1-4
+rust/catalog/src/edit/role.rs
+  s_11351a0f294d0e::t_0defbaca23f525 86,110-124
+  s_11351a0f294d0e::t_090be64bff36b8 125
+rust/ddl/src/namespace.rs
+  s_11351a0f294d0e::t_0defbaca23f525 122-130
+rust/sql/src/session/tests.rs
+  s_11351a0f294d0e::t_0defbaca23f525 1134-1190
+tests/pgtest/cases/concurrency/t/role_rename_wait_restore.test
+  s_11351a0f294d0e::t_0defbaca23f525 1-25
+tests/pgtest/cases/concurrency/r/role_rename_wait_reuse.result
+  s_11351a0f294d0e::t_0defbaca23f525 1-8
+rust/catalog-storage/src/lib.rs
+  s_11351a0f294d0e::t_0defbaca23f525 104-105
+tests/pgtest/cases/concurrency/t/role_rename_wait_rollback.test
+  s_11351a0f294d0e::t_0defbaca23f525 1-23
+rust/catalog/src/lib.rs
+  s_11351a0f294d0e::t_0defbaca23f525 340-343
+tests/pgtest/cases/concurrency/r/role_rename_wait_rollback.result
+  s_11351a0f294d0e::t_0defbaca23f525 1-4
+tests/pgtest/cases/concurrency/r/role_rename_wait_restore.result
+  s_11351a0f294d0e::t_0defbaca23f525 1-4
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "946b9ead8ded9dc48369a07ec0bf31bc564b0455",
+  "prompts": {},
+  "sessions": {
+    "s_11351a0f294d0e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a263b7-c404-7532-98d2-145214bafaa2",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "文田 <wentian@U-QLPQTXHR-0107.local>"
+    }
+  },
+  "trace_turns": {
+    "t_0defbaca23f525": 48
+  }
+}

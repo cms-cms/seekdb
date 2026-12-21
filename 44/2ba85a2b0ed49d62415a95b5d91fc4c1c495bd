@@ -1,0 +1,25 @@
+tests/pgtest/cases/concurrency/t/default_acl_repeat_grant.test
+  s_11351a0f294d0e::t_2e403fb50cdb2a 1-91
+tests/pgtest/cases/concurrency/r/default_acl_repeat_grant.result
+  s_11351a0f294d0e::t_2e403fb50cdb2a 1-8
+rust/sql/src/session/tests.rs
+  s_11351a0f294d0e::t_2e403fb50cdb2a 1673-1687
+rust/catalog/src/edit/acl/defaults.rs
+  s_11351a0f294d0e::t_2e403fb50cdb2a 200-210
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "442ba85a2b0ed49d62415a95b5d91fc4c1c495bd",
+  "prompts": {},
+  "sessions": {
+    "s_11351a0f294d0e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a263b7-c404-7532-98d2-145214bafaa2",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "文田 <wentian@U-QLPQTXHR-0107.local>"
+    }
+  }
+}
