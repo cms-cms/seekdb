@@ -1670,3 +1670,18 @@ fn drop_owned_starts_the_next_input_roles_scan_after_the_wait() {
         },
     );
 }
+
+#[test]
+fn repeated_default_grant_checks_the_selected_acl_version() {
+    concurrent_role_change(
+        &["CREATE ROLE reader_r", "ALTER DEFAULT PRIVILEGES GRANT SELECT ON TABLES TO reader_r",
+          "BEGIN", "ALTER DEFAULT PRIVILEGES REVOKE SELECT ON TABLES FROM reader_r"],
+        "ALTER DEFAULT PRIVILEGES GRANT SELECT ON TABLES TO reader_r", &["COMMIT"],
+        |session, result| {
+            assert_eq!(crate::into_diagnostic(result.unwrap_err()).unwrap().state, sql_error::SqlState::INTERNAL_ERROR);
+            query(session, "CREATE TABLE probe(i int)").unwrap();
+            assert_eq!(query(session, "SELECT has_table_privilege('reader_r','probe','SELECT')").unwrap(),
+                query(session, "SELECT false").unwrap());
+        },
+    );
+}
