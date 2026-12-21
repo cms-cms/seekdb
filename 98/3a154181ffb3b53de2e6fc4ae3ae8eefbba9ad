@@ -1,0 +1,32 @@
+tests/pgtest/cases/recovery/r/role_lifecycle_transaction.result
+  s_11351a0f294d0e::t_8b2c7119142ba2 1-6
+tests/pgtest/cases/ddl/r/role_lifecycle_aliases.result
+  s_11351a0f294d0e::t_8b2c7119142ba2 1-8
+tests/pgtest/cases/ddl/r/role_lifecycle_permissions.result
+  s_11351a0f294d0e::t_8b2c7119142ba2 1-5
+tests/pgtest/cases/ddl/t/role_lifecycle_aliases.test
+  s_11351a0f294d0e::t_8b2c7119142ba2 1-18
+tests/pgtest/cases/recovery/t/role_lifecycle_transaction.test
+  s_11351a0f294d0e::t_8b2c7119142ba2 1-18
+tests/pgtest/cases/ddl/t/role_lifecycle_permissions.test
+  s_11351a0f294d0e::t_8b2c7119142ba2 1-20
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "983a154181ffb3b53de2e6fc4ae3ae8eefbba9ad",
+  "prompts": {},
+  "sessions": {
+    "s_11351a0f294d0e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a263b7-c404-7532-98d2-145214bafaa2",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "文田 <wentian@U-QLPQTXHR-0107.local>"
+    }
+  },
+  "trace_turns": {
+    "t_8b2c7119142ba2": 43
+  }
+}

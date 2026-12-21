@@ -1,0 +1,88 @@
+rust/ddl/src/relation.rs
+  s_11351a0f294d0e::t_9d7898eb2c972f 34
+tests/pgtest/cases/concurrency/t/drop_role_grant_create_table.test
+  s_11351a0f294d0e::t_9d7898eb2c972f 1-24
+tests/pgtest/cases/concurrency/r/drop_role_batch_missing.result
+  s_11351a0f294d0e::t_9d7898eb2c972f 1-3
+rust/catalog/src/settings.rs
+  s_11351a0f294d0e::t_9d7898eb2c972f 70
+tests/pgtest/cases/concurrency/r/drop_role_revoke_commit.result
+  s_11351a0f294d0e::t_9d7898eb2c972f 1-2
+tests/pgtest/cases/concurrency/t/drop_role_owner_grant.test
+  s_11351a0f294d0e::t_9d7898eb2c972f 1-23
+tests/pgtest/cases/concurrency/r/drop_role_owner_create_table.result
+  s_11351a0f294d0e::t_9d7898eb2c972f 1-2
+rust/catalog/src/edit/role.rs
+  s_11351a0f294d0e::t_9d7898eb2c972f 59,82-94,119-121,203-204,207-208,228-229,231-236,238-239,242,244-253,285-290
+rust/ddl/src/namespace.rs
+  s_11351a0f294d0e::t_9d7898eb2c972f 133-136,138,157,159,163,176,186,195,204,219,234
+tests/pgtest/cases/concurrency/t/role_grant_cycle_after_wait.test
+  s_11351a0f294d0e::t_9d7898eb2c972f 1-19
+tests/pgtest/cases/concurrency/r/drop_role_grant_create_table.result
+  s_11351a0f294d0e::t_9d7898eb2c972f 1-4
+tests/pgtest/cases/concurrency/t/role_grant_target_serialization.test
+  s_11351a0f294d0e::t_9d7898eb2c972f 1-22
+tests/pgtest/cases/concurrency/t/drop_role_revoke_transfer.test
+  s_11351a0f294d0e::t_9d7898eb2c972f 1-22
+tests/pgtest/cases/concurrency/t/drop_role_acl_independent.test
+  s_11351a0f294d0e::t_9d7898eb2c972f 1-22
+tests/pgtest/cases/concurrency/r/drop_role_grant_independent.result
+  s_11351a0f294d0e::t_9d7898eb2c972f 1-4
+tests/pgtest/cases/concurrency/t/drop_role_batch_rebind.test
+  s_11351a0f294d0e::t_9d7898eb2c972f 1-22
+tests/pgtest/cases/concurrency/t/drop_role_grant_independent.test
+  s_11351a0f294d0e::t_9d7898eb2c972f 1-23
+tests/pgtest/cases/concurrency/r/drop_role_batch_rebind.result
+  s_11351a0f294d0e::t_9d7898eb2c972f 1-2
+tests/pgtest/cases/concurrency/r/drop_role_revoke_rollback.result
+  s_11351a0f294d0e::t_9d7898eb2c972f 1-2
+tests/pgtest/cases/concurrency/t/drop_role_revoke_rollback.test
+  s_11351a0f294d0e::t_9d7898eb2c972f 1-17
+tests/pgtest/cases/concurrency/t/drop_role_batch_refind.test
+  s_11351a0f294d0e::t_9d7898eb2c972f 1-22
+rust/catalog/src/edit/membership.rs
+  s_11351a0f294d0e::t_9d7898eb2c972f 215-248,273-280,282,445-459
+tests/pgtest/cases/concurrency/r/drop_role_batch_rollback.result
+  s_11351a0f294d0e::t_9d7898eb2c972f 1-4
+rust/sql/src/session/tests.rs
+  s_11351a0f294d0e::t_9d7898eb2c972f 1305-1432
+tests/pgtest/cases/concurrency/r/drop_role_owner_grant.result
+  s_11351a0f294d0e::t_9d7898eb2c972f 1-2
+tests/pgtest/cases/concurrency/r/role_grant_target_serialization.result
+  s_11351a0f294d0e::t_9d7898eb2c972f 1-2
+tests/pgtest/cases/concurrency/r/drop_role_batch_refind.result
+  s_11351a0f294d0e::t_9d7898eb2c972f 1-2
+tests/pgtest/cases/concurrency/r/role_grant_cycle_after_wait.result
+  s_11351a0f294d0e::t_9d7898eb2c972f 1-2
+tests/pgtest/cases/concurrency/t/drop_role_batch_missing.test
+  s_11351a0f294d0e::t_9d7898eb2c972f 1-22
+tests/pgtest/cases/concurrency/t/drop_role_batch_rollback.test
+  s_11351a0f294d0e::t_9d7898eb2c972f 1-24
+tests/pgtest/cases/concurrency/t/drop_role_owner_create_table.test
+  s_11351a0f294d0e::t_9d7898eb2c972f 1-23
+tests/pgtest/cases/concurrency/t/drop_role_revoke_commit.test
+  s_11351a0f294d0e::t_9d7898eb2c972f 1-17
+tests/pgtest/cases/concurrency/r/drop_role_revoke_transfer.result
+  s_11351a0f294d0e::t_9d7898eb2c972f 1-4
+tests/pgtest/cases/concurrency/r/drop_role_acl_independent.result
+  s_11351a0f294d0e::t_9d7898eb2c972f 1-2
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "78b6309bf3dcc20c45ad3936e5222a3955e0e428",
+  "prompts": {},
+  "sessions": {
+    "s_11351a0f294d0e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a263b7-c404-7532-98d2-145214bafaa2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "文田 <wentian@U-QLPQTXHR-0107.local>"
+    }
+  },
+  "trace_turns": {
+    "t_9d7898eb2c972f": 54
+  }
+}
