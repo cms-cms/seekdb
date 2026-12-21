@@ -220,12 +220,15 @@ impl Session {
         }
         let mut notices = Notices::default();
         let mut settings = None;
+        // DROP OWNED binds its source OIDs and scans each source once.
+        // Replaying the command here could include new, unrelated objects.
+        let rebind = !matches!(command, DdlStatement::DropOwned(..));
         let mut result = self.stage_ddl(command, &mut notices, &mut settings);
         // A concurrent rename or rewrite can win while binding waits.
         // stage_command unwinds the whole attempt, including earlier DDL steps.
         // Rebind from the original syntax, never the displaced descriptor.
         for _ in 0..8 {
-            if result.as_ref().err().and_then(engine::transaction_failure)
+            if !rebind || result.as_ref().err().and_then(engine::transaction_failure)
                 != Some(TxFailure::StaleSchema)
             {
                 break;

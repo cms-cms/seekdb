@@ -1,0 +1,91 @@
+--disable_query_log
+CREATE ROLE reader_r;
+CREATE ROLE keeper;
+ALTER DEFAULT PRIVILEGES GRANT SELECT ON TABLES TO reader_r;
+--source include/ddl_sessions.inc
+BEGIN;
+ALTER DEFAULT PRIVILEGES REVOKE SELECT ON TABLES FROM reader_r;
+--switch waiter
+--send
+ALTER DEFAULT PRIVILEGES GRANT SELECT ON TABLES TO reader_r;
+--source include/wait_for_ddl_lock.inc
+COMMIT;
+--switch waiter
+--error XX000
+--reap
+--switch default
+CREATE TABLE probe(i int);
+SELECT has_table_privilege('reader_r','probe','SELECT') AS reader,has_table_privilege('keeper','probe','SELECT') AS keeper;
+DROP OWNED BY reader_r,keeper;
+DROP TABLE probe;
+DROP ROLE reader_r,keeper;
+--disconnect observer
+--disconnect waiter
+
+CREATE ROLE reader_r;
+CREATE ROLE keeper;
+ALTER DEFAULT PRIVILEGES GRANT SELECT ON TABLES TO reader_r;
+--source include/ddl_sessions.inc
+BEGIN;
+ALTER DEFAULT PRIVILEGES GRANT SELECT ON TABLES TO keeper;
+--switch waiter
+--send
+ALTER DEFAULT PRIVILEGES GRANT SELECT ON TABLES TO reader_r;
+--source include/wait_for_ddl_lock.inc
+COMMIT;
+--switch waiter
+--error XX000
+--reap
+--switch default
+CREATE TABLE probe(i int);
+SELECT has_table_privilege('reader_r','probe','SELECT') AS reader,has_table_privilege('keeper','probe','SELECT') AS keeper;
+DROP OWNED BY reader_r,keeper;
+DROP TABLE probe;
+DROP ROLE reader_r,keeper;
+--disconnect observer
+--disconnect waiter
+
+CREATE ROLE reader_r;
+CREATE ROLE keeper;
+ALTER DEFAULT PRIVILEGES GRANT SELECT ON TABLES TO reader_r;
+--source include/ddl_sessions.inc
+BEGIN;
+ALTER DEFAULT PRIVILEGES REVOKE SELECT ON TABLES FROM reader_r;
+--switch waiter
+--send
+ALTER DEFAULT PRIVILEGES GRANT SELECT ON TABLES TO reader_r;
+--source include/wait_for_ddl_lock.inc
+ROLLBACK;
+--switch waiter
+--reap
+--switch default
+CREATE TABLE probe(i int);
+SELECT has_table_privilege('reader_r','probe','SELECT') AS reader,has_table_privilege('keeper','probe','SELECT') AS keeper;
+DROP OWNED BY reader_r,keeper;
+DROP TABLE probe;
+DROP ROLE reader_r,keeper;
+--disconnect observer
+--disconnect waiter
+
+CREATE ROLE reader_r;
+CREATE ROLE keeper;
+ALTER DEFAULT PRIVILEGES GRANT SELECT ON TABLES TO reader_r;
+--source include/ddl_sessions.inc
+BEGIN;
+ALTER DEFAULT PRIVILEGES GRANT SELECT ON TABLES TO reader_r;
+--switch waiter
+--send
+ALTER DEFAULT PRIVILEGES GRANT SELECT ON TABLES TO reader_r;
+--source include/wait_for_ddl_lock.inc
+COMMIT;
+--switch waiter
+--error XX000
+--reap
+--switch default
+CREATE TABLE probe(i int);
+SELECT has_table_privilege('reader_r','probe','SELECT') AS reader,has_table_privilege('keeper','probe','SELECT') AS keeper;
+DROP OWNED BY reader_r,keeper;
+DROP TABLE probe;
+DROP ROLE reader_r,keeper;
+--disconnect observer
+--disconnect waiter

@@ -102,91 +102,128 @@ impl Writer<'_> {
     }
 }
 
+// Roll back the locks for a candidate whose dependency vanished during
+// the wait, just as shdepDropOwned releases the object's deletion lock.
+#[derive(Debug, thiserror::Error)]
+#[error("selected ownership dependency no longer exists")]
+struct DependencyGone;
+
 impl CatalogEdit<'_> {
-    pub fn prepare_drop_owned(&self, names: &[&str]) -> Result<Vec<ObjectAddress>, Error> {
-        self.edit_owned(names, None)
+    fn owned_sources(&self, names: &[&str], action: &str) -> Result<Vec<Oid>, Error> {
+        let read = self.writer().read;
+        names.iter().map(|&name| {
+            let id = read.role_id(name)?;
+            if !read.role_privilege(self.actor, id, "USAGE")? {
+                return Err(Error::RolePermission(format!("{action} objects"), format!(
+                    r#"Only roles with privileges of role "{name}" may {action} objects owned by it."#
+                )));
+            }
+            Ok(id)
+        }).collect()
     }
 
-    pub fn reassign_owned(&self, names: &[&str], to: &str) -> Result<(), Error> {
-        self.edit_owned(names, Some(to))?;
+    fn check_removable_source(read: Reader<'_>, id: Oid, action: &'static str) -> Result<(), Error> {
+        if id < Oid(FIRST) {
+            return Err(Error::PinnedOwnership(action, read.require::<Role>(id)?.rolname));
+        }
         Ok(())
     }
 
-    // Validate every source before changing any object. A source requires
-    // inherited privileges, whereas the destination requires SET ROLE.
-    fn edit_owned(&self, names: &[&str], to: Option<&str>) -> Result<Vec<ObjectAddress>, Error> {
-        let writer = self.writer();
-        let read = writer.read;
-        let mut sources = BTreeSet::new();
-        for &name in names {
-            let id = read.role_id(name)?;
-            if !read.role_privilege(self.actor, id, "USAGE")? {
-                let action = if to.is_some() { "reassign" } else { "drop" };
-                return Err(Error::RolePermission(
-                    format!("{action} objects"),
-                    format!(
-                        r#"Only roles with privileges of role "{name}" may {action} objects owned by it."#
-                    ),
-                ));
-            }
-            sources.insert(id);
-        }
-        let target = if let Some(name) = to {
-            let id = read.role_id(name)?;
-            if !read.role_privilege(self.actor, id, "SET")? {
-                return Err(Error::CannotSetRole(name.into()));
-            }
-            Some(id)
-        } else {
-            None
-        };
-        if let Some(&id) = sources.first().filter(|&&id| id < Oid(FIRST)) {
-            let action = if target.is_some() {
-                "reassign ownership of"
-            } else {
-                "drop"
-            };
-            return Err(Error::PinnedOwnership(
-                action,
-                read.require::<Role>(id)?.rolname,
-            ));
-        }
-
+    pub fn prepare_drop_owned(&self, storage: &impl catalog_storage::SchemaChange, names: &[&str])
+        -> error::Result<Vec<ObjectAddress>> {
+        let sources = self.owned_sources(names, "drop")?;
         let mut roots = BTreeSet::new();
-        let mut grants = BTreeSet::new();
-        for edge in read.all::<SharedDependency>()? {
-            let shared_acl = edge.dbid == Oid::INVALID
-                && edge.classid == Database::DEF.oid
-                && edge.deptype == "a";
-            if (edge.dbid != Oid(read.db.0) && !shared_acl)
-                || edge.refclassid != Role::DEF.oid
-                || !sources.contains(&edge.refobjid)
-                || target == Some(edge.refobjid)
-            {
-                continue;
-            }
-            match edge.deptype.as_str() {
-                "o" => {
-                    roots.insert(ObjectAddress::whole(edge.classid, edge.objid));
+        for source in sources {
+            let scan = storage.view()?;
+            let read = self.catalog.local(scan.as_ref());
+            Self::check_removable_source(read, source, "drop")?;
+            // One scan per input role. Later commits cannot extend a scan
+            // already in progress, but can contribute to the next role.
+            for edge in read.all::<SharedDependency>()? {
+                if edge.refclassid != Role::DEF.oid || edge.refobjid != source { continue; }
+                let shared = edge.dbid == Oid::INVALID && edge.deptype == "a" &&
+                    (edge.classid == Database::DEF.oid || edge.classid == Membership::DEF.oid);
+                if !shared && edge.dbid != Oid(read.db.0) { continue; }
+                let obj = ObjectAddress::whole(edge.classid, edge.objid);
+                if roots.contains(&obj) { continue; }
+                let outcome = storage.with_savepoint(|| {
+                    self.process_drop_dependency(storage, &edge, obj, scan.version())
+                });
+                match outcome {
+                    Ok(true) => { roots.insert(obj); }
+                    Ok(false) => {}
+                    Err(e) if e.is::<DependencyGone>() => {}
+                    Err(e) => return Err(e),
                 }
-                "a" => {
-                    grants.insert(ObjectAddress::whole(edge.classid, edge.objid));
-                }
-                _ => return Err(Error::InvalidCatalog),
             }
-        }
-        for &object in &roots {
-            self.edit_owner(object, target)?;
-        }
-        if target.is_none() {
-            for object in grants.difference(&roots) {
-                self.revoke_object_grants(*object, names)?;
-            }
-            // Grantor dependencies in pg_auth_members are cluster-wide.
-            // Receiving membership alone does not make a role its owner.
-            writer.revoke_memberships_by(&sources)?;
         }
         Ok(roots.into_iter().collect())
+    }
+
+    fn process_drop_dependency(&self, storage: &impl catalog_storage::SchemaChange, edge: &SharedDependency,
+        obj: ObjectAddress, observed: u64) -> error::Result<bool> {
+        use catalog_storage::RowLockResult;
+        loop {
+            let snapshot = storage.view()?;
+            let current = self.catalog.edit(storage, snapshot.as_ref()).with_search_path(self.path).as_role(self.actor)?;
+            let w = current.writer();
+            if w.read.get::<SharedDependency>(edge._key)?.as_ref() != Some(edge) {
+                return Err(DependencyGone.into());
+            }
+            if edge.deptype == "a" && edge.classid != Membership::DEF.oid {
+                let name = w.read.require::<Role>(edge.refobjid)?.rolname;
+                match current.revoke_object_grants(obj, &[&name]) {
+                    Err(Error::Transaction(error::transaction::Failure::StaleSchema)) => continue,
+                    result => result?,
+                }
+                return Ok(false);
+            }
+            let member = edge.classid == Membership::DEF.oid && edge.deptype == "a";
+            if !member && edge.deptype != "o" { return Err(Error::InvalidCatalog.into()); }
+            if member || edge.classid == DefaultAcl::DEF.oid {
+                let def = if member { Membership::DEF } else { DefaultAcl::DEF };
+                let key = row_store::key(i64::from(edge.objid));
+                match storage.lock_row(def.tablet(w.read.db), &key, snapshot.version())? {
+                    RowLockResult::Deleted => return Err(DependencyGone.into()),
+                    RowLockResult::Updated => continue,
+                    RowLockResult::Locked => {}
+                }
+            } else {
+                match current.edit_owner(obj, None) {
+                    Err(Error::Transaction(error::transaction::Failure::StaleSchema)) => continue,
+                    result => result?,
+                }
+            }
+            // Recheck the original tuple version after taking the object's
+            // lock. A change away and back can have identical field values.
+            let key = row_store::key(edge._key);
+            if !matches!(storage.lock_row(SharedDependency::DEF.tablet(GLOBAL), &key, observed)?, RowLockResult::Locked) {
+                return Err(DependencyGone.into());
+            }
+            if member {
+                w.remove_membership(&w.read.require::<Membership>(edge.objid)?)?;
+            }
+            return Ok(!member);
+        }
+    }
+
+    pub fn reassign_owned(&self, names: &[&str], to: &str) -> Result<(), Error> {
+        let read = self.writer().read;
+        let sources: BTreeSet<_> = self.owned_sources(names, "reassign")?.into_iter().collect();
+        let id = read.role_id(to)?;
+        if !read.role_privilege(self.actor, id, "SET")? { return Err(Error::CannotSetRole(to.into())); }
+        if let Some(first) = sources.first() {
+            Self::check_removable_source(read, *first, "reassign ownership of")?;
+        }
+        let mut roots = BTreeSet::new();
+        for edge in read.all::<SharedDependency>()? {
+            if edge.dbid == Oid(read.db.0) && edge.refclassid == Role::DEF.oid && edge.deptype == "o" &&
+                sources.contains(&edge.refobjid) && edge.refobjid != id {
+                roots.insert(ObjectAddress::whole(edge.classid, edge.objid));
+            }
+        }
+        for obj in roots { self.edit_owner(obj, Some(id))?; }
+        Ok(())
     }
 
     fn edit_owner(&self, object: ObjectAddress, target: Option<Oid>) -> Result<(), Error> {

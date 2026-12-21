@@ -1640,3 +1640,48 @@ fn default_acl_writers_change_independent_owners() {
     assert_eq!(query(&mut b, "SELECT defaclrole='template_owner'::regrole FROM pg_default_acl").unwrap(),
         query(&mut b, "SELECT true").unwrap());
 }
+
+#[test]
+fn drop_owned_keeps_objects_outside_the_selected_role_scan() {
+    concurrent_role_change(
+        &["CREATE ROLE owner_a", "CREATE ROLE owner_b", "CREATE TABLE selected(i int)",
+          "ALTER TABLE selected OWNER TO owner_a", "BEGIN", "ALTER TABLE selected OWNER TO owner_b",
+          "CREATE TABLE late(i int)", "ALTER TABLE late OWNER TO owner_a"],
+        "DROP OWNED BY owner_a", &["COMMIT"],
+        |session, result| {
+            result.unwrap();
+            let owners = query(session, "SELECT relowner::regrole::text FROM pg_class
+                WHERE relname IN ('selected','late') ORDER BY relname").unwrap();
+            assert_eq!(owners, query(session, "SELECT 'owner_a'::text UNION ALL SELECT 'owner_b'::text").unwrap());
+        },
+    );
+}
+
+#[test]
+fn drop_owned_starts_the_next_input_roles_scan_after_the_wait() {
+    concurrent_role_change(
+        &["CREATE ROLE first_oid", "CREATE ROLE second_oid", "CREATE TABLE early(i int)",
+          "ALTER TABLE early OWNER TO second_oid", "BEGIN", "LOCK TABLE early IN ACCESS EXCLUSIVE MODE",
+          "CREATE TABLE late(i int)", "ALTER TABLE late OWNER TO first_oid"],
+        "DROP OWNED BY second_oid,first_oid", &["COMMIT"],
+        |session, result| {
+            result.unwrap();
+            assert!(query(session, "SELECT oid FROM pg_class WHERE relname IN ('early','late')").unwrap().is_empty());
+        },
+    );
+}
+
+#[test]
+fn repeated_default_grant_checks_the_selected_acl_version() {
+    concurrent_role_change(
+        &["CREATE ROLE reader_r", "ALTER DEFAULT PRIVILEGES GRANT SELECT ON TABLES TO reader_r",
+          "BEGIN", "ALTER DEFAULT PRIVILEGES REVOKE SELECT ON TABLES FROM reader_r"],
+        "ALTER DEFAULT PRIVILEGES GRANT SELECT ON TABLES TO reader_r", &["COMMIT"],
+        |session, result| {
+            assert_eq!(crate::into_diagnostic(result.unwrap_err()).unwrap().state, sql_error::SqlState::INTERNAL_ERROR);
+            query(session, "CREATE TABLE probe(i int)").unwrap();
+            assert_eq!(query(session, "SELECT has_table_privilege('reader_r','probe','SELECT')").unwrap(),
+                query(session, "SELECT false").unwrap());
+        },
+    );
+}

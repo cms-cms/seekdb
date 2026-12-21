@@ -197,10 +197,18 @@ impl Writer<'_> {
             defaclobjtype: kind.code()?.into(),
             defaclacl: Some(acl.encode()),
         };
-        if old == Some(&next) {
-            return Ok(());
+        if let Some(row) = old {
+            self.lock_acl_row(row)?;
+            if row == &next {
+                // SetDefaultACL updates even an unchanged non-initial ACL.
+                // Publish a tuple version so another writer detects it.
+                let key = row_store::key(i64::from(row.oid));
+                let value = row.encode()?;
+                self.tx.change(DefaultAcl::DEF.tablet(self.read.db), None,
+                    storage_row::Mutation::update(&key, &value, &value))?;
+                return Ok(());
+            }
         }
-        if let Some(row) = old { self.lock_acl_row(row)?; }
         self.change_owned(old, Some(&next))?;
         self.sync_acl_roles(old.unwrap_or(&next), &acl)?;
         if old.is_none() && namespace != Oid::INVALID {
