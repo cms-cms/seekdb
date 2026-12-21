@@ -1,0 +1,81 @@
+--disable_query_log
+CREATE ROLE a_role;
+CREATE ROLE z_role;
+CREATE TABLE early(i int);
+ALTER TABLE early OWNER TO a_role;
+--source include/ddl_sessions.inc
+BEGIN;
+LOCK TABLE early IN ACCESS EXCLUSIVE MODE;
+CREATE TABLE late(i int);
+ALTER TABLE late OWNER TO z_role;
+--switch waiter
+--send
+DROP OWNED BY a_role,z_role;
+--source include/wait_for_ddl_lock.inc
+COMMIT;
+--switch waiter
+--reap
+--switch default
+SELECT count(*) AS remaining FROM pg_class WHERE relname IN ('early','late');
+DROP ROLE a_role,z_role;
+--disconnect observer
+--disconnect waiter
+
+CREATE ROLE a_role;
+CREATE ROLE z_role;
+CREATE TABLE early(i int);
+ALTER TABLE early OWNER TO z_role;
+--source include/ddl_sessions.inc
+BEGIN;
+LOCK TABLE early IN ACCESS EXCLUSIVE MODE;
+CREATE TABLE late(i int);
+ALTER TABLE late OWNER TO a_role;
+--switch waiter
+--send
+DROP OWNED BY z_role,a_role;
+--source include/wait_for_ddl_lock.inc
+COMMIT;
+--switch waiter
+--reap
+--switch default
+SELECT count(*) AS remaining FROM pg_class WHERE relname IN ('early','late');
+DROP ROLE a_role,z_role;
+--disconnect observer
+--disconnect waiter
+
+CREATE ROLE a_role;
+CREATE ROLE z_role;
+CREATE TABLE early(i int);
+ALTER TABLE early OWNER TO a_role;
+--source include/ddl_sessions.inc
+BEGIN;
+LOCK TABLE early IN ACCESS EXCLUSIVE MODE;
+CREATE TABLE late(i int);
+ALTER TABLE late OWNER TO z_role;
+--switch waiter
+--send
+DROP OWNED BY a_role,z_role;
+--source include/wait_for_ddl_lock.inc
+ROLLBACK;
+--switch waiter
+--reap
+--switch default
+SELECT count(*) AS remaining FROM pg_class WHERE relname IN ('early','late');
+DROP ROLE a_role,z_role;
+--disconnect observer
+--disconnect waiter
+
+CREATE ROLE early_owner;
+CREATE ROLE later_owner;
+CREATE TABLE later_obj(i int);
+ALTER TABLE later_obj OWNER TO later_owner;
+CREATE VIEW keep_view AS SELECT * FROM later_obj;
+ALTER DEFAULT PRIVILEGES GRANT SELECT ON TABLES TO early_owner;
+--error 2BP01
+DROP OWNED BY early_owner,later_owner RESTRICT;
+CREATE TABLE probe(i int);
+SELECT has_table_privilege('early_owner','probe','SELECT') AS restored;
+DROP VIEW keep_view;
+DROP OWNED BY early_owner,later_owner;
+DROP TABLE probe;
+DROP ROLE early_owner,later_owner;
