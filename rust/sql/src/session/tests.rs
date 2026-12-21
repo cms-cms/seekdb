@@ -1305,7 +1305,6 @@ fn repeatable_read_rename_rechecks_a_transient_unique_key() {
 
 // Drive the same wait edge as the two-session pgtest schedules. The caller
 // supplies the holder's final statements and checks the resulting identities or dependencies.
-
 fn concurrent_role_change(
     setup: &[&str],
     statement: &'static str,
@@ -1513,6 +1512,26 @@ fn grant_options_and_initial_members_do_not_lock_descendants() {
 }
 
 #[test]
+fn role_settings_do_not_block_owner_transfer_or_hide_a_dependency() {
+    let dir = tempfile::tempdir().unwrap();
+    let instance = Instance::open(dir.path()).unwrap();
+    let config = Arc::new(Config::open(&dir.path().join("etc/test.conf"), Default::default()).unwrap());
+    let mut holder = Session::new(instance.main.clone(), config.clone(), || false, 1);
+    let mut peer = Session::new(instance.main, config, || false, 2);
+    for sql in ["CREATE ROLE cfg", "CREATE ROLE victim", "CREATE TABLE dep(i int)",
+        "BEGIN", "ALTER ROLE cfg SET statement_timeout='4s'"] {
+        query(&mut holder, sql).unwrap();
+    }
+    query(&mut peer, "SET lock_timeout='2s'").unwrap();
+    query(&mut peer, "ALTER TABLE dep OWNER TO victim").unwrap();
+    let err = query(&mut holder, "DROP ROLE victim").unwrap_err();
+    assert_eq!(crate::into_diagnostic(err).unwrap().state, sql_error::SqlState::DEPENDENT_OBJECTS_STILL_EXIST);
+    query(&mut holder, "ROLLBACK").unwrap();
+    assert_eq!(query(&mut peer, "SELECT relowner='victim'::regrole FROM pg_class WHERE relname='dep'").unwrap(),
+        query(&mut peer, "SELECT true").unwrap());
+}
+
+#[test]
 fn waiting_grant_uses_authority_checked_before_the_target_lock() {
     let dir = tempfile::tempdir().unwrap();
     let instance = Instance::open(dir.path()).unwrap();
@@ -1530,6 +1549,28 @@ fn waiting_grant_uses_authority_checked_before_the_target_lock() {
     job.join().unwrap().unwrap();
     assert_eq!(query(&mut holder, "SELECT pg_has_role('mem','grp','MEMBER')").unwrap(),
         query(&mut holder, "SELECT true").unwrap());
+}
+
+#[test]
+fn creating_a_table_keeps_committed_default_grants_during_revoke() {
+    let dir = tempfile::tempdir().unwrap();
+    let instance = Instance::open(dir.path()).unwrap();
+    let config = Arc::new(Config::open(&dir.path().join("etc/test.conf"), Default::default()).unwrap());
+    let mut holder = Session::new(instance.main.clone(), config.clone(), || false, 1);
+    let mut peer = Session::new(instance.main, config, || false, 2);
+    for sql in ["CREATE ROLE victim", "ALTER DEFAULT PRIVILEGES GRANT SELECT ON TABLES TO victim",
+        "BEGIN", "ALTER DEFAULT PRIVILEGES REVOKE SELECT ON TABLES FROM victim"] {
+        query(&mut holder, sql).unwrap();
+    }
+    query(&mut peer, "SET lock_timeout='2s'").unwrap();
+    query(&mut peer, "CREATE TABLE during_revoke(i int)").unwrap();
+    query(&mut holder, "COMMIT").unwrap();
+    query(&mut peer, "CREATE TABLE after_revoke(i int)").unwrap();
+    let access = query(&mut peer, "SELECT has_table_privilege('victim','during_revoke','SELECT'),
+        has_table_privilege('victim','after_revoke','SELECT')").unwrap();
+    assert_eq!(access, query(&mut peer, "SELECT true,false").unwrap());
+    let err = query(&mut holder, "DROP ROLE victim").unwrap_err();
+    assert_eq!(crate::into_diagnostic(err).unwrap().state, sql_error::SqlState::DEPENDENT_OBJECTS_STILL_EXIST);
 }
 
 #[test]
@@ -1565,4 +1606,37 @@ fn role_guard_retry_keeps_earlier_memberships_atomic() {
             pg_has_role('x','g','MEMBER'),pg_has_role('y','g','MEMBER')").unwrap();
         assert_eq!(roles, query(&mut holder, "SELECT true,true,false").unwrap());
     }
+}
+
+#[test]
+fn drop_owned_waits_for_its_table_without_blocking_unrelated_acl_changes() {
+    concurrent_role_change(
+        &["CREATE ROLE owner_r", "CREATE ROLE cfg", "CREATE TABLE dep(i int)",
+          "ALTER TABLE dep OWNER TO owner_r", "BEGIN", "LOCK TABLE dep IN ACCESS EXCLUSIVE MODE"],
+        "DROP OWNED BY owner_r",
+        &["ALTER DEFAULT PRIVILEGES GRANT SELECT ON TABLES TO cfg",
+          "GRANT CREATE ON DATABASE test TO cfg", "ROLLBACK"],
+        |session, result| {
+            result.unwrap();
+            assert!(query(session, "SELECT oid FROM pg_class WHERE relname='dep'").unwrap().is_empty());
+        },
+    );
+}
+
+#[test]
+fn default_acl_writers_change_independent_owners() {
+    let dir = tempfile::tempdir().unwrap();
+    let instance = Instance::open(dir.path()).unwrap();
+    let cfg = Arc::new(Config::open(&dir.path().join("etc/test.conf"), Default::default()).unwrap());
+    let mut a = Session::new(instance.main.clone(), cfg.clone(), || false, 1);
+    let mut b = Session::new(instance.main, cfg, || false, 2);
+    for sql in ["CREATE ROLE template_owner", "CREATE ROLE recipient", "BEGIN",
+        "ALTER DEFAULT PRIVILEGES GRANT SELECT ON TABLES TO recipient"] {
+        query(&mut a, sql).unwrap();
+    }
+    query(&mut b, "SET lock_timeout='3s'").unwrap();
+    query(&mut b, "ALTER DEFAULT PRIVILEGES FOR ROLE template_owner GRANT SELECT ON TABLES TO recipient").unwrap();
+    query(&mut a, "ROLLBACK").unwrap();
+    assert_eq!(query(&mut b, "SELECT defaclrole='template_owner'::regrole FROM pg_default_acl").unwrap(),
+        query(&mut b, "SELECT true").unwrap());
 }
