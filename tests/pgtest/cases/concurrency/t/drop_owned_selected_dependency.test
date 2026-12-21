@@ -1,0 +1,94 @@
+--disable_query_log
+CREATE ROLE owner_a;
+CREATE ROLE owner_b;
+CREATE TABLE original(i int);
+ALTER TABLE original OWNER TO owner_a;
+--source include/ddl_sessions.inc
+BEGIN;
+ALTER TABLE original OWNER TO owner_b;
+CREATE TABLE added_later(i int);
+ALTER TABLE added_later OWNER TO owner_a;
+--switch waiter
+--send
+DROP OWNED BY owner_a;
+--source include/wait_for_ddl_lock.inc
+COMMIT;
+--switch waiter
+--reap
+--switch default
+SELECT relname,relowner::regrole AS owner_name FROM pg_class WHERE relname IN ('original','added_later') ORDER BY relname;
+DROP OWNED BY owner_a,owner_b;
+DROP ROLE owner_a,owner_b;
+--disconnect observer
+--disconnect waiter
+
+CREATE ROLE owner_a;
+CREATE ROLE owner_b;
+CREATE TABLE original(i int);
+ALTER TABLE original OWNER TO owner_a;
+--source include/ddl_sessions.inc
+BEGIN;
+ALTER TABLE original OWNER TO owner_b;
+CREATE TABLE added_later(i int);
+ALTER TABLE added_later OWNER TO owner_a;
+--switch waiter
+--send
+DROP OWNED BY owner_a;
+--source include/wait_for_ddl_lock.inc
+ROLLBACK;
+--switch waiter
+--reap
+--switch default
+SELECT relname,relowner::regrole AS owner_name FROM pg_class WHERE relname IN ('original','added_later') ORDER BY relname;
+DROP OWNED BY owner_a,owner_b;
+DROP ROLE owner_a,owner_b;
+--disconnect observer
+--disconnect waiter
+
+CREATE ROLE owner_a;
+CREATE ROLE owner_b;
+CREATE TABLE original(i int);
+ALTER TABLE original OWNER TO owner_a;
+--source include/ddl_sessions.inc
+BEGIN;
+ALTER TABLE original OWNER TO owner_b;
+ALTER TABLE original OWNER TO owner_a;
+CREATE TABLE added_later(i int);
+ALTER TABLE added_later OWNER TO owner_a;
+--switch waiter
+--send
+DROP OWNED BY owner_a;
+--source include/wait_for_ddl_lock.inc
+COMMIT;
+--switch waiter
+--reap
+--switch default
+SELECT relname,relowner::regrole AS owner_name FROM pg_class WHERE relname IN ('original','added_later') ORDER BY relname;
+DROP OWNED BY owner_a,owner_b;
+DROP ROLE owner_a,owner_b;
+--disconnect observer
+--disconnect waiter
+
+CREATE ROLE owner_a;
+CREATE ROLE owner_b;
+CREATE TABLE original(i int);
+ALTER TABLE original OWNER TO owner_a;
+--let $old = `SELECT oid FROM pg_class WHERE relname='original'`
+--source include/ddl_sessions.inc
+BEGIN;
+DROP TABLE original;
+CREATE TABLE original(i int);
+ALTER TABLE original OWNER TO owner_a;
+--switch waiter
+--send
+DROP OWNED BY owner_a;
+--source include/wait_for_ddl_lock.inc
+COMMIT;
+--switch waiter
+--reap
+--switch default
+--eval SELECT oid<>$old AS recreated,relowner::regrole AS owner_name FROM pg_class WHERE relname='original'
+DROP OWNED BY owner_a,owner_b;
+DROP ROLE owner_a,owner_b;
+--disconnect observer
+--disconnect waiter
