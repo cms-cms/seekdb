@@ -1251,6 +1251,34 @@ fn repeatable_read_identity_follows_the_oid_while_role_scan_keeps_its_snapshot()
 }
 
 #[test]
+fn drop_waiting_on_rename_does_not_block_independent_role_grants() {
+    let dir = tempfile::tempdir().unwrap();
+    let instance = Instance::open(dir.path()).unwrap();
+    let config = Arc::new(Config::open(&dir.path().join("etc/test.conf"), Default::default()).unwrap());
+    let mut holder = Session::new(instance.main.clone(), config.clone(), || false, 1);
+    let mut waiter = Session::new(instance.main.clone(), config.clone(), || false, 2);
+    let mut peer = Session::new(instance.main.clone(), config, || false, 3);
+    for sql in ["CREATE ROLE original", "CREATE ROLE grp", "CREATE ROLE mem", "BEGIN",
+        "ALTER ROLE original RENAME TO retained", "CREATE ROLE original"] {
+        query(&mut holder, sql).unwrap();
+    }
+    let identities = "SELECT oid, rolname FROM pg_roles WHERE rolname IN ('original','retained') ORDER BY oid";
+    let expected = query(&mut holder, identities).unwrap();
+    assert_eq!(expected.len(), 2);
+    let job = std::thread::spawn(move || {
+        query(&mut waiter, "SET lock_timeout='10s'").unwrap();
+        query(&mut waiter, "DROP ROLE original")
+    });
+    assert!(wait_for_conflict(&instance, &job));
+    query(&mut peer, "SET lock_timeout='2s'").unwrap();
+    query(&mut peer, "GRANT grp TO mem").unwrap();
+    query(&mut holder, "COMMIT").unwrap();
+    let diag = crate::into_diagnostic(job.join().unwrap().unwrap_err()).unwrap();
+    assert_eq!(diag.state, sql_error::SqlState::INTERNAL_ERROR);
+    assert_eq!(query(&mut peer, identities).unwrap(), expected);
+}
+
+#[test]
 fn repeatable_read_rename_rechecks_a_transient_unique_key() {
     let dir = tempfile::tempdir().unwrap();
     let instance = Instance::open(dir.path()).unwrap();
@@ -1343,6 +1371,22 @@ fn drop_role_refetches_later_tuples_by_selected_oid() {
 }
 
 #[test]
+fn drop_role_sees_revoke_and_owner_transfer_after_commit() {
+    concurrent_role_change(
+        &["CREATE ROLE grp", "CREATE ROLE mem", "GRANT grp TO mem", "CREATE TABLE dep(i int)",
+          "ALTER TABLE dep OWNER TO grp", "BEGIN", "REVOKE grp FROM mem"],
+        "DROP ROLE grp",
+        &["ALTER TABLE dep OWNER TO root", "COMMIT"],
+        |session, result| {
+            result.unwrap();
+            assert!(query(session, "SELECT oid FROM pg_roles WHERE rolname='grp'").unwrap().is_empty());
+            assert_eq!(query(session, "SELECT relowner='root'::regrole FROM pg_class WHERE relname='dep'").unwrap(),
+                query(session, "SELECT true").unwrap());
+        },
+    );
+}
+
+#[test]
 fn drop_role_rolls_back_prior_deletes_on_dependency_failure() {
     concurrent_role_change(
         &["CREATE ROLE grp", "CREATE ROLE mem", "GRANT grp TO mem", "CREATE TABLE dep(i int)",
@@ -1356,4 +1400,169 @@ fn drop_role_rolls_back_prior_deletes_on_dependency_failure() {
                 query(session, "SELECT true").unwrap());
         },
     );
+}
+
+#[test]
+fn waiting_grant_leaves_unrelated_ddl_and_grants_free() {
+    concurrent_role_change(
+        &["CREATE ROLE a", "CREATE ROLE b", "CREATE ROLE c", "CREATE ROLE d", "BEGIN", "DROP ROLE a"],
+        "GRANT a TO b",
+        &["GRANT c TO d", "CREATE TABLE unrelated(i int)", "ROLLBACK"],
+        |session, result| {
+            result.unwrap();
+            assert_eq!(query(session, "SELECT pg_has_role('b','a','MEMBER'),pg_has_role('d','c','MEMBER')").unwrap(),
+                query(session, "SELECT true,false").unwrap());
+        },
+    );
+}
+
+#[test]
+fn concurrent_grants_cannot_close_a_membership_cycle() {
+    for (setup, grant) in [
+        (&["CREATE ROLE a", "CREATE ROLE b", "BEGIN", "GRANT a TO b"][..], "GRANT b TO a"),
+        (&["CREATE ROLE a", "CREATE ROLE b", "CREATE ROLE c", "CREATE ROLE d",
+           "GRANT b TO c", "GRANT d TO a", "BEGIN", "GRANT a TO b"][..], "GRANT c TO d"),
+    ] {
+        concurrent_role_change(setup, grant, &["COMMIT"], |session, result| {
+            let diag = crate::into_diagnostic(result.unwrap_err()).unwrap();
+            assert_eq!(diag.state, sql_error::SqlState::INVALID_GRANT_OPERATION);
+            assert_eq!(query(session, "SELECT pg_has_role('b','a','MEMBER'),pg_has_role('a','b','MEMBER')").unwrap(),
+                query(session, "SELECT true,false").unwrap());
+        });
+    }
+}
+
+#[test]
+fn grant_resolves_later_targets_without_inheriting_the_old_owners_rights() {
+    concurrent_role_change(
+        &["CREATE ROLE first_r", "CREATE ROLE later_r", "CREATE ROLE mem", "CREATE ROLE holder_r",
+          "CREATE TABLE audit_data(i int)", "ALTER TABLE audit_data OWNER TO later_r",
+          "BEGIN", "GRANT first_r TO holder_r"],
+        "GRANT first_r,later_r TO mem",
+        &["ALTER ROLE later_r RENAME TO retained", "CREATE ROLE later_r", "COMMIT"],
+        |session, result| {
+            result.unwrap();
+            let status = query(session, "SELECT pg_has_role('mem','later_r','MEMBER'),
+                pg_has_role('mem','retained','MEMBER'),has_table_privilege('mem','audit_data','SELECT')").unwrap();
+            assert_eq!(status, query(session, "SELECT true,false,false").unwrap());
+        },
+    );
+}
+
+#[test]
+fn revoke_missing_later_target_restores_the_first_membership() {
+    concurrent_role_change(
+        &["CREATE ROLE first_r", "CREATE ROLE later_r", "CREATE ROLE mem", "CREATE ROLE holder_r",
+          "GRANT first_r,later_r TO mem", "BEGIN", "GRANT first_r TO holder_r"],
+        "REVOKE first_r,later_r FROM mem",
+        &["ALTER ROLE later_r RENAME TO retained", "COMMIT"],
+        |session, result| {
+            let diag = crate::into_diagnostic(result.unwrap_err()).unwrap();
+            assert_eq!(diag.state, sql_error::SqlState::UNDEFINED_OBJECT);
+            let status = query(session, "SELECT pg_has_role('mem','first_r','MEMBER'),
+                pg_has_role('mem','retained','MEMBER')").unwrap();
+            assert_eq!(status, query(session, "SELECT true,true").unwrap());
+        },
+    );
+}
+
+#[test]
+fn drop_role_rescans_memberships_after_waiting_for_child_delete() {
+    let dir = tempfile::tempdir().unwrap();
+    let instance = Instance::open(dir.path()).unwrap();
+    let config = Arc::new(Config::open(&dir.path().join("etc/test.conf"), Default::default()).unwrap());
+    let mut holder = Session::new(instance.main.clone(), config.clone(), || false, 1);
+    let mut waiter = Session::new(instance.main.clone(), config.clone(), || false, 2);
+    let mut peer = Session::new(instance.main.clone(), config, || false, 3);
+    for sql in ["CREATE ROLE grp", "CREATE ROLE memb", "CREATE ROLE child", "GRANT grp TO memb",
+        "GRANT memb TO child", "BEGIN", "DROP ROLE child"] {
+        query(&mut holder, sql).unwrap();
+    }
+    let job = std::thread::spawn(move || query(&mut waiter, "DROP ROLE memb"));
+    assert!(wait_for_conflict(&instance, &job));
+    query(&mut peer, "SET lock_timeout='3s'").unwrap();
+    query(&mut peer, "REVOKE grp FROM memb").unwrap();
+    query(&mut holder, "ROLLBACK").unwrap();
+    job.join().unwrap().unwrap();
+    assert!(query(&mut peer, "SELECT oid FROM pg_roles WHERE rolname='memb'").unwrap().is_empty());
+    assert_eq!(query(&mut peer, "SELECT pg_has_role('child','grp','MEMBER')").unwrap(),
+        query(&mut peer, "SELECT false").unwrap());
+}
+
+#[test]
+fn grant_options_and_initial_members_do_not_lock_descendants() {
+    let dir = tempfile::tempdir().unwrap();
+    let instance = Instance::open(dir.path()).unwrap();
+    let config = Arc::new(Config::open(&dir.path().join("etc/test.conf"), Default::default()).unwrap());
+    let mut holder = Session::new(instance.main.clone(), config.clone(), || false, 1);
+    let mut peer = Session::new(instance.main, config, || false, 2);
+    for sql in ["CREATE ROLE grp", "CREATE ROLE mem", "CREATE ROLE leaf_user", "GRANT grp TO mem",
+        "GRANT mem TO leaf_user"] {
+        query(&mut holder, sql).unwrap();
+    }
+    query(&mut peer, "SET lock_timeout='2s'").unwrap();
+    for sql in ["GRANT grp TO mem", "GRANT grp TO mem WITH ADMIN OPTION", "CREATE ROLE new_group ROLE mem"] {
+        query(&mut holder, "BEGIN").unwrap();
+        query(&mut holder, sql).unwrap();
+        query(&mut peer, "BEGIN").unwrap();
+        query(&mut peer, "DROP ROLE leaf_user").unwrap();
+        assert!(query(&mut peer, "SELECT oid FROM pg_roles WHERE rolname='leaf_user'").unwrap().is_empty());
+        query(&mut peer, "ROLLBACK").unwrap();
+        query(&mut holder, "ROLLBACK").unwrap();
+    }
+}
+
+#[test]
+fn waiting_grant_uses_authority_checked_before_the_target_lock() {
+    let dir = tempfile::tempdir().unwrap();
+    let instance = Instance::open(dir.path()).unwrap();
+    let config = Arc::new(Config::open(&dir.path().join("etc/test.conf"), Default::default()).unwrap());
+    let mut holder = Session::new(instance.main.clone(), config.clone(), || false, 1);
+    let mut waiter = Session::new(instance.main.clone(), config, || false, 2);
+    for sql in ["CREATE ROLE grp", "CREATE ROLE manager", "CREATE ROLE mem",
+        "GRANT grp TO manager WITH ADMIN OPTION", "BEGIN", "REVOKE ADMIN OPTION FOR grp FROM manager"] {
+        query(&mut holder, sql).unwrap();
+    }
+    query(&mut waiter, "SET ROLE manager").unwrap();
+    let job = std::thread::spawn(move || query(&mut waiter, "GRANT grp TO mem"));
+    assert!(wait_for_conflict(&instance, &job));
+    query(&mut holder, "COMMIT").unwrap();
+    job.join().unwrap().unwrap();
+    assert_eq!(query(&mut holder, "SELECT pg_has_role('mem','grp','MEMBER')").unwrap(),
+        query(&mut holder, "SELECT true").unwrap());
+}
+
+#[test]
+fn role_guard_retry_keeps_earlier_memberships_atomic() {
+    for (first, second) in [("m", "g"), ("g", "m")] {
+        let dir = tempfile::tempdir().unwrap();
+        let instance = Instance::open(dir.path()).unwrap();
+        let cfg = Arc::new(Config::open(&dir.path().join("etc/test.conf"), Default::default()).unwrap());
+        let mut holder = Session::new(instance.main.clone(), cfg.clone(), || false, 1);
+        let mut waiter = Session::new(instance.main.clone(), cfg.clone(), || false, 2);
+        let mut peer = Session::new(instance.main.clone(), cfg, || false, 3);
+        for role in [first, second, "x", "y", "earlier"] {
+            query(&mut holder, &format!("CREATE ROLE {role}")).unwrap();
+        }
+        for sql in ["GRANT earlier TO m", "GRANT g TO m,y", "BEGIN", "REVOKE g FROM m"] {
+            query(&mut holder, sql).unwrap();
+        }
+        for sql in ["SET lock_timeout='4s'", "BEGIN", "GRANT m TO x"] {
+            query(&mut peer, sql).unwrap();
+        }
+        let job = std::thread::spawn(move || query(&mut waiter, "GRANT earlier,g TO m WITH ADMIN OPTION"));
+        assert!(wait_for_conflict(&instance, &job));
+        query(&mut holder, "COMMIT").unwrap();
+        let start = std::time::Instant::now();
+        while !instance.main.engine().client_is_blocked_by(2, &[3]) {
+            assert!(!job.is_finished() && start.elapsed() < std::time::Duration::from_secs(5));
+            std::thread::yield_now();
+        }
+        query(&mut peer, "REVOKE g FROM y").unwrap();
+        query(&mut peer, "COMMIT").unwrap();
+        job.join().unwrap().unwrap();
+        let roles = query(&mut holder, "SELECT pg_has_role('m','earlier','MEMBER'),
+            pg_has_role('x','g','MEMBER'),pg_has_role('y','g','MEMBER')").unwrap();
+        assert_eq!(roles, query(&mut holder, "SELECT true,true,false").unwrap());
+    }
 }
