@@ -1,0 +1,63 @@
+rust/variable-types/src/session.rs
+  s_11351a0f294d0e::t_4807f300e915e6 76-77,91,263-270,272-274,282-284
+tests/pgtest/cases/concurrency/r/role_rename_visibility.result
+  s_11351a0f294d0e::t_4807f300e915e6 1-8
+rust/sql/src/ddl.rs
+  s_11351a0f294d0e::t_4807f300e915e6 198,274-277
+rust/ddl/src/namespace.rs
+  s_11351a0f294d0e::t_4807f300e915e6 121-125
+tests/pgtest/cases/concurrency/t/role_rename_visibility.test
+  s_11351a0f294d0e::t_4807f300e915e6 1-23
+rust/parser/src/ddl.rs
+  s_11351a0f294d0e::t_4807f300e915e6 2481-2485
+rust/catalog/src/edit/role.rs
+  s_11351a0f294d0e::t_4807f300e915e6 86-113,161-167
+tests/pgtest/cases/ddl/r/role_rename_protection.result
+  s_11351a0f294d0e::t_4807f300e915e6 1-2
+rust/sql/src/session/tests.rs
+  s_11351a0f294d0e::t_4807f300e915e6 1088-1133
+tests/pgtest/cases/recovery/t/role_lifecycle_transaction.test
+  s_11351a0f294d0e::t_4807f300e915e6 8
+rust/parser/src/ast/node_kind.rs
+  s_11351a0f294d0e::t_4807f300e915e6 345
+tests/pgtest/cases/ddl/t/role_rename_identity.test
+  s_11351a0f294d0e::t_4807f300e915e6 1-24
+rust/sql/src/session/ddl.rs
+  s_11351a0f294d0e::t_4807f300e915e6 464-467
+tests/pgtest/cases/recovery/r/role_lifecycle_transaction.result
+  s_11351a0f294d0e::t_4807f300e915e6 2-4
+rust/sql/src/session.rs
+  s_11351a0f294d0e::t_4807f300e915e6 349-367,372,466-468
+rust/catalog/src/lib.rs
+  s_11351a0f294d0e::t_4807f300e915e6 340-347
+rust/sql-error/src/lib.rs
+  s_11351a0f294d0e::t_4807f300e915e6 142
+tests/pgtest/cases/ddl/t/role_rename_protection.test
+  s_11351a0f294d0e::t_4807f300e915e6 1-30
+rust/parser/src/grammar.rs
+  s_11351a0f294d0e::t_4807f300e915e6 4286-4288
+rust/sql/src/diagnostic.rs
+  s_11351a0f294d0e::t_4807f300e915e6 282-285
+tests/pgtest/cases/ddl/r/role_rename_identity.result
+  s_11351a0f294d0e::t_4807f300e915e6 1-12
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "256b4b1fc925725503cfe3ee1ae7bbbee1327da5",
+  "prompts": {},
+  "sessions": {
+    "s_11351a0f294d0e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a263b7-c404-7532-98d2-145214bafaa2",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "文田 <wentian@U-QLPQTXHR-0107.local>"
+    }
+  },
+  "trace_turns": {
+    "t_4807f300e915e6": 46,
+    "t_d96eb404b9d0d3": 46
+  }
+}
