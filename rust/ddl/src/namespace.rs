@@ -210,8 +210,8 @@ impl<S: catalog_storage::SchemaChange> Ddl<'_, S> {
         &self, roles: &[&str], members: &[&str], change: catalog::MembershipChange,
         grantor: Option<&str>, group: bool,
     ) -> error::Result<Vec<catalog::MembershipNotice>> {
-        self.execute_cluster(|catalog| Ok(catalog.change_memberships(
-            self.actor, roles, members, change, grantor, group,
+        self.storage.with_savepoint(|| Ok(catalog::ClusterCatalog.change_memberships(
+            &self.storage, self.actor, roles, members, change, grantor, group,
         )?))
     }
 
