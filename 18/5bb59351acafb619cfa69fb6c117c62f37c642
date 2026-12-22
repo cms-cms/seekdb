@@ -1,0 +1,54 @@
+rust/catalog/src/storage.rs
+  s_11351a0f294d0e::t_eab5dbccbf8a43 21-22
+rust/ddl/src/namespace.rs
+  s_11351a0f294d0e::t_4e6321de4ebd44 117
+tests/pgtest/cases/concurrency/r/membership_wait_revoke.result
+  s_11351a0f294d0e::t_848d413248f42f 5-6
+rust/sql/src/session/tests.rs
+  s_11351a0f294d0e::t_8074090b7ba6e4 311-325
+  s_11351a0f294d0e::t_b76793155a5865 261-310,326-353
+tests/pgtest/cases/concurrency/r/membership_wait_option.result
+  s_11351a0f294d0e::t_848d413248f42f 5-6
+tests/pgtest/cases/concurrency/t/membership_wait_revoke.test
+  s_11351a0f294d0e::t_848d413248f42f 25-46
+tests/pgtest/cases/concurrency/t/membership_wait_option.test
+  s_11351a0f294d0e::t_848d413248f42f 25-46
+rust/catalog/src/edit/membership.rs
+  s_11351a0f294d0e::t_4e6321de4ebd44 474-475,479,488,492,498,514-518,521,526-527,533,535-536,541-544,552-554
+  s_11351a0f294d0e::t_8074090b7ba6e4 363-380,391-395,502-510,519-520,522-525
+  s_11351a0f294d0e::t_ba2dfde96ab796 511-512
+rust/catalog/src/settings.rs
+  s_11351a0f294d0e::t_eab5dbccbf8a43 69-70,74-82,85
+tests/pgtest/cases/concurrency/r/membership_prior_grant.result
+  s_11351a0f294d0e::t_848d413248f42f 1-4
+tests/pgtest/cases/concurrency/t/membership_prior_grant.test
+  s_11351a0f294d0e::t_848d413248f42f 1-29
+rust/catalog/src/storage/locks.rs
+  s_11351a0f294d0e::t_eab5dbccbf8a43 1-51
+rust/catalog/src/edit/role.rs
+  s_11351a0f294d0e::t_eab5dbccbf8a43 80-86,89
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "185bb59351acafb619cfa69fb6c117c62f37c642",
+  "prompts": {},
+  "sessions": {
+    "s_11351a0f294d0e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a263b7-c404-7532-98d2-145214bafaa2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "文田 <wentian@U-QLPQTXHR-0107.local>"
+    }
+  },
+  "trace_turns": {
+    "t_4e6321de4ebd44": 111,
+    "t_8074090b7ba6e4": 111,
+    "t_848d413248f42f": 111,
+    "t_b76793155a5865": 111,
+    "t_c513f187167b0a": 111,
+    "t_eab5dbccbf8a43": 111
+  }
+}
