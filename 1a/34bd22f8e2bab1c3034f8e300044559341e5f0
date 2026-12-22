@@ -1,0 +1,49 @@
+tests/pgtest/cases/concurrency/t/membership_independent_ddl.test
+  s_11351a0f294d0e::t_5e417191863980 1-23
+tests/pgtest/cases/concurrency/t/membership_prior_grant.test
+  s_11351a0f294d0e::t_5e417191863980 7-8,22,31-32
+tests/pgtest/cases/concurrency/r/membership_prior_grant.result
+  s_11351a0f294d0e::t_5e417191863980 5-6
+tests/pgtest/cases/ddl/r/role_concurrent.result
+  s_11351a0f294d0e::t_5e417191863980 7-8
+rust/sql/src/session/tests.rs
+  s_11351a0f294d0e::t_55dafc4fffc6ab 389-404
+  s_11351a0f294d0e::t_50870fb0a8930a 311-345,348-388,425-439
+  s_11351a0f294d0e::t_564241e0bea356 310,405-424
+rust/catalog/src/edit/role.rs
+  s_11351a0f294d0e::t_55dafc4fffc6ab 51-61,113
+rust/ddl/src/namespace.rs
+  s_11351a0f294d0e::t_55dafc4fffc6ab 117
+rust/catalog/src/edit/membership.rs
+  s_11351a0f294d0e::t_55dafc4fffc6ab 536,545-546
+  s_11351a0f294d0e::t_bdd744d401f988 363-364,366-367,370-374,502-506,508-509,511,521-531
+  s_11351a0f294d0e::t_564241e0bea356 376-378,507,510,512-520,538-541,543-544,547-556
+tests/pgtest/cases/ddl/t/role_concurrent.test
+  s_11351a0f294d0e::t_5e417191863980 45-62
+tests/pgtest/cases/concurrency/r/membership_independent_ddl.result
+  s_11351a0f294d0e::t_5e417191863980 1-2
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "1a34bd22f8e2bab1c3034f8e300044559341e5f0",
+  "prompts": {},
+  "sessions": {
+    "s_11351a0f294d0e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a263b7-c404-7532-98d2-145214bafaa2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "文田 <wentian@U-QLPQTXHR-0107.local>"
+    }
+  },
+  "trace_turns": {
+    "t_50870fb0a8930a": 113,
+    "t_50b6db4dc01fb2": 113,
+    "t_55dafc4fffc6ab": 113,
+    "t_564241e0bea356": 113,
+    "t_5e417191863980": 113,
+    "t_bdd744d401f988": 113
+  }
+}
