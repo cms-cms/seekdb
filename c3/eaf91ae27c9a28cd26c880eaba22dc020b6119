@@ -1,0 +1,62 @@
+rust/catalog/src/edit/role.rs
+  s_11351a0f294d0e::t_c77375a05bef91 198
+  s_11351a0f294d0e::t_d6d682b5aec9f0 139-141,191-195,407,409
+rust/ddl/src/namespace.rs
+  s_11351a0f294d0e::t_c77375a05bef91 178-179
+  s_11351a0f294d0e::t_d6d682b5aec9f0 151-152,180-185,256
+tests/pgtest/cases/concurrency/t/alter_owner_after_reassign.test
+  s_11351a0f294d0e::t_3b7e1c3bd456cd 1-25
+tests/pgtest/cases/concurrency/t/drop_owned_after_reassign.test
+  s_11351a0f294d0e::t_3b7e1c3bd456cd 1-23,38-51
+  s_11351a0f294d0e::t_0c2d5780484652 24-37
+rust/catalog/src/edit/acl/defaults.rs
+  s_11351a0f294d0e::t_d6d682b5aec9f0 173-175
+rust/catalog/src/edit/ownership.rs
+  s_11351a0f294d0e::t_d6d682b5aec9f0 178-180,196,204,206,210,273-277,302
+  s_11351a0f294d0e::t_c77375a05bef91 20,141,143-149,154,158,161,173,175,181-195,197-203,207,212,214
+tests/pgtest/cases/concurrency/r/drop_owned_database_grant.result
+  s_11351a0f294d0e::t_3b7e1c3bd456cd 1-2
+tests/pgtest/cases/concurrency/t/drop_owned_database_grant.test
+  s_11351a0f294d0e::t_3b7e1c3bd456cd 1-25
+tests/pgtest/cases/concurrency/t/alter_role_drop_recipient.test
+  s_11351a0f294d0e::t_3b7e1c3bd456cd 1-28
+rust/sql/src/session/tests.rs
+  s_11351a0f294d0e::t_dbbe5826485d64 136,147-148,153,157-165,169,180-185,191-192,200,204,211-268
+  s_11351a0f294d0e::t_36e09cc990d7ae 269
+tests/pgtest/cases/concurrency/r/drop_owned_after_reassign.result
+  s_11351a0f294d0e::t_0c2d5780484652 5-6
+  s_11351a0f294d0e::t_3b7e1c3bd456cd 1-4,7-8
+tests/pgtest/cases/concurrency/r/alter_role_drop_grantee.result
+  s_11351a0f294d0e::t_3b7e1c3bd456cd 1-2
+tests/pgtest/cases/concurrency/r/alter_role_drop_recipient.result
+  s_11351a0f294d0e::t_3b7e1c3bd456cd 1-4
+tests/pgtest/cases/concurrency/t/alter_role_drop_grantee.test
+  s_11351a0f294d0e::t_3b7e1c3bd456cd 1-27
+rust/catalog/src/edit/membership.rs
+  s_11351a0f294d0e::t_d6d682b5aec9f0 267,289
+tests/pgtest/cases/concurrency/r/alter_owner_after_reassign.result
+  s_11351a0f294d0e::t_3b7e1c3bd456cd 1-2
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "c3eaf91ae27c9a28cd26c880eaba22dc020b6119",
+  "prompts": {},
+  "sessions": {
+    "s_11351a0f294d0e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a263b7-c404-7532-98d2-145214bafaa2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "文田 <wentian@U-QLPQTXHR-0107.local>"
+    }
+  },
+  "trace_turns": {
+    "t_0c2d5780484652": 103,
+    "t_3b7e1c3bd456cd": 103,
+    "t_c77375a05bef91": 103,
+    "t_d6d682b5aec9f0": 103,
+    "t_dbbe5826485d64": 103
+  }
+}
