@@ -1,0 +1,21 @@
+rust/binding/src/case.rs
+  s_c84c60aede5aa0::t_e4d1f576b62d43 78-87,89-101,104-108,110-111,113-123,152-154,157,159,162,164
+rust/binding/src/tests/postgres.rs
+  s_c84c60aede5aa0::t_0694f498f5eb32 236-275
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "771cc4041c45486b33a20d4eb96d580c35867937",
+  "prompts": {},
+  "sessions": {
+    "s_c84c60aede5aa0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27458-f994-7d51-8ccd-7fb54b48ad6e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "文田 <wentian@U-QLPQTXHR-0107.local>"
+    }
+  }
+}
