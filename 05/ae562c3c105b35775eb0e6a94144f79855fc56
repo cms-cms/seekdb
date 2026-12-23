@@ -1,0 +1,31 @@
+rust/row-format/src/codec.rs
+  s_11351a0f294d0e::t_61ef836f22e050 590,594-603,614-615
+rust/sql-types/src/postgres/builtins/procedure.rs
+  s_11351a0f294d0e::t_61ef836f22e050 210
+rust/row-format/src/keys.rs
+  s_11351a0f294d0e::t_61ef836f22e050 670
+rust/values/src/scalar_value.rs
+  s_11351a0f294d0e::t_61ef836f22e050 53-59,219,230-234,238-247,306-307,325-326,361-362,406,429-430,456
+rust/row-format/src/toast.rs
+  s_11351a0f294d0e::t_61ef836f22e050 242,250,259
+rust/sql-function/src/builtins/extended.rs
+  s_11351a0f294d0e::t_61ef836f22e050 571-574
+rust/catalog/src/resolve/toast.rs
+  s_11351a0f294d0e::t_61ef836f22e050 129
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "05ae562c3c105b35775eb0e6a94144f79855fc56",
+  "prompts": {},
+  "sessions": {
+    "s_11351a0f294d0e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a263b7-c404-7532-98d2-145214bafaa2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "文田 <wentian@U-QLPQTXHR-0107.local>"
+    }
+  }
+}
