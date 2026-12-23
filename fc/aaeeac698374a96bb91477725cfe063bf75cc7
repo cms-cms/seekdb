@@ -1,0 +1,83 @@
+rust/sql-function/src/resolve/coercion.rs
+  s_11351a0f294d0e::t_49e463875f4de2 52
+rust/parser/src/grammar.rs
+  s_11351a0f294d0e::t_9aaf8d931ea38f 1115-1117
+rust/sql/src/session/explain/json_plan.rs
+  s_11351a0f294d0e::t_6b4236ab9eff24 27,32,57-61,68-70,73,75-76,78-79,100,106-107,109,111-112,115,127,131-132,134
+  s_11351a0f294d0e::t_5b9602d98310e0 48-51,53-56,62-67,71-72,74,77,80-99,101-105,108,110,113-114,116-126,128-130,133
+rust/optimizer/src/lib.rs
+  s_11351a0f294d0e::t_5952fcd9451a7f 91-97
+rust/sql/src/session/explain/physical/details.rs
+  s_11351a0f294d0e::t_49e463875f4de2 130,132
+rust/binding/src/overload/sql_json/path.rs
+  s_11351a0f294d0e::t_d88ce1516db186 230
+  s_11351a0f294d0e::t_9aaf8d931ea38f 220-229,233
+rust/sql/src/session/explain/physical.rs
+  s_11351a0f294d0e::t_49e463875f4de2 873
+rust/scalar/src/json_table.rs
+  s_11351a0f294d0e::t_e99921b4205b81 43,171
+  s_11351a0f294d0e::t_203bd4cd7f3ee7 91-103
+rust/sql/src/session/functions.rs
+  s_11351a0f294d0e::t_e99921b4205b81 1543,1545-1551
+rust/sql-function/src/context.rs
+  s_11351a0f294d0e::t_e99921b4205b81 44
+rust/sql/src/session/explain/physical/function.rs
+  s_11351a0f294d0e::t_49e463875f4de2 26,31-35,46-48,55,106,187,190,203
+  s_11351a0f294d0e::t_203bd4cd7f3ee7 49-51,98-105,117,148-172,182-186,188-189
+  s_11351a0f294d0e::t_5952fcd9451a7f 173-181
+rust/codegen/src/query.rs
+  s_11351a0f294d0e::t_5952fcd9451a7f 829-831,1973
+rust/catalog/src/resolve/deparse/json_table.rs
+  s_11351a0f294d0e::t_5952fcd9451a7f 184,186,197
+  s_11351a0f294d0e::t_8587c9953f852b 113-116,185,187-196
+  s_11351a0f294d0e::t_fa4c5db81fdef1 1-16,21,24-25,35-37,40-41,47-49,58-59,83,123,135,147,174,179-182,199,203,207,221-223
+  s_11351a0f294d0e::t_d88ce1516db186 17-20,22-23,26-34,38-39,42-46,50-57,60-82,84-112,117-122,124-134,136-146,148-173,175-178,183,198,200-202,204-206,208-220
+rust/sql-types/src/postgres/sql_json.rs
+  s_11351a0f294d0e::t_9aaf8d931ea38f 94-96,266
+  s_11351a0f294d0e::t_d88ce1516db186 64-93
+rust/sql/src/session/explain/measured.rs
+  s_11351a0f294d0e::t_6b4236ab9eff24 96
+rust/scalar/src/lib.rs
+  s_11351a0f294d0e::t_e99921b4205b81 1569
+rust/codegen/src/query/product.rs
+  s_11351a0f294d0e::t_5952fcd9451a7f 741-767
+rust/sql/src/session/functions/json_path.rs
+  s_11351a0f294d0e::t_203bd4cd7f3ee7 26-33,55-56,110,164-172
+  s_11351a0f294d0e::t_e99921b4205b81 34-38
+rust/binding/src/overload/sql_json/table.rs
+  s_11351a0f294d0e::t_9aaf8d931ea38f 124,132
+  s_11351a0f294d0e::t_d88ce1516db186 117-123
+rust/sql/src/session/explain/physical/format.rs
+  s_11351a0f294d0e::t_6b4236ab9eff24 373-376,499-503
+  s_11351a0f294d0e::t_49e463875f4de2 42,171,177,493,504
+rust/catalog/src/resolve/deparse.rs
+  s_11351a0f294d0e::t_9aaf8d931ea38f 17,1166-1173,1949-1950
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "fcaaeeac698374a96bb91477725cfe063bf75cc7",
+  "prompts": {},
+  "sessions": {
+    "s_11351a0f294d0e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a263b7-c404-7532-98d2-145214bafaa2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "文田 <wentian@U-QLPQTXHR-0107.local>"
+    }
+  },
+  "trace_turns": {
+    "t_203bd4cd7f3ee7": 138,
+    "t_49e463875f4de2": 138,
+    "t_5952fcd9451a7f": 138,
+    "t_5b9602d98310e0": 138,
+    "t_6b4236ab9eff24": 138,
+    "t_8587c9953f852b": 138,
+    "t_9aaf8d931ea38f": 138,
+    "t_d88ce1516db186": 138,
+    "t_e99921b4205b81": 138,
+    "t_fa4c5db81fdef1": 138
+  }
+}
