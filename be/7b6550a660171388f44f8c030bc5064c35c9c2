@@ -1,0 +1,1004 @@
+rust/ddl/src/namespace.rs
+  s_11351a0f294d0e::t_5b55b3c373d170 47-50,125-126
+  s_11351a0f294d0e::t_ec0dc72156ad94 231
+  s_11351a0f294d0e::t_b9e7771f9d208c 218,223
+  s_11351a0f294d0e::t_8b76b0a99cb74c 240
+  s_11351a0f294d0e::t_29f1e33440df11 127,271-274
+  s_11351a0f294d0e::t_fd3f7d4999456f 128
+rust/sql/src/session/write/conflict.rs
+  s_11351a0f294d0e::t_bf9046712ee84a 280-283,343-346
+  s_11351a0f294d0e::t_4740062a8ee3c7 1-16,18,20-38,40-42,44-52,54-55,57-58,60-63,66-95,97-118,120-124,126,128-142,144-148,150-159,161-162,164,166-215,217-243,245-249,254-279,284-294,299-300,302-309,311,333-334,336-341,347-367,369-382,384-387,389-394
+  s_11351a0f294d0e::t_8b665355e5de4a 312-324,326-328,330,332,335
+  s_11351a0f294d0e::t_d505aa724fac30 17,19,39,43,53,56,59,64-65,96,119,125,127,143,149,160,163,165,216,244,250-253,295-298,301,310,325,329,331,342,368,383,388
+rust/catalog/src/edit/acl/defaults.rs
+  s_11351a0f294d0e::t_e9152d80ae872c 182
+  s_11351a0f294d0e::t_e06b60943ec85e 28,40,52,120-121
+  s_11351a0f294d0e::t_8b76b0a99cb74c 29,54
+rust/sql-types/src/sql_type.rs
+  s_11351a0f294d0e::t_eb0f98f4f5c616 136
+  s_11351a0f294d0e::t_372f0b2893183b 132
+tests/pgtest/cases/ddl/t/routine_domain_usage.test
+  s_11351a0f294d0e::t_ccd0bba4261849 1-22
+rust/catalog/src/edit/brin.rs
+  s_11351a0f294d0e::t_446ba12f60c764 1-59,61-78
+  s_11351a0f294d0e::t_0e71e1b4cc3a78 60
+rust/sql/src/session/functions.rs
+  s_11351a0f294d0e::t_e279c418a5df33 31,709
+  s_11351a0f294d0e::t_d8c09c9a707d0f 639
+  s_11351a0f294d0e::t_ebb741f3ab562b 32,657-658
+  s_11351a0f294d0e::t_34b9a680886e6f 313-322
+  s_11351a0f294d0e::t_e063b073da0571 393,581,663-675,698,798
+  s_11351a0f294d0e::t_52a1fb7a478084 54-90,442
+  s_11351a0f294d0e::t_446ba12f60c764 643-656
+  s_11351a0f294d0e::t_f19461381ac953 635-638,787-797
+rust/catalog/src/edit/statistics/analyze.rs
+  s_11351a0f294d0e::t_6bee7876941edc 93,96,111,114,116,126-154
+  s_11351a0f294d0e::t_7c21db09322345 24,69,89-91,98,119-120,163,211,220
+tests/pgtest/cases/concurrency/r/conflict_lock.result
+  s_11351a0f294d0e::t_38a291b95e29f8 1-4
+tests/pgtest/cases/catalog/r/shared_toast.result
+  s_11351a0f294d0e::t_650def67074077 1-2
+rust/binding/src/overload.rs
+  s_11351a0f294d0e::t_34b9a680886e6f 466,476-483
+  s_11351a0f294d0e::t_eb0f98f4f5c616 879-880,933-947
+  s_11351a0f294d0e::t_6bee7876941edc 311,799-804
+  s_11351a0f294d0e::t_372f0b2893183b 58-64
+  s_11351a0f294d0e::t_3da394ca863f6a 897-912,1007,1058-1061
+tests/pgtest/cases/ddl/r/policy_type_usage.result
+  s_11351a0f294d0e::t_6ee91eb19854dd 1-4
+tests/pgtest/cases/ddl/t/table_maintain.test
+  s_11351a0f294d0e::t_5467716db6e5e1 1-44
+tests/pgtest/cases/catalog/r/shared_catalog.result
+  s_11351a0f294d0e::t_6f5d63e20aa69c 7-8
+rust/sql/src/session/functions/privilege.rs
+  s_11351a0f294d0e::t_e279c418a5df33 99,166-168
+  s_11351a0f294d0e::t_f19461381ac953 19-44,53-69
+  s_11351a0f294d0e::t_d8c09c9a707d0f 98,125
+rust/parser/src/ast/node_kind.rs
+  s_11351a0f294d0e::t_2918e6a0e17b91 337
+  s_11351a0f294d0e::t_5b55b3c373d170 314-315
+  s_11351a0f294d0e::t_243eb5efcb9ee0 338
+  s_11351a0f294d0e::t_4143ff22bed503 405
+  s_11351a0f294d0e::t_b9e7771f9d208c 406
+  s_11351a0f294d0e::t_e9a785c96a2568 450-451
+  s_11351a0f294d0e::t_fa7a3f6fae06c1 334-336
+  s_11351a0f294d0e::t_29f1e33440df11 363
+  s_11351a0f294d0e::t_aa4c1b4de95c7f 34
+rust/catalog/src/edit/ownership.rs
+  s_11351a0f294d0e::t_e06b60943ec85e 29-32,37,71-75,306-314
+  s_11351a0f294d0e::t_72e4a5b0f2f2c1 76,84-87,340-345
+  s_11351a0f294d0e::t_aca8476d4de67b 77,315-316,346-347
+rust/row-format/src/lib.rs
+  s_11351a0f294d0e::t_8e8a8b2a97fe3a 27
+  s_11351a0f294d0e::t_d471a024e7bded 23,47
+rust/catalog-types/src/column_history.rs
+  s_11351a0f294d0e::t_372f0b2893183b 80
+rust/sql/src/session/ddl/checks.rs
+  s_11351a0f294d0e::t_b9e7771f9d208c 158
+  s_11351a0f294d0e::t_5605e2bd6747d7 169-173
+  s_11351a0f294d0e::t_2918e6a0e17b91 155,183,189-193
+rust/catalog/src/edit/policy.rs
+  s_11351a0f294d0e::t_2918e6a0e17b91 1-25,27-28,37-43,48-83
+  s_11351a0f294d0e::t_94064eedd8be3b 29-36
+  s_11351a0f294d0e::t_761aa1c2c679e3 26,44-47
+tests/pgtest/cases/ddl/t/index_owner.test
+  s_11351a0f294d0e::t_5c3ebd86e0997d 19-20
+  s_11351a0f294d0e::t_4391b60f6c9232 1-18,22,24,26,28,38-39
+  s_11351a0f294d0e::t_1da0b6576835ff 21,23,25,27
+  s_11351a0f294d0e::t_310e3c4307270c 29-37
+tests/pgtest/cases/ddl/t/large_object_privileges.test
+  s_11351a0f294d0e::t_f76c5f4adfbf92 1-17,19-28,30-44
+  s_11351a0f294d0e::t_8e8a8b2a97fe3a 18,29
+rust/catalog/src/bootstrap.rs
+  s_11351a0f294d0e::t_650def67074077 535-543
+  s_11351a0f294d0e::t_72e4a5b0f2f2c1 486
+  s_11351a0f294d0e::t_4143ff22bed503 30,384
+  s_11351a0f294d0e::t_8b76b0a99cb74c 332-336,404-407,431
+  s_11351a0f294d0e::t_390271a1b25b7b 492-498
+  s_11351a0f294d0e::t_ebb741f3ab562b 623-624
+  s_11351a0f294d0e::t_e063b073da0571 627,657
+rust/codegen/src/query.rs
+  s_11351a0f294d0e::t_88371cae53df93 250-262,271
+tests/pgtest/cases/ddl/t/role_local.test
+  s_11351a0f294d0e::t_7c21db09322345 7-8,19
+rust/parser/src/expression.rs
+  s_11351a0f294d0e::t_c9f0d63b3087a9 814
+rust/ddl/src/columns.rs
+  s_11351a0f294d0e::t_b9e7771f9d208c 30
+  s_11351a0f294d0e::t_2918e6a0e17b91 27
+tests/pgtest/cases/ddl/t/index_rebuild_order.test
+  s_11351a0f294d0e::t_429c126759d665 1-20
+tests/pgtest/cases/ddl/r/language_privileges.result
+  s_11351a0f294d0e::t_d8c09c9a707d0f 1-6
+rust/catalog/src/opclass.rs
+  s_11351a0f294d0e::t_d471a024e7bded 22,32,41,50,58,92-94
+rust/parser/src/lex.rs
+  s_11351a0f294d0e::t_a34ae0c672910f 24
+rust/executor/src/lib.rs
+  s_11351a0f294d0e::t_11cb116cf0771e 110
+tests/pgtest/cases/ddl/r/operator_restrict.result
+  s_11351a0f294d0e::t_1b9b45809a3bdc 1-4
+rust/catalog/src/relation.rs
+  s_11351a0f294d0e::t_d471a024e7bded 240-241,247
+  s_11351a0f294d0e::t_243eb5efcb9ee0 304
+  s_11351a0f294d0e::t_52a1fb7a478084 238,250
+  s_11351a0f294d0e::t_da5cbb573ef309 298
+rust/variable-types/src/settings.rs
+  s_11351a0f294d0e::t_e279c418a5df33 122,207
+  s_11351a0f294d0e::t_351d99ee8cdf80 301-304
+  s_11351a0f294d0e::t_7c21db09322345 111,113,238
+  s_11351a0f294d0e::t_da7211cf2a066c 305
+rust/parser/src/node.rs
+  s_11351a0f294d0e::t_6277d676b0c19b 382-385
+  s_11351a0f294d0e::t_96e7ec08eb4500 486-554
+tests/pgtest/cases/ddl/r/routine_domain_usage.result
+  s_11351a0f294d0e::t_ccd0bba4261849 1-2
+rust/row-format/src/expression.rs
+  s_11351a0f294d0e::t_52a1fb7a478084 19,21,28,34,40-44,58,62
+  s_11351a0f294d0e::t_5c3ebd86e0997d 49-52
+tests/pgtest/cases/ddl/r/enum_json_access.result
+  s_11351a0f294d0e::t_66003d3104dddc 1-2
+rust/catalog/src/resolve/routine.rs
+  s_11351a0f294d0e::t_d50d925d0ad9a2 63,91
+  s_11351a0f294d0e::t_b9e7771f9d208c 125,154-156,262,269-279,289
+  s_11351a0f294d0e::t_e063b073da0571 81-84
+  s_11351a0f294d0e::t_c6cf01377339cf 146,162
+  s_11351a0f294d0e::t_c9403b9d2c2958 280,288
+  s_11351a0f294d0e::t_3da394ca863f6a 351-354
+  s_11351a0f294d0e::t_ec0dc72156ad94 389-390
+  s_11351a0f294d0e::t_4143ff22bed503 39,231-233
+  s_11351a0f294d0e::t_2ca12963add248 61-62,64-71,73,76-80,85-90,92
+  s_11351a0f294d0e::t_a4590670f18073 152
+  s_11351a0f294d0e::t_c9f0d63b3087a9 137-138
+rust/sql/src/session.rs
+  s_11351a0f294d0e::t_ebb741f3ab562b 178,222
+  s_11351a0f294d0e::t_e279c418a5df33 864-871,873
+  s_11351a0f294d0e::t_b6729d084fb57f 1095
+  s_11351a0f294d0e::t_52a1fb7a478084 42
+  s_11351a0f294d0e::t_f4d196119d4ddf 392-394,580,673
+  s_11351a0f294d0e::t_d50d925d0ad9a2 189,232
+rust/sql/src/session/functions/json.rs
+  s_11351a0f294d0e::t_eb0f98f4f5c616 28,31,56
+  s_11351a0f294d0e::t_348ab7595059b7 29-30
+rust/query/src/codec.rs
+  s_11351a0f294d0e::t_c6cf01377339cf 401-424,432,450
+  s_11351a0f294d0e::t_6bee7876941edc 56,88,96
+tests/pgtest/cases/ddl/t/operator_restrict.test
+  s_11351a0f294d0e::t_1b9b45809a3bdc 1-23
+rust/sql/src/lib.rs
+  s_11351a0f294d0e::t_52a1fb7a478084 29,31
+  s_11351a0f294d0e::t_1da0b6576835ff 32-36
+rust/sql/src/session/ddl/cast.rs
+  s_11351a0f294d0e::t_2ca12963add248 66
+  s_11351a0f294d0e::t_c9f0d63b3087a9 73-79
+rust/ddl/src/view.rs
+  s_11351a0f294d0e::t_ee4b358ba350f3 61-62,65,71,73
+  s_11351a0f294d0e::t_e89622b2a24964 67
+  s_11351a0f294d0e::t_520b69b4be0384 57-60,63-64,66,68-70,72,74-84
+tests/pgtest/cases/ddl/t/toast_lifecycle.test
+  s_11351a0f294d0e::t_6bd50b21a41ac8 28
+tests/pgtest/cases/ddl/t/schema_grant_scope.test
+  s_11351a0f294d0e::t_b52d0e0c3b30b6 1-20
+rust/catalog/src/edit/role.rs
+  s_11351a0f294d0e::t_8b76b0a99cb74c 375-376
+  s_11351a0f294d0e::t_5b55b3c373d170 124-146
+  s_11351a0f294d0e::t_34b9a680886e6f 84-85,150-165,169-173
+  s_11351a0f294d0e::t_e06b60943ec85e 377-378
+  s_11351a0f294d0e::t_72e4a5b0f2f2c1 393-394
+  s_11351a0f294d0e::t_6f5d63e20aa69c 38,45-46
+rust/catalog/src/edit/database.rs
+  s_11351a0f294d0e::t_29f1e33440df11 61-80
+rust/sql/src/session/ddl/create.rs
+  s_11351a0f294d0e::t_d471a024e7bded 230-233,289-292,298-301
+  s_11351a0f294d0e::t_52a1fb7a478084 328,350
+  s_11351a0f294d0e::t_ee4b358ba350f3 179-194,329-337,340
+tests/pgtest/cases/ddl/r/internal_function.result
+  s_11351a0f294d0e::t_210d798e9c1e0f 1-6
+rust/query/src/codec/walk.rs
+  s_11351a0f294d0e::t_c9f0d63b3087a9 173,484-488
+  s_11351a0f294d0e::t_6bee7876941edc 304-310
+rust/row-store/src/lib.rs
+  s_11351a0f294d0e::t_d471a024e7bded 22
+rust/sql/src/session/ddl/routine.rs
+  s_11351a0f294d0e::t_e063b073da0571 320-324,326-329,420
+  s_11351a0f294d0e::t_c9403b9d2c2958 17,77-78,81,83,94,126,129-130
+  s_11351a0f294d0e::t_c9f0d63b3087a9 183,387-391,399-406
+  s_11351a0f294d0e::t_7d41ac589213ff 79-80,82,84-90,103-105,128,131-132,135-136,158,162,418,441,470
+  s_11351a0f294d0e::t_d50d925d0ad9a2 315-319,335-336
+  s_11351a0f294d0e::t_41e8d04ff8896a 331
+  s_11351a0f294d0e::t_eb0f98f4f5c616 174,393-398
+  s_11351a0f294d0e::t_965cdbe207a655 137-140,339-340,426,445-469
+  s_11351a0f294d0e::t_a4590670f18073 325
+  s_11351a0f294d0e::t_aafbcceafd9c6a 175,330,332-334,337-338,419
+  s_11351a0f294d0e::t_2ca12963add248 28,40-41,48,67,102,134
+  s_11351a0f294d0e::t_c6cf01377339cf 279-287,289-295,392,428
+  s_11351a0f294d0e::t_d0cdb33366b03c 471
+rust/catalog/src/edit/routine.rs
+  s_11351a0f294d0e::t_b9e7771f9d208c 21,104-105,120,132,184,263,320
+  s_11351a0f294d0e::t_c6cf01377339cf 34,137
+  s_11351a0f294d0e::t_aafbcceafd9c6a 22,170
+  s_11351a0f294d0e::t_a4590670f18073 125
+  s_11351a0f294d0e::t_965cdbe207a655 32,251-262,264-273
+  s_11351a0f294d0e::t_4cb659b474c194 74
+  s_11351a0f294d0e::t_4143ff22bed503 55-73,75-85,87-97,274
+  s_11351a0f294d0e::t_8b76b0a99cb74c 43-54,102-103,171
+  s_11351a0f294d0e::t_e063b073da0571 23,86,186
+  s_11351a0f294d0e::t_c378716e54b0d3 275
+rust/row-store/src/scan.rs
+  s_11351a0f294d0e::t_d471a024e7bded 101
+  s_11351a0f294d0e::t_71d1fb37822016 57-61,65-66
+  s_11351a0f294d0e::t_8e8a8b2a97fe3a 123-126,152
+tests/pgtest/cases/ddl/t/stats_view_grants.test
+  s_11351a0f294d0e::t_ce1176488df0d4 1-17
+tests/pgtest/cases/ddl/t/acl_input.test
+  s_11351a0f294d0e::t_81447ba8b9352e 2-12
+tests/pgtest/cases/ddl/r/view_deferred_access.result
+  s_11351a0f294d0e::t_b44769e015a124 1-2
+tests/pgtest/cases/ddl/r/schema_grant_scope.result
+  s_11351a0f294d0e::t_b52d0e0c3b30b6 1-4
+tests/pgtest/cases/ddl/t/role_attributes.test
+  s_11351a0f294d0e::t_a8589a25ed81ad 31-44
+rust/catalog/src/bootstrap/aggregate.rs
+  s_11351a0f294d0e::t_4143ff22bed503 20
+tests/pgtest/cases/ddl/r/conflict_privileges.result
+  s_11351a0f294d0e::t_38a291b95e29f8 1-10
+tests/pgtest/cases/ddl/t/policy_type_usage.test
+  s_11351a0f294d0e::t_6ee91eb19854dd 1-21,24-28
+  s_11351a0f294d0e::t_94064eedd8be3b 22-23
+rust/scalar/src/lib.rs
+  s_11351a0f294d0e::t_c6cf01377339cf 489-510,559,687,689,1021-1026,1263,1268-1269
+  s_11351a0f294d0e::t_f53cc20f95a26f 488,1270
+rust/sql/src/session/ddl.rs
+  s_11351a0f294d0e::t_2918e6a0e17b91 370-379
+  s_11351a0f294d0e::t_e06b60943ec85e 79
+  s_11351a0f294d0e::t_7c21db09322345 714-716
+  s_11351a0f294d0e::t_29f1e33440df11 554-557
+  s_11351a0f294d0e::t_fcdc58092c7dbd 217-221,919,928,930
+  s_11351a0f294d0e::t_2ca12963add248 772
+  s_11351a0f294d0e::t_5b55b3c373d170 432,440-445,606-612
+  s_11351a0f294d0e::t_b6729d084fb57f 149,295-300,369
+  s_11351a0f294d0e::t_0e9de1175cbf1e 447-465
+  s_11351a0f294d0e::t_e9152d80ae872c 420-423,425,427
+  s_11351a0f294d0e::t_8b76b0a99cb74c 38-49,80,478,494-495
+  s_11351a0f294d0e::t_ec0dc72156ad94 482,490
+  s_11351a0f294d0e::t_fa7a3f6fae06c1 678-681,992,1005-1007
+  s_11351a0f294d0e::t_4143ff22bed503 764-771,773-776
+  s_11351a0f294d0e::t_d50d925d0ad9a2 146,356
+  s_11351a0f294d0e::t_e9a785c96a2568 222-226,613,717-721,780,915-918,920,922,927,929,931
+  s_11351a0f294d0e::t_600471d5135b5e 359-360,682-683
+  s_11351a0f294d0e::t_b9e7771f9d208c 469,473,777-779
+  s_11351a0f294d0e::t_c9403b9d2c2958 145,470,475
+  s_11351a0f294d0e::t_5d22b68132077b 1008
+rust/sql/src/session/ddl/block.rs
+  s_11351a0f294d0e::t_e063b073da0571 286
+  s_11351a0f294d0e::t_29f1e33440df11 535-541,545-552
+  s_11351a0f294d0e::t_243eb5efcb9ee0 249-262,529
+  s_11351a0f294d0e::t_2ca12963add248 283-285,287,289,293,327
+  s_11351a0f294d0e::t_aafbcceafd9c6a 288,290-292
+rust/catalog/src/edit/dependencies.rs
+  s_11351a0f294d0e::t_4143ff22bed503 954-956
+  s_11351a0f294d0e::t_2918e6a0e17b91 277-285,942
+  s_11351a0f294d0e::t_0e92752c81fae1 946
+  s_11351a0f294d0e::t_e06b60943ec85e 944-945,947-951
+  s_11351a0f294d0e::t_72e4a5b0f2f2c1 930
+  s_11351a0f294d0e::t_520b69b4be0384 153,579,752,784
+rust/sql-types/src/postgres/builtins/procedure.rs
+  s_11351a0f294d0e::t_e279c418a5df33 229-233
+  s_11351a0f294d0e::t_f19461381ac953 224-226
+  s_11351a0f294d0e::t_e063b073da0571 110
+  s_11351a0f294d0e::t_ebb741f3ab562b 213-223
+  s_11351a0f294d0e::t_d8c09c9a707d0f 234-239
+  s_11351a0f294d0e::t_390271a1b25b7b 106-109
+  s_11351a0f294d0e::t_d471a024e7bded 227-228
+  s_11351a0f294d0e::t_eb0f98f4f5c616 157
+rust/sql-function/src/builtins/aggregate.rs
+  s_11351a0f294d0e::t_4cb659b474c194 66-67,78-82,94-97,160-175
+  s_11351a0f294d0e::t_2f69c9e23866d6 176
+rust/sql/src/session/functions/large_object.rs
+  s_11351a0f294d0e::t_a2d846e4b7933d 17-52,54-67,69-70,72,74-76,78-83,91,96-98,104-112,114-118,120-121,126-134,136-143,145-190,192-199,201-203
+  s_11351a0f294d0e::t_e279c418a5df33 1-16,84-90,92-95,99-103,119,122,124-125,135,200,204-207
+  s_11351a0f294d0e::t_4dce277952dea5 53,68,71,73,77,113,123,144,191
+tests/pgtest/cases/ddl/t/procedure_access.test
+  s_11351a0f294d0e::t_c9403b9d2c2958 28-32
+  s_11351a0f294d0e::t_d8b4f144f1ada3 1-27,33
+rust/ddl/src/opclass.rs
+  s_11351a0f294d0e::t_390271a1b25b7b 19-20
+rust/sql-types/src/postgres/routines.rs
+  s_11351a0f294d0e::t_e279c418a5df33 172,184-185
+  s_11351a0f294d0e::t_ebb741f3ab562b 173-181
+  s_11351a0f294d0e::t_e063b073da0571 211
+  s_11351a0f294d0e::t_b9e7771f9d208c 355-364
+  s_11351a0f294d0e::t_f19461381ac953 168-170,229-231
+  s_11351a0f294d0e::t_c9403b9d2c2958 321-354
+  s_11351a0f294d0e::t_d8c09c9a707d0f 171
+  s_11351a0f294d0e::t_d471a024e7bded 182-183
+  s_11351a0f294d0e::t_3da394ca863f6a 393-402
+rust/sql/src/diagnostic.rs
+  s_11351a0f294d0e::t_520b69b4be0384 473
+  s_11351a0f294d0e::t_e06b60943ec85e 164-165,184
+  s_11351a0f294d0e::t_34b9a680886e6f 212
+  s_11351a0f294d0e::t_8b76b0a99cb74c 187-191
+  s_11351a0f294d0e::t_6f5d63e20aa69c 475
+  s_11351a0f294d0e::t_e9152d80ae872c 207
+  s_11351a0f294d0e::t_0e92752c81fae1 163
+tests/pgtest/cases/concurrency/r/locking_select.result
+  s_11351a0f294d0e::t_d39f9dd2ac4329 1-6
+tests/pgtest/cases/catalog/r/row_description.result
+  s_11351a0f294d0e::t_c6cf01377339cf 19
+rust/catalog/src/resolve/describe.rs
+  s_11351a0f294d0e::t_e063b073da0571 113-125
+  s_11351a0f294d0e::t_e72c817190417c 633-639
+rust/binding/src/predicate.rs
+  s_11351a0f294d0e::t_6277d676b0c19b 143,189-193,241,280-299
+rust/catalog/src/edit/acl/object.rs
+  s_11351a0f294d0e::t_8b76b0a99cb74c 24,40,48,62,131-132
+  s_11351a0f294d0e::t_e06b60943ec85e 23,36,57,99-102,133
+rust/sql/src/session/ddl/opclass.rs
+  s_11351a0f294d0e::t_390271a1b25b7b 107,127-138
+  s_11351a0f294d0e::t_ec0dc72156ad94 93-94,101,109-114,119,139
+rust/ddl/src/routine.rs
+  s_11351a0f294d0e::t_4143ff22bed503 47-50
+  s_11351a0f294d0e::t_965cdbe207a655 59-62
+  s_11351a0f294d0e::t_600471d5135b5e 32,34
+rust/catalog/src/resolve/selectivity.rs
+  s_11351a0f294d0e::t_5a2ed11f6d0e46 1-21,34-42,44-48,54-65,67-98,100-109
+  s_11351a0f294d0e::t_3b0c6e28d9497d 22-33
+  s_11351a0f294d0e::t_2c42a014c62e3b 43,49-53,66,99
+rust/catalog/src/edit/acl/column.rs
+  s_11351a0f294d0e::t_0e9de1175cbf1e 260-261,265-295,305,307-308,324-327,334-336,340
+rust/catalog/src/edit/publication.rs
+  s_11351a0f294d0e::t_520b69b4be0384 122-129,139-142
+rust/sql/src/session/write.rs
+  s_11351a0f294d0e::t_b6729d084fb57f 350,367-370,550
+  s_11351a0f294d0e::t_6bd50b21a41ac8 80-88,90,170-177,180
+  s_11351a0f294d0e::t_f5fbd835c6ec3d 34,38-45,52-69,71-76,78,89,118,137,141-144,148-150,163-169,182,186-194,200-205,258-259,331,352
+  s_11351a0f294d0e::t_f4d196119d4ddf 28-29,70,77,79,140,251,254,260,306,334,353-358,375
+  s_11351a0f294d0e::t_5c3ebd86e0997d 283,466
+  s_11351a0f294d0e::t_9bdc06c28e6321 138-139
+rust/parser/src/ddl.rs
+  s_11351a0f294d0e::t_aafbcceafd9c6a 2807,2870
+  s_11351a0f294d0e::t_34b9a680886e6f 2455,2508-2510
+  s_11351a0f294d0e::t_2918e6a0e17b91 438-443
+  s_11351a0f294d0e::t_5b55b3c373d170 1567,2580,2640-2643,2646-2647
+  s_11351a0f294d0e::t_243eb5efcb9ee0 2770,2782
+  s_11351a0f294d0e::t_965cdbe207a655 2798,2809,2862-2864,2872
+  s_11351a0f294d0e::t_e9152d80ae872c 2590,2599,2655
+  s_11351a0f294d0e::t_e063b073da0571 2808,2871
+  s_11351a0f294d0e::t_ec0dc72156ad94 2405,2724
+  s_11351a0f294d0e::t_fa7a3f6fae06c1 433-437
+  s_11351a0f294d0e::t_4143ff22bed503 2830-2836
+  s_11351a0f294d0e::t_390271a1b25b7b 2411,2715-2718
+  s_11351a0f294d0e::t_b9e7771f9d208c 2614-2615,2619-2622,2632,2837-2840,2854,2859
+  s_11351a0f294d0e::t_29f1e33440df11 2483-2487
+  s_11351a0f294d0e::t_8b76b0a99cb74c 2633
+  s_11351a0f294d0e::t_fcdc58092c7dbd 279-281
+  s_11351a0f294d0e::t_c9403b9d2c2958 15,2578,2616-2618,2623-2631,2795,2855-2858
+rust/binding/src/catalog.rs
+  s_11351a0f294d0e::t_6bee7876941edc 64
+tests/pgtest/cases/ddl/t/internal_function.test
+  s_11351a0f294d0e::t_210d798e9c1e0f 1-2,4-17,19
+  s_11351a0f294d0e::t_7f4a089e390503 3,18
+rust/row-format/src/keys.rs
+  s_11351a0f294d0e::t_e72c817190417c 288-291,313
+  s_11351a0f294d0e::t_5c3ebd86e0997d 78-82,85,107,118
+  s_11351a0f294d0e::t_986eaba135248f 77
+rust/sql/src/session/ddl/create_as.rs
+  s_11351a0f294d0e::t_600471d5135b5e 18,31,35-37,100
+  s_11351a0f294d0e::t_e89622b2a24964 104-109,135-138,140-143,153-159,176-180,182-206
+  s_11351a0f294d0e::t_d50d925d0ad9a2 122,124,126,160,173,175
+  s_11351a0f294d0e::t_ee4b358ba350f3 123,125,139,144-152,161-172,174,181,207-212
+  s_11351a0f294d0e::t_ec0dc72156ad94 74
+tests/pgtest/cases/ddl/r/guarded_definer.result
+  s_11351a0f294d0e::t_02c3cef7dc2278 1-8
+rust/catalog/src/edit/namespace.rs
+  s_11351a0f294d0e::t_838dda3a2f0b8c 161-166,183-203,209-212
+  s_11351a0f294d0e::t_fcdc58092c7dbd 167-182,204-206,208,213-225,227-230
+  s_11351a0f294d0e::t_5b55b3c373d170 131-142
+rust/binding/src/tail.rs
+  s_11351a0f294d0e::t_356feb03ff986a 83,107-122,186-201
+tests/pgtest/cases/ddl/r/deferred_refresh.result
+  s_11351a0f294d0e::t_f1298b7b487676 1-8
+rust/catalog/src/edit/large_object.rs
+  s_11351a0f294d0e::t_e279c418a5df33 1-56,182-183
+  s_11351a0f294d0e::t_0e92752c81fae1 57-69,71-88,90-100,102-138,140-181
+  s_11351a0f294d0e::t_e5ca30de554aab 70,89,101,139
+tests/pgtest/cases/ddl/t/refresh_unique_predicate.test
+  s_11351a0f294d0e::t_03b291c12175c7 33-36
+  s_11351a0f294d0e::t_d85bca793b135c 27
+  s_11351a0f294d0e::t_25af2133510efd 3
+  s_11351a0f294d0e::t_2dabfdd07e0984 1-2,4-26,28-32,37
+rust/catalog/src/edit/membership.rs
+  s_11351a0f294d0e::t_6f5d63e20aa69c 93-99,114-116,122-128,191-192,245-247,267-269,510-512,518-520
+tests/pgtest/cases/catalog/t/shared_toast.test
+  s_11351a0f294d0e::t_650def67074077 1-11
+tests/pgtest/cases/ddl/t/operator_selectivity.test
+  s_11351a0f294d0e::t_fe13ba63a4e4cb 1-25
+rust/executor/src/write.rs
+  s_11351a0f294d0e::t_11cb116cf0771e 82-99,116,141
+rust/sql/src/catalog.rs
+  s_11351a0f294d0e::t_6bee7876941edc 124
+rust/sql/src/select/joins.rs
+  s_11351a0f294d0e::t_3b0c6e28d9497d 1-62,64-81,83-98,100-101,103-114,116-120,124-125,127-129,131-173,175-183,185-200,204-205,207-247,249-251,253-281,283-285,287-302,304-305
+  s_11351a0f294d0e::t_254ca8157c353f 63,82,99,102,115,121-123,126,130,174,184,201-203,206,248,252,282,286,303
+rust/parser/src/grammar.rs
+  s_11351a0f294d0e::t_4143ff22bed503 3170-3176
+  s_11351a0f294d0e::t_a4590670f18073 55-56,2887-2890,2894
+  s_11351a0f294d0e::t_71d1fb37822016 1281
+  s_11351a0f294d0e::t_b9e7771f9d208c 3177-3181,3184-3186,3188,3211-3213,3239-3240,3243,4406,4408,4412-4414
+  s_11351a0f294d0e::t_b77aeb780b26d3 4534
+  s_11351a0f294d0e::t_a3b16aa3e09346 4526
+  s_11351a0f294d0e::t_c6cf01377339cf 98,2907-2912,2916
+  s_11351a0f294d0e::t_34b9a680886e6f 4510-4513
+  s_11351a0f294d0e::t_6b99d8908dc61f 1108,1122-1123,1127-1129
+  s_11351a0f294d0e::t_e06b60943ec85e 4415-4418,4440-4441
+  s_11351a0f294d0e::t_29f1e33440df11 34,2853-2858,3343-3344
+  s_11351a0f294d0e::t_e9152d80ae872c 4394,4398,4400-4401,4427-4428,4442,4444
+  s_11351a0f294d0e::t_da5cbb573ef309 113-115,117-120,2953-2957
+  s_11351a0f294d0e::t_aa4c1b4de95c7f 1734-1745,1758-1759,1763-1769
+  s_11351a0f294d0e::t_243eb5efcb9ee0 37,2861-2863,3030-3040
+  s_11351a0f294d0e::t_96e7ec08eb4500 1701-1719
+  s_11351a0f294d0e::t_6bd50b21a41ac8 1773,1776,1779-1786,1792-1796
+  s_11351a0f294d0e::t_8b76b0a99cb74c 4419-4420
+  s_11351a0f294d0e::t_fa7a3f6fae06c1 4319-4328,4330-4336,4533
+  s_11351a0f294d0e::t_fcdc58092c7dbd 3414-3416
+  s_11351a0f294d0e::t_d50d925d0ad9a2 42-53,2879-2885
+  s_11351a0f294d0e::t_ec0dc72156ad94 3150-3151,3160
+  s_11351a0f294d0e::t_e9a785c96a2568 3412-3413,3417-3418,4171
+  s_11351a0f294d0e::t_2918e6a0e17b91 4337-4341
+  s_11351a0f294d0e::t_68ca2d2987022d 116
+  s_11351a0f294d0e::t_390271a1b25b7b 929,931,938,2763,3146,3152-3153
+  s_11351a0f294d0e::t_aafbcceafd9c6a 2835-2836,3190,3200
+  s_11351a0f294d0e::t_e063b073da0571 54,57-65,2837,2886,2891-2893,2895-2898,3191,3201,3214
+  s_11351a0f294d0e::t_5b55b3c373d170 3041,3222,3334-3336,3345,4409-4411,4507-4509
+  s_11351a0f294d0e::t_600471d5135b5e 4329
+  s_11351a0f294d0e::t_073507e016937f 4020
+  s_11351a0f294d0e::t_965cdbe207a655 2834,3195,3208,3217-3221
+  s_11351a0f294d0e::t_0e92752c81fae1 502
+tests/pgtest/cases/ddl/r/merge_access.result
+  s_11351a0f294d0e::t_7c4f17106080af 1-7
+rust/catalog/src/edit/acl/scope.rs
+  s_11351a0f294d0e::t_e9152d80ae872c 252
+  s_11351a0f294d0e::t_8b76b0a99cb74c 105-108,189-190,200-211,241,269-270
+  s_11351a0f294d0e::t_b9e7771f9d208c 123,126
+  s_11351a0f294d0e::t_e06b60943ec85e 45-50,100-104,212-215,271-275
+  s_11351a0f294d0e::t_ec0dc72156ad94 153-154,173-176,179
+  s_11351a0f294d0e::t_0e9de1175cbf1e 263
+rust/sql/src/session/explain.rs
+  s_11351a0f294d0e::t_3b0c6e28d9497d 17,41-43,48-50
+rust/sql/src/session/ddl/composite.rs
+  s_11351a0f294d0e::t_ec0dc72156ad94 200
+tests/pgtest/cases/ddl/t/enum_json_access.test
+  s_11351a0f294d0e::t_66003d3104dddc 1-19
+tests/pgtest/cases/concurrency/t/locking_select.test
+  s_11351a0f294d0e::t_d39f9dd2ac4329 1-30
+rust/ddl/src/relation.rs
+  s_11351a0f294d0e::t_0e9de1175cbf1e 33,40
+  s_11351a0f294d0e::t_7c21db09322345 69,77-80
+  s_11351a0f294d0e::t_e9a785c96a2568 70,73-75,89,101
+  s_11351a0f294d0e::t_6bee7876941edc 88,100
+rust/catalog/src/edit/table.rs
+  s_11351a0f294d0e::t_6eb7385e6b56e0 185-191
+  s_11351a0f294d0e::t_6bee7876941edc 168,172
+  s_11351a0f294d0e::t_e9a785c96a2568 139-151,165
+tests/pgtest/cases/ddl/t/table_grantor.test
+  s_11351a0f294d0e::t_635c479ac78906 1-22
+rust/sql/src/rows/write.rs
+  s_11351a0f294d0e::t_5c3ebd86e0997d 26
+  s_11351a0f294d0e::t_8b665355e5de4a 149-155,274
+tests/pgtest/cases/ddl/r/operator_selectivity.result
+  s_11351a0f294d0e::t_fe13ba63a4e4cb 1-12
+rust/sql/src/session/tests.rs
+  s_11351a0f294d0e::t_81447ba8b9352e 231-258
+  s_11351a0f294d0e::t_62d311679b3225 97-139
+  s_11351a0f294d0e::t_08d4811e565a60 164-182
+  s_11351a0f294d0e::t_d39f9dd2ac4329 96,212-230
+  s_11351a0f294d0e::t_6eb7385e6b56e0 140-163
+  s_11351a0f294d0e::t_8b665355e5de4a 183-211
+  s_11351a0f294d0e::t_2ca12963add248 1534,1546-1548,1553,1555-1557
+tests/pgtest/cases/ddl/r/brin_owner.result
+  s_11351a0f294d0e::t_9e0cd165547a1d 1-8
+rust/binding/src/sources.rs
+  s_11351a0f294d0e::t_6b99d8908dc61f 414-418,498,503,518,572-579,1241
+tests/pgtest/cases/catalog/r/system_columns.result
+  s_11351a0f294d0e::t_72e4a5b0f2f2c1 376,383
+  s_11351a0f294d0e::t_390271a1b25b7b 382
+  s_11351a0f294d0e::t_1efe3dd1cad3c8 340-345
+  s_11351a0f294d0e::t_d7f12ff5ddcf00 146-147,444-445
+rust/sql/src/ddl.rs
+  s_11351a0f294d0e::t_34b9a680886e6f 326
+  s_11351a0f294d0e::t_4143ff22bed503 118,431-434,438,752
+  s_11351a0f294d0e::t_fcdc58092c7dbd 95,595,602
+  s_11351a0f294d0e::t_29f1e33440df11 215,749-751
+  s_11351a0f294d0e::t_b9e7771f9d208c 119,435-437
+  s_11351a0f294d0e::t_e9a785c96a2568 96,593-594,596-601,603
+  s_11351a0f294d0e::t_fa7a3f6fae06c1 53,146,257-262,264-266,268-276,568
+  s_11351a0f294d0e::t_600471d5135b5e 60-70,147,263,267,567,580
+  s_11351a0f294d0e::t_243eb5efcb9ee0 193,277
+  s_11351a0f294d0e::t_2918e6a0e17b91 194,278-285
+  s_11351a0f294d0e::t_c9f0d63b3087a9 955
+  s_11351a0f294d0e::t_5b55b3c373d170 182-183,713,724-729
+tests/pgtest/cases/ddl/r/join_alias_access.result
+  s_11351a0f294d0e::t_6277d676b0c19b 1-4
+rust/catalog/src/resolve/namespace.rs
+  s_11351a0f294d0e::t_b6729d084fb57f 712-715
+  s_11351a0f294d0e::t_520b69b4be0384 605,614,696,729-731
+  s_11351a0f294d0e::t_ec0dc72156ad94 223-231,782
+  s_11351a0f294d0e::t_b9e7771f9d208c 238
+  s_11351a0f294d0e::t_52a1fb7a478084 182-185,679
+  s_11351a0f294d0e::t_5605e2bd6747d7 163-181
+  s_11351a0f294d0e::t_5b55b3c373d170 205-222
+  s_11351a0f294d0e::t_6bee7876941edc 300,305
+  s_11351a0f294d0e::t_8e8a8b2a97fe3a 657-659
+  s_11351a0f294d0e::t_5a2ed11f6d0e46 511,517,775-781
+  s_11351a0f294d0e::t_243eb5efcb9ee0 708
+  s_11351a0f294d0e::t_e9e8cb2e5de807 783
+rust/catalog/src/edit/toast.rs
+  s_11351a0f294d0e::t_650def67074077 81-82,85-92,100-106
+  s_11351a0f294d0e::t_d876b7f2a18902 83-84,93-99
+tests/pgtest/cases/ddl/t/merge_access.test
+  s_11351a0f294d0e::t_7c4f17106080af 1-33
+rust/catalog/src/edit/view.rs
+  s_11351a0f294d0e::t_520b69b4be0384 105,146-180,187-189,192-197
+  s_11351a0f294d0e::t_ee4b358ba350f3 181-186,190-191
+  s_11351a0f294d0e::t_cc6938b3abf8f5 198
+rust/catalog/src/records.rs
+  s_11351a0f294d0e::t_390271a1b25b7b 918
+  s_11351a0f294d0e::t_520b69b4be0384 736
+  s_11351a0f294d0e::t_2918e6a0e17b91 678
+  s_11351a0f294d0e::t_6bee7876941edc 739
+  s_11351a0f294d0e::t_e06b60943ec85e 667,671-674
+  s_11351a0f294d0e::t_e063b073da0571 858
+  s_11351a0f294d0e::t_72e4a5b0f2f2c1 917
+  s_11351a0f294d0e::t_8a3425c435a894 675
+rust/sql-error/src/lib.rs
+  s_11351a0f294d0e::t_c6cf01377339cf 153
+  s_11351a0f294d0e::t_e72c817190417c 137
+rust/sql/src/write.rs
+  s_11351a0f294d0e::t_11cb116cf0771e 59
+rust/catalog/src/resolve/definition.rs
+  s_11351a0f294d0e::t_4f010017991123 69
+  s_11351a0f294d0e::t_6bee7876941edc 106-109
+rust/sql/src/session/ddl/after_trigger.rs
+  s_11351a0f294d0e::t_b6729d084fb57f 1-24,30-34,36-41,45-60,65-100
+  s_11351a0f294d0e::t_da5cbb573ef309 35,42-44,61-64
+  s_11351a0f294d0e::t_02ea922ec7e6bd 25-29
+tests/pgtest/cases/ddl/t/domain_index_usage.test
+  s_11351a0f294d0e::t_eacb4a2608f17e 4,24
+  s_11351a0f294d0e::t_cd772a008bf61b 1-3,5-23,25
+rust/binding/src/lib.rs
+  s_11351a0f294d0e::t_6b99d8908dc61f 573-576,579-580,665-667,678
+rust/sql/src/rows.rs
+  s_11351a0f294d0e::t_b44769e015a124 475,478-480
+  s_11351a0f294d0e::t_71d1fb37822016 81,151,531-551
+  s_11351a0f294d0e::t_11cb116cf0771e 129
+  s_11351a0f294d0e::t_b6729d084fb57f 31
+  s_11351a0f294d0e::t_f86102eee8ef3f 552-553
+rust/catalog/src/edit/statistics/sample.rs
+  s_11351a0f294d0e::t_7c21db09322345 233
+rust/catalog/src/resolve.rs
+  s_11351a0f294d0e::t_5a2ed11f6d0e46 49
+  s_11351a0f294d0e::t_2ca12963add248 50
+rust/ddl/src/index_backfill.rs
+  s_11351a0f294d0e::t_600471d5135b5e 24,31,35
+  s_11351a0f294d0e::t_446ba12f60c764 22-23,25-30,32-34,36-38
+tests/pgtest/cases/ddl/t/owned_operator.test
+  s_11351a0f294d0e::t_78d687e8b67310 1-11
+tests/pgtest/cases/ddl/t/restricted_refresh.test
+  s_11351a0f294d0e::t_871e782759cf99 1-22
+rust/catalog/src/integrity/opclass.rs
+  s_11351a0f294d0e::t_72e4a5b0f2f2c1 30
+rust/executor/src/plan.rs
+  s_11351a0f294d0e::t_88371cae53df93 137-138
+tests/pgtest/cases/concurrency/t/conflict_lock.test
+  s_11351a0f294d0e::t_38a291b95e29f8 1-17
+tests/pgtest/cases/ddl/r/update_from_access.result
+  s_11351a0f294d0e::t_b9c6cc1dd92226 1-6
+tests/pgtest/cases/ddl/t/brin_owner.test
+  s_11351a0f294d0e::t_9e0cd165547a1d 1-25
+rust/catalog/src/integrity.rs
+  s_11351a0f294d0e::t_e06b60943ec85e 98,110,200-207,214
+  s_11351a0f294d0e::t_520b69b4be0384 311,325-326,400,435,442,1024
+  s_11351a0f294d0e::t_4143ff22bed503 651-657
+  s_11351a0f294d0e::t_446ba12f60c764 1087-1088,1095-1099,1103-1105,1109-1110
+  s_11351a0f294d0e::t_8b76b0a99cb74c 97,197-199
+  s_11351a0f294d0e::t_6eb7385e6b56e0 443-457,459
+  s_11351a0f294d0e::t_c9f0d63b3087a9 183
+  s_11351a0f294d0e::t_d876b7f2a18902 302-306,308-310,312,328-329,962-963
+  s_11351a0f294d0e::t_2918e6a0e17b91 615-626
+  s_11351a0f294d0e::t_72e4a5b0f2f2c1 120
+tests/pgtest/cases/ddl/r/index_rebuild_order.result
+  s_11351a0f294d0e::t_429c126759d665 1-7
+rust/catalog/src/storage.rs
+  s_11351a0f294d0e::t_0e92752c81fae1 163-170
+rust/catalog/src/resolve/deparse.rs
+  s_11351a0f294d0e::t_6bee7876941edc 740-745
+tests/pgtest/cases/ddl/t/conflict_privileges.test
+  s_11351a0f294d0e::t_38a291b95e29f8 1-39
+rust/binding/src/scalar.rs
+  s_11351a0f294d0e::t_ebb741f3ab562b 327-340,342-343
+  s_11351a0f294d0e::t_34b9a680886e6f 70,326,341,345,600,603
+rust/ddl/src/lib.rs
+  s_11351a0f294d0e::t_2918e6a0e17b91 80-86
+rust/query/src/lib.rs
+  s_11351a0f294d0e::t_c6cf01377339cf 192
+rust/catalog/src/edit/acl.rs
+  s_11351a0f294d0e::t_e06b60943ec85e 300,393,586
+  s_11351a0f294d0e::t_0e9de1175cbf1e 56,58-69,420,431,452-454,456,471-472,486,523,532
+  s_11351a0f294d0e::t_650def67074077 299
+  s_11351a0f294d0e::t_e9152d80ae872c 54-55,70-75,201,488-504,507-509,511,515-516
+  s_11351a0f294d0e::t_520b69b4be0384 91-95,428
+  s_11351a0f294d0e::t_356feb03ff986a 288-291
+  s_11351a0f294d0e::t_d8d348907b6a5f 57
+rust/parser/src/query.rs
+  s_11351a0f294d0e::t_6bd50b21a41ac8 248-268
+  s_11351a0f294d0e::t_6b99d8908dc61f 86,176,405,410,515
+  s_11351a0f294d0e::t_aa4c1b4de95c7f 282-312,1496-1509
+tests/pgtest/cases/ddl/t/deferred_refresh.test
+  s_11351a0f294d0e::t_f1298b7b487676 1-30
+rust/ddl/src/index.rs
+  s_11351a0f294d0e::t_6eb7385e6b56e0 355
+  s_11351a0f294d0e::t_fcdc58092c7dbd 32-35,38-74,103-109,156,158-163,165,169-193
+  s_11351a0f294d0e::t_03b291c12175c7 223
+  s_11351a0f294d0e::t_600471d5135b5e 147-148,378-381
+  s_11351a0f294d0e::t_c46c91d06f1eb0 19
+  s_11351a0f294d0e::t_838dda3a2f0b8c 36-37,75-102,110-117,194
+  s_11351a0f294d0e::t_446ba12f60c764 146,149,346
+  s_11351a0f294d0e::t_cdded93cab41e7 195
+tests/pgtest/cases/ddl/r/array_convert_grant.result
+  s_11351a0f294d0e::t_d44bab6e13cfbc 1-2
+tests/pgtest/cases/ddl/t/sql_definer_access.test
+  s_11351a0f294d0e::t_4fd9a5b9421f86 1-24
+rust/sql/src/session/ddl/restricted.rs
+  s_11351a0f294d0e::t_d50d925d0ad9a2 1-41,43-51,53,56-69
+  s_11351a0f294d0e::t_9f7eea73c6ae8a 42,52,54-55
+tests/pgtest/cases/ddl/t/guarded_definer.test
+  s_11351a0f294d0e::t_840aa30163bf20 2,4-5,8,10-11,13,15-16
+  s_11351a0f294d0e::t_02c3cef7dc2278 1,3,6-7,9,12,14,17-27
+tests/pgtest/cases/ddl/r/table_maintain.result
+  s_11351a0f294d0e::t_5467716db6e5e1 1-11
+rust/row-store/src/mutations.rs
+  s_11351a0f294d0e::t_e72c817190417c 63-64
+  s_11351a0f294d0e::t_5c3ebd86e0997d 23-24,52,54-62,128,136,148,194,207,238
+  s_11351a0f294d0e::t_d471a024e7bded 45,88-93,139,158
+tests/pgtest/cases/ddl/t/view_deferred_access.test
+  s_11351a0f294d0e::t_b44769e015a124 1-34
+rust/sql/src/session/explain/joins.rs
+  s_11351a0f294d0e::t_3b0c6e28d9497d 1-51,53-66,68-74,76-80,82-106,108-131,137-139,141-143,145-167,169-200
+  s_11351a0f294d0e::t_38c5289932f81e 52,67,75,81,107,132-136,140,144,168
+tests/pgtest/cases/ddl/r/owned_operator.result
+  s_11351a0f294d0e::t_78d687e8b67310 1-4
+rust/catalog/src/edit/index_tree.rs
+  s_11351a0f294d0e::t_310e3c4307270c 450-453
+  s_11351a0f294d0e::t_6eb7385e6b56e0 230
+tests/pgtest/cases/ddl/r/refresh_unique_predicate.result
+  s_11351a0f294d0e::t_d85bca793b135c 1-2
+rust/row-format/src/brin.rs
+  s_11351a0f294d0e::t_d471a024e7bded 1-91
+rust/sql/src/system_view.rs
+  s_11351a0f294d0e::t_e063b073da0571 50-53
+tests/pgtest/cases/ddl/r/large_object_privileges.result
+  s_11351a0f294d0e::t_f76c5f4adfbf92 1-35
+rust/binding/src/namespace.rs
+  s_11351a0f294d0e::t_6b99d8908dc61f 177,195,463-465
+  s_11351a0f294d0e::t_356feb03ff986a 321
+tests/pgtest/cases/ddl/r/aggregate_access.result
+  s_11351a0f294d0e::t_d3766d9007d233 1-4
+rust/catalog/src/descriptor.rs
+  s_11351a0f294d0e::t_6bee7876941edc 90
+  s_11351a0f294d0e::t_520b69b4be0384 87,116,400,440
+  s_11351a0f294d0e::t_52a1fb7a478084 477-479
+rust/engine/src/access.rs
+  s_11351a0f294d0e::t_e72c817190417c 163-180
+rust/catalog/src/edit/operator.rs
+  s_11351a0f294d0e::t_390271a1b25b7b 38,40-42,74,90
+  s_11351a0f294d0e::t_72e4a5b0f2f2c1 85,98-99,116-120
+  s_11351a0f294d0e::t_ec0dc72156ad94 45-50
+tests/pgtest/cases/ddl/r/sql_definer_access.result
+  s_11351a0f294d0e::t_4fd9a5b9421f86 1-4
+rust/codegen/src/lower/expression.rs
+  s_11351a0f294d0e::t_c6cf01377339cf 347-353
+tests/pgtest/cases/ddl/r/database_reassign_owned.result
+  s_11351a0f294d0e::t_ccfaea2e0dcf2b 1-4
+tests/pgtest/cases/ddl/r/stats_view_grants.result
+  s_11351a0f294d0e::t_ce1176488df0d4 1-8
+tests/pgtest/cases/ddl/t/materialized_maintain.test
+  s_11351a0f294d0e::t_a51fc0fa597976 1-6,8-18,20-36
+  s_11351a0f294d0e::t_b82e503880d16d 7,19
+rust/catalog/src/edit/trigger.rs
+  s_11351a0f294d0e::t_243eb5efcb9ee0 154-155
+  s_11351a0f294d0e::t_600471d5135b5e 21-29,103,105
+  s_11351a0f294d0e::t_da5cbb573ef309 126-127
+  s_11351a0f294d0e::t_8b76b0a99cb74c 41
+  s_11351a0f294d0e::t_e063b073da0571 66
+rust/sql/src/session/ddl/trigger.rs
+  s_11351a0f294d0e::t_243eb5efcb9ee0 75,143
+  s_11351a0f294d0e::t_da5cbb573ef309 54-55
+  s_11351a0f294d0e::t_600471d5135b5e 94-101
+tests/pgtest/cases/ddl/r/materialized_maintain.result
+  s_11351a0f294d0e::t_b82e503880d16d 8-9
+  s_11351a0f294d0e::t_a51fc0fa597976 1-7,10-13
+rust/sql/src/rows/deferred.rs
+  s_11351a0f294d0e::t_b6729d084fb57f 24-41,43-44,73,95-108,112-115,119-124,130
+  s_11351a0f294d0e::t_da5cbb573ef309 42
+tests/pgtest/cases/ddl/r/role_local.result
+  s_11351a0f294d0e::t_7c21db09322345 1-2,9-10
+rust/catalog/src/lib.rs
+  s_11351a0f294d0e::t_6f5d63e20aa69c 360-363
+  s_11351a0f294d0e::t_8b76b0a99cb74c 372-373
+  s_11351a0f294d0e::t_e06b60943ec85e 396-399,402-403
+  s_11351a0f294d0e::t_2ca12963add248 47
+  s_11351a0f294d0e::t_520b69b4be0384 492-493
+  s_11351a0f294d0e::t_34b9a680886e6f 370-371
+  s_11351a0f294d0e::t_0e92752c81fae1 400-401
+  s_11351a0f294d0e::t_e9152d80ae872c 358-359
+  s_11351a0f294d0e::t_0e9de1175cbf1e 20
+  s_11351a0f294d0e::t_52a1fb7a478084 555
+  s_11351a0f294d0e::t_600471d5135b5e 56
+tests/pgtest/cases/ddl/t/array_convert_grant.test
+  s_11351a0f294d0e::t_d44bab6e13cfbc 1-12
+rust/catalog/src/resolve/procedure.rs
+  s_11351a0f294d0e::t_4143ff22bed503 115-136
+rust/sql-types/src/postgres.rs
+  s_11351a0f294d0e::t_eb0f98f4f5c616 197
+  s_11351a0f294d0e::t_372f0b2893183b 164
+rust/sql/src/session/ddl/sql_body.rs
+  s_11351a0f294d0e::t_b6729d084fb57f 310
+  s_11351a0f294d0e::t_d5154aa4fc843b 313-316,318
+  s_11351a0f294d0e::t_da87f0a109cf0c 170,178-180,182-195,197-206,219-221,230-249,300-307,309,311
+  s_11351a0f294d0e::t_2ca12963add248 64-70,72,114,118,120,123,172-174
+  s_11351a0f294d0e::t_c9403b9d2c2958 1-17,20,22-29,33-57,59-63,73-76,78-91,111-113,119,121,130-140,260-262,264-265,267-270,273-276,278-280,282,289-295,297-299,312,319,325-329,331-338
+  s_11351a0f294d0e::t_e89622b2a24964 92-93,96-110,122
+  s_11351a0f294d0e::t_e063b073da0571 124-129,141,145,160-164,166-169,171,175-177,210,250,258-259,266,281,283-288,320-324
+  s_11351a0f294d0e::t_a4590670f18073 143,146-153,155-159,165,222-227,229,251,271-272
+  s_11351a0f294d0e::t_2215e4c609d94e 18-19,21,30-32,58,71,77,94-95,115-117,142,144,154,181,196,207-209,211-218,228,252-257,263,277,296,308,317,330
+tests/pgtest/cases/ddl/r/role_attributes.result
+  s_11351a0f294d0e::t_a8589a25ed81ad 7-17
+rust/sql/src/rows/scan.rs
+  s_11351a0f294d0e::t_8e8a8b2a97fe3a 38,275,328,330
+  s_11351a0f294d0e::t_71d1fb37822016 33,95,103,108-117,136,234,236-246,289
+tests/pgtest/cases/ddl/r/acl_input.result
+  s_11351a0f294d0e::t_81447ba8b9352e 1-8
+rust/catalog/src/resolve/cast.rs
+  s_11351a0f294d0e::t_c9f0d63b3087a9 62
+tests/pgtest/cases/ddl/r/index_owner.result
+  s_11351a0f294d0e::t_4391b60f6c9232 1-4
+rust/server/src/postgres/types.rs
+  s_11351a0f294d0e::t_372f0b2893183b 339
+tests/pgtest/cases/ddl/r/procedure_access.result
+  s_11351a0f294d0e::t_d8b4f144f1ada3 1-2
+tests/pgtest/cases/ddl/r/table_grantor.result
+  s_11351a0f294d0e::t_635c479ac78906 1-18
+rust/catalog/src/edit/cast.rs
+  s_11351a0f294d0e::t_c9f0d63b3087a9 36,44-47,124
+rust/query/src/access.rs
+  s_11351a0f294d0e::t_ebb741f3ab562b 90,94-96,98-104
+  s_11351a0f294d0e::t_d471a024e7bded 97
+rust/catalog/src/view.rs
+  s_11351a0f294d0e::t_60cee38d70237c 47-51,63-69,71-93
+  s_11351a0f294d0e::t_6f5d63e20aa69c 200-205
+  s_11351a0f294d0e::t_356feb03ff986a 206-211
+rust/catalog/src/dependency.rs
+  s_11351a0f294d0e::t_6bee7876941edc 204-210
+rust/sql/src/select.rs
+  s_11351a0f294d0e::t_e89622b2a24964 484-494,496-497,503-510,527,532
+  s_11351a0f294d0e::t_3b0c6e28d9497d 15,208-214,216-219,480,495,502,511,562-563
+  s_11351a0f294d0e::t_88371cae53df93 215
+  s_11351a0f294d0e::t_71d1fb37822016 93-95,564-579
+  s_11351a0f294d0e::t_b44769e015a124 81,416-418,425,453-455
+tests/pgtest/cases/ddl/t/update_from_access.test
+  s_11351a0f294d0e::t_b9c6cc1dd92226 1-22
+tests/pgtest/cases/ddl/t/join_alias_access.test
+  s_11351a0f294d0e::t_6277d676b0c19b 1-24
+tests/pgtest/cases/ddl/r/restricted_refresh.result
+  s_11351a0f294d0e::t_871e782759cf99 1-2
+rust/executor/src/execute/inner.rs
+  s_11351a0f294d0e::t_600471d5135b5e 219
+  s_11351a0f294d0e::t_88371cae53df93 26-31,218,220-246,345,357-362
+rust/catalog/src/edit/index_selection.rs
+  s_11351a0f294d0e::t_e9a785c96a2568 75
+  s_11351a0f294d0e::t_fcdc58092c7dbd 74,93
+  s_11351a0f294d0e::t_838dda3a2f0b8c 62,67,90,105
+rust/sql-function/src/builtins/cast.rs
+  s_11351a0f294d0e::t_372f0b2893183b 453
+  s_11351a0f294d0e::t_eb0f98f4f5c616 483
+tests/pgtest/cases/ddl/t/language_privileges.test
+  s_11351a0f294d0e::t_7f4a089e390503 4,22
+  s_11351a0f294d0e::t_d8c09c9a707d0f 1-3,5-21,23
+rust/executor/src/execute.rs
+  s_11351a0f294d0e::t_88371cae53df93 473-476,478
+  s_11351a0f294d0e::t_600471d5135b5e 477
+rust/catalog/src/resolve/metadata.rs
+  s_11351a0f294d0e::t_8b76b0a99cb74c 48,96-98
+  s_11351a0f294d0e::t_6f5d63e20aa69c 103,296-318
+  s_11351a0f294d0e::t_356feb03ff986a 392-415
+  s_11351a0f294d0e::t_e06b60943ec85e 49,99-102
+  s_11351a0f294d0e::t_60cee38d70237c 260-262
+tests/pgtest/cases/catalog/r/self_description.result
+  s_11351a0f294d0e::t_3af3e658c2af64 30,112
+  s_11351a0f294d0e::t_93bb0c0e836162 118
+  s_11351a0f294d0e::t_650def67074077 59-64,136,138,166-168,179
+tests/pgtest/cases/ddl/r/domain_index_usage.result
+  s_11351a0f294d0e::t_cd772a008bf61b 1-2
+rust/row-store/src/record.rs
+  s_11351a0f294d0e::t_5c3ebd86e0997d 18
+rust/binding/src/tests/postgres.rs
+  s_11351a0f294d0e::t_6bee7876941edc 103
+rust/codegen/src/access.rs
+  s_11351a0f294d0e::t_88371cae53df93 207-223,234
+rust/binding/src/projection.rs
+  s_11351a0f294d0e::t_372f0b2893183b 110
+rust/catalog/src/index_keys.rs
+  s_11351a0f294d0e::t_5605e2bd6747d7 96-101,161-163,301-303
+  s_11351a0f294d0e::t_52a1fb7a478084 67,71,79,102
+rust/catalog/src/edit.rs
+  s_11351a0f294d0e::t_0e9de1175cbf1e 41
+  s_11351a0f294d0e::t_e279c418a5df33 44
+  s_11351a0f294d0e::t_446ba12f60c764 16
+  s_11351a0f294d0e::t_600471d5135b5e 70
+  s_11351a0f294d0e::t_2918e6a0e17b91 86
+tests/pgtest/cases/ddl/t/database_reassign_owned.test
+  s_11351a0f294d0e::t_ccfaea2e0dcf2b 11-17,21
+  s_11351a0f294d0e::t_e88ba775818352 22
+rust/parser/src/lib.rs
+  s_11351a0f294d0e::t_d50d925d0ad9a2 98
+  s_11351a0f294d0e::t_da5cbb573ef309 99
+tests/pgtest/cases/ddl/t/aggregate_access.test
+  s_11351a0f294d0e::t_d3766d9007d233 1-19
+rust/query/src/function.rs
+  s_11351a0f294d0e::t_c6cf01377339cf 69,96-101,129
+  s_11351a0f294d0e::t_6bee7876941edc 30-35
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "be7b6550a660171388f44f8c030bc5064c35c9c2",
+  "prompts": {},
+  "sessions": {
+    "s_11351a0f294d0e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a263b7-c404-7532-98d2-145214bafaa2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "文田 <wentian@U-QLPQTXHR-0107.local>"
+    }
+  },
+  "trace_turns": {
+    "t_02c3cef7dc2278": 116,
+    "t_03b291c12175c7": 116,
+    "t_073507e016937f": 115,
+    "t_08d4811e565a60": 116,
+    "t_0e92752c81fae1": 115,
+    "t_0e9de1175cbf1e": 115,
+    "t_11cb116cf0771e": 115,
+    "t_1b9b45809a3bdc": 115,
+    "t_1da0b6576835ff": 116,
+    "t_1efe3dd1cad3c8": 115,
+    "t_210d798e9c1e0f": 115,
+    "t_243eb5efcb9ee0": 116,
+    "t_25af2133510efd": 116,
+    "t_2918e6a0e17b91": 116,
+    "t_29f1e33440df11": 115,
+    "t_2ca12963add248": 116,
+    "t_2dabfdd07e0984": 116,
+    "t_310e3c4307270c": 116,
+    "t_348ab7595059b7": 116,
+    "t_34b9a680886e6f": 115,
+    "t_351d99ee8cdf80": 115,
+    "t_356feb03ff986a": 115,
+    "t_372f0b2893183b": 115,
+    "t_38a291b95e29f8": 115,
+    "t_390271a1b25b7b": 115,
+    "t_3af3e658c2af64": 115,
+    "t_3b0c6e28d9497d": 116,
+    "t_3da394ca863f6a": 116,
+    "t_4143ff22bed503": 115,
+    "t_41e8d04ff8896a": 115,
+    "t_429c126759d665": 116,
+    "t_4391b60f6c9232": 116,
+    "t_446ba12f60c764": 116,
+    "t_4740062a8ee3c7": 115,
+    "t_4cb659b474c194": 115,
+    "t_4f010017991123": 116,
+    "t_4fd9a5b9421f86": 115,
+    "t_520b69b4be0384": 116,
+    "t_52a1fb7a478084": 116,
+    "t_5467716db6e5e1": 115,
+    "t_5605e2bd6747d7": 116,
+    "t_5a2ed11f6d0e46": 116,
+    "t_5b55b3c373d170": 115,
+    "t_5c3ebd86e0997d": 116,
+    "t_600471d5135b5e": 116,
+    "t_60cee38d70237c": 116,
+    "t_6277d676b0c19b": 115,
+    "t_62d311679b3225": 116,
+    "t_635c479ac78906": 115,
+    "t_650def67074077": 115,
+    "t_66003d3104dddc": 116,
+    "t_68ca2d2987022d": 116,
+    "t_6b99d8908dc61f": 115,
+    "t_6bd50b21a41ac8": 115,
+    "t_6bee7876941edc": 116,
+    "t_6eb7385e6b56e0": 116,
+    "t_6ee91eb19854dd": 116,
+    "t_6f5d63e20aa69c": 115,
+    "t_71d1fb37822016": 115,
+    "t_72e4a5b0f2f2c1": 116,
+    "t_78d687e8b67310": 116,
+    "t_7c21db09322345": 115,
+    "t_7c4f17106080af": 115,
+    "t_7d41ac589213ff": 115,
+    "t_7f4a089e390503": 115,
+    "t_81447ba8b9352e": 115,
+    "t_838dda3a2f0b8c": 115,
+    "t_840aa30163bf20": 116,
+    "t_871e782759cf99": 116,
+    "t_88371cae53df93": 116,
+    "t_8b665355e5de4a": 115,
+    "t_8b76b0a99cb74c": 115,
+    "t_8e8a8b2a97fe3a": 115,
+    "t_91fad1a9a0a681": 115,
+    "t_93bb0c0e836162": 116,
+    "t_94064eedd8be3b": 116,
+    "t_965cdbe207a655": 115,
+    "t_96e7ec08eb4500": 115,
+    "t_9e0cd165547a1d": 116,
+    "t_a2d846e4b7933d": 115,
+    "t_a34ae0c672910f": 115,
+    "t_a3b16aa3e09346": 115,
+    "t_a4590670f18073": 116,
+    "t_a51fc0fa597976": 116,
+    "t_a8589a25ed81ad": 115,
+    "t_aa4c1b4de95c7f": 115,
+    "t_aafbcceafd9c6a": 115,
+    "t_b44769e015a124": 115,
+    "t_b52d0e0c3b30b6": 115,
+    "t_b6729d084fb57f": 116,
+    "t_b77aeb780b26d3": 115,
+    "t_b82e503880d16d": 116,
+    "t_b9c6cc1dd92226": 115,
+    "t_b9e7771f9d208c": 115,
+    "t_bf9046712ee84a": 115,
+    "t_c46c91d06f1eb0": 115,
+    "t_c6cf01377339cf": 116,
+    "t_c9403b9d2c2958": 116,
+    "t_c9f0d63b3087a9": 116,
+    "t_ccd0bba4261849": 116,
+    "t_ccfaea2e0dcf2b": 115,
+    "t_cd772a008bf61b": 116,
+    "t_ce1176488df0d4": 116,
+    "t_d3766d9007d233": 115,
+    "t_d39f9dd2ac4329": 115,
+    "t_d44bab6e13cfbc": 115,
+    "t_d471a024e7bded": 116,
+    "t_d50d925d0ad9a2": 116,
+    "t_d5154aa4fc843b": 116,
+    "t_d7f12ff5ddcf00": 116,
+    "t_d85bca793b135c": 116,
+    "t_d876b7f2a18902": 115,
+    "t_d8b4f144f1ada3": 115,
+    "t_d8c09c9a707d0f": 115,
+    "t_da5cbb573ef309": 116,
+    "t_da87f0a109cf0c": 116,
+    "t_e063b073da0571": 116,
+    "t_e06b60943ec85e": 115,
+    "t_e279c418a5df33": 115,
+    "t_e72c817190417c": 115,
+    "t_e89622b2a24964": 116,
+    "t_e9152d80ae872c": 115,
+    "t_e9a785c96a2568": 115,
+    "t_eacb4a2608f17e": 116,
+    "t_eb0f98f4f5c616": 116,
+    "t_ebb741f3ab562b": 115,
+    "t_ec0dc72156ad94": 116,
+    "t_ee4b358ba350f3": 116,
+    "t_f1298b7b487676": 116,
+    "t_f19461381ac953": 115,
+    "t_f4d196119d4ddf": 115,
+    "t_f5fbd835c6ec3d": 115,
+    "t_f76c5f4adfbf92": 115,
+    "t_fa7a3f6fae06c1": 116,
+    "t_fcdc58092c7dbd": 116,
+    "t_fe13ba63a4e4cb": 116
+  }
+}
