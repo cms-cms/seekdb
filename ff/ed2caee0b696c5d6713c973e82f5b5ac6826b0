@@ -1,0 +1,21 @@
+tests/pgtest/cases/ddl/t/range_semantics.test
+  s_11351a0f294d0e::t_10f9d4808db95d 1-25
+tests/pgtest/cases/ddl/r/range_semantics.result
+  s_11351a0f294d0e::t_10f9d4808db95d 1-29
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "ffed2caee0b696c5d6713c973e82f5b5ac6826b0",
+  "prompts": {},
+  "sessions": {
+    "s_11351a0f294d0e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a263b7-c404-7532-98d2-145214bafaa2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "文田 <wentian@U-QLPQTXHR-0107.local>"
+    }
+  }
+}
