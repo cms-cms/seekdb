@@ -1,0 +1,45 @@
+rust/binding/src/case.rs
+  s_c84c60aede5aa0::t_228422ccbaa7ed 80-81,83-86,91,95-106,113,154,167
+rust/binding/src/overload.rs
+  s_c84c60aede5aa0::t_885bea30ca3add 294,297,306,324,328,355-364,1047-1056,1130-1131
+rust/codegen/src/lower/expression.rs
+  s_c84c60aede5aa0::t_681f2a143e5acc 239-248
+rust/scalar/src/filter_constants.rs
+  s_c84c60aede5aa0::t_b28dca7ea2656c 38-49
+rust/sql/src/select.rs
+  s_c84c60aede5aa0::t_62de0c0287ad01 54-114,116-119,122-159,161-168,170,172,1398,1400-1403
+rust/sql/src/session/explain/physical.rs
+  s_c84c60aede5aa0::t_b5b066b6ad20ea 2995-2998
+rust/sql/src/session/explain/physical/expressions.rs
+  s_c84c60aede5aa0::t_87e3369ad238fb 306-340,632-648,1221-1224,1319-1323,1325-1334
+rust/sql/src/session/tests/simple_case.rs
+  s_c84c60aede5aa0::t_a788f334256880 104-150,186-224
+tests/pgtest/cases/ddl/r/bpchar_index.result
+  s_c84c60aede5aa0::t_e0f1f444e6c22b 2,4
+tests/pgtest/cases/dml/r/in_constant_plan.result
+  s_c84c60aede5aa0::t_e9eb943edcdb77 3,6,9
+tests/pgtest/cases/dml/r/limit_verbose.result
+  s_c84c60aede5aa0::t_382d9cc1d1462e 3,7-8,10
+tests/pgtest/cases/dml/r/physical_aggregate.result
+  s_c84c60aede5aa0::t_f2fe9518b66d38 96
+tests/pgtest/cases/dml/r/physical_set_sample.result
+  s_c84c60aede5aa0::t_86696fb5f14765 153,164,170
+tests/pgtest/cases/dml/r/set_filter_pushdown.result
+  s_c84c60aede5aa0::t_faf49c69dd67e2 62
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "1d9da4707c295290c09e0505cc2a4d618c7b4dcf",
+  "prompts": {},
+  "sessions": {
+    "s_c84c60aede5aa0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27458-f994-7d51-8ccd-7fb54b48ad6e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "文田 <wentian@U-QLPQTXHR-0107.local>"
+    }
+  }
+}
