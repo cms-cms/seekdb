@@ -1,0 +1,128 @@
+tests/pgtest/cases/ddl/t/table_grantor.test
+  s_11351a0f294d0e::t_bc3a39d34da8b0 21-27
+tests/pgtest/cases/ddl/r/language_privileges.result
+  s_11351a0f294d0e::t_f94ba09d2f1c43 7-8
+tests/pgtest/cases/ddl/t/table_maintain.test
+  s_11351a0f294d0e::t_bc3a39d34da8b0 42-51
+tests/pgtest/cases/ddl/t/schema_grant_scope.test
+  s_11351a0f294d0e::t_bc3a39d34da8b0 11-16,18-23
+tests/pgtest/cases/ddl/t/domain_index_usage.test
+  s_11351a0f294d0e::t_852644e20e9a99 20-26
+tests/pgtest/cases/ddl/t/restricted_refresh.test
+  s_11351a0f294d0e::t_bc3a39d34da8b0 18-20
+tests/pgtest/cases/ddl/r/view_deferred_access.result
+  s_11351a0f294d0e::t_f94ba09d2f1c43 3-4
+tests/pgtest/cases/ddl/r/internal_function.result
+  s_11351a0f294d0e::t_f94ba09d2f1c43 7-8
+tests/pgtest/cases/ddl/r/array_convert_grant.result
+  s_11351a0f294d0e::t_f94ba09d2f1c43 3-4
+tests/pgtest/cases/ddl/r/operator_selectivity.result
+  s_11351a0f294d0e::t_f94ba09d2f1c43 13-17
+tests/pgtest/cases/catalog/r/shared_toast.result
+  s_11351a0f294d0e::t_f94ba09d2f1c43 3-4
+tests/pgtest/cases/catalog/t/shared_toast.test
+  s_11351a0f294d0e::t_852644e20e9a99 11-16
+tests/pgtest/cases/ddl/r/materialized_maintain.result
+  s_11351a0f294d0e::t_f94ba09d2f1c43 12-15
+tests/pgtest/cases/ddl/t/index_rebuild_order.test
+  s_11351a0f294d0e::t_852644e20e9a99 12-18,20
+tests/pgtest/cases/ddl/t/operator_restrict.test
+  s_11351a0f294d0e::t_bc3a39d34da8b0 19-27
+tests/pgtest/cases/ddl/t/guarded_definer.test
+  s_11351a0f294d0e::t_852644e20e9a99 27-32
+tests/pgtest/cases/ddl/t/join_alias_access.test
+  s_11351a0f294d0e::t_852644e20e9a99 23-26
+tests/pgtest/cases/ddl/t/brin_owner.test
+  s_11351a0f294d0e::t_852644e20e9a99 13-14
+tests/pgtest/cases/ddl/t/enum_json_access.test
+  s_11351a0f294d0e::t_852644e20e9a99 16-19
+tests/pgtest/cases/concurrency/t/locking_select.test
+  s_11351a0f294d0e::t_852644e20e9a99 29-34
+tests/pgtest/cases/ddl/t/procedure_access.test
+  s_11351a0f294d0e::t_bc3a39d34da8b0 26-34
+tests/pgtest/cases/ddl/t/materialized_maintain.test
+  s_11351a0f294d0e::t_bc3a39d34da8b0 24-33
+tests/pgtest/cases/ddl/r/refresh_unique_predicate.result
+  s_11351a0f294d0e::t_4ed7d71f3b14c0 3-6
+tests/pgtest/cases/ddl/r/restricted_refresh.result
+  s_11351a0f294d0e::t_f94ba09d2f1c43 1-2
+tests/pgtest/cases/ddl/t/language_privileges.test
+  s_11351a0f294d0e::t_852644e20e9a99 19-29
+tests/pgtest/cases/ddl/t/view_deferred_access.test
+  s_11351a0f294d0e::t_bc3a39d34da8b0 31-37
+tests/pgtest/cases/ddl/r/schema_grant_scope.result
+  s_11351a0f294d0e::t_f94ba09d2f1c43 3-4
+tests/pgtest/cases/concurrency/t/conflict_lock.test
+  s_11351a0f294d0e::t_852644e20e9a99 17-25
+tests/pgtest/cases/ddl/r/table_grantor.result
+  s_11351a0f294d0e::t_f94ba09d2f1c43 19-20
+tests/pgtest/cases/ddl/r/guarded_definer.result
+  s_11351a0f294d0e::t_f94ba09d2f1c43 9-12
+tests/pgtest/cases/ddl/r/index_rebuild_order.result
+  s_11351a0f294d0e::t_f94ba09d2f1c43 6-9
+tests/pgtest/cases/ddl/t/aggregate_access.test
+  s_11351a0f294d0e::t_852644e20e9a99 18-22
+tests/pgtest/cases/ddl/t/conflict_privileges.test
+  s_11351a0f294d0e::t_852644e20e9a99 38-44
+tests/pgtest/cases/ddl/t/index_owner.test
+  s_11351a0f294d0e::t_852644e20e9a99 24-29
+tests/pgtest/cases/concurrency/r/conflict_lock.result
+  s_11351a0f294d0e::t_f94ba09d2f1c43 5-8
+tests/pgtest/cases/ddl/t/sql_definer_access.test
+  s_11351a0f294d0e::t_bc3a39d34da8b0 22-31
+tests/pgtest/cases/ddl/r/sql_definer_access.result
+  s_11351a0f294d0e::t_f94ba09d2f1c43 5-8
+tests/pgtest/cases/ddl/r/conflict_privileges.result
+  s_11351a0f294d0e::t_f94ba09d2f1c43 11-14
+tests/pgtest/cases/ddl/r/routine_domain_usage.result
+  s_11351a0f294d0e::t_f94ba09d2f1c43 3-4
+tests/pgtest/cases/ddl/t/stats_view_grants.test
+  s_11351a0f294d0e::t_bc3a39d34da8b0 17-22
+tests/pgtest/cases/ddl/t/policy_type_usage.test
+  s_11351a0f294d0e::t_bc3a39d34da8b0 20-25
+tests/pgtest/cases/ddl/r/policy_type_usage.result
+  s_11351a0f294d0e::t_f94ba09d2f1c43 3-4
+tests/pgtest/cases/ddl/t/operator_selectivity.test
+  s_11351a0f294d0e::t_bc3a39d34da8b0 21-26
+tests/pgtest/cases/ddl/t/routine_domain_usage.test
+  s_11351a0f294d0e::t_bc3a39d34da8b0 17-22
+tests/pgtest/cases/ddl/r/update_from_access.result
+  s_11351a0f294d0e::t_f94ba09d2f1c43 7-9
+tests/pgtest/cases/ddl/r/enum_json_access.result
+  s_11351a0f294d0e::t_f94ba09d2f1c43 3-4
+tests/pgtest/cases/ddl/t/array_convert_grant.test
+  s_11351a0f294d0e::t_852644e20e9a99 12-14
+tests/pgtest/cases/concurrency/r/locking_select.result
+  s_11351a0f294d0e::t_f94ba09d2f1c43 7-8
+tests/pgtest/cases/ddl/t/refresh_unique_predicate.test
+  s_11351a0f294d0e::t_bc3a39d34da8b0 33-35,37
+  s_11351a0f294d0e::t_f94ba09d2f1c43 36
+tests/pgtest/cases/ddl/t/update_from_access.test
+  s_11351a0f294d0e::t_bc3a39d34da8b0 21-26
+tests/pgtest/cases/ddl/t/owned_operator.test
+  s_11351a0f294d0e::t_bc3a39d34da8b0 9-15
+tests/pgtest/cases/ddl/r/index_owner.result
+  s_11351a0f294d0e::t_f94ba09d2f1c43 1-4
+tests/pgtest/cases/ddl/r/owned_operator.result
+  s_11351a0f294d0e::t_f94ba09d2f1c43 3-6
+tests/pgtest/cases/ddl/r/join_alias_access.result
+  s_11351a0f294d0e::t_f94ba09d2f1c43 5-6
+tests/pgtest/cases/ddl/t/internal_function.test
+  s_11351a0f294d0e::t_852644e20e9a99 7-11,21
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "2d67d686b0e30df90b9d46c505fa11c1e0845e71",
+  "prompts": {},
+  "sessions": {
+    "s_11351a0f294d0e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a263b7-c404-7532-98d2-145214bafaa2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "文田 <wentian@U-QLPQTXHR-0107.local>"
+    }
+  }
+}
