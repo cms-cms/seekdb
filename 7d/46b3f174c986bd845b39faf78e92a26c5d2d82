@@ -1,0 +1,54 @@
+rust/sql/src/session/explain/physical/index.rs
+  s_11351a0f294d0e::t_f57732e2098779 228-233
+tests/pgtest/cases/dml/r/derived_scalar_reuse.result
+  s_11351a0f294d0e::t_40737e53ba64c1 6,9,29,34
+rust/scalar/src/lib.rs
+  s_11351a0f294d0e::t_9ab98a88670b59 664,804,1634
+rust/row-format/src/keys.rs
+  s_11351a0f294d0e::t_f57732e2098779 147-158
+tests/pgtest/cases/dml/r/cte_scan_paths.result
+  s_11351a0f294d0e::t_40737e53ba64c1 3,6
+rust/sql/src/rows/scan.rs
+  s_11351a0f294d0e::t_f57732e2098779 817,940-966
+  s_11351a0f294d0e::t_4fd6b40b51f99f 967
+tests/pgtest/cases/dml/r/cte_product_filter.result
+  s_11351a0f294d0e::t_40737e53ba64c1 3,5
+rust/sql/src/select/range.rs
+  s_11351a0f294d0e::t_3cb3d054e2c6c5 17-30,32,34-39,41,48-50,54-69,71,75,77-81,83-87,89-91,96-112,114-115,117-119,121-125,130-137,139-153,161-167,170-224,227-243
+  s_11351a0f294d0e::t_7a3a0f9c0ff4bc 1-16,31,33,40,42-47,51-53,70,72-74,76,82,88,92-95,113,116,120,126-129,138,154-160,168-169,225-226,244-245
+rust/codegen/src/query.rs
+  s_11351a0f294d0e::t_9f8a98808ff958 4077
+  s_11351a0f294d0e::t_f57732e2098779 4075-4076,4078-4084
+rust/codegen/src/lower/expression.rs
+  s_11351a0f294d0e::t_9ab98a88670b59 474,476
+rust/query/src/sql_type.rs
+  s_11351a0f294d0e::t_c5888c96a29510 58-59,90-92
+rust/sql/src/rows.rs
+  s_11351a0f294d0e::t_9ab98a88670b59 822
+rust/sql/src/select.rs
+  s_11351a0f294d0e::t_9ab98a88670b59 19,137,1298
+rust/executor/src/plan.rs
+  s_11351a0f294d0e::t_f57732e2098779 54-60
+rust/sql/src/session/explain/physical/expressions.rs
+  s_11351a0f294d0e::t_9ab98a88670b59 566-577,616-628,817-818,1374
+rust/catalog/src/resolve/selectivity.rs
+  s_11351a0f294d0e::t_f57732e2098779 22-40
+rust/sql/src/rows/tuple.rs
+  s_11351a0f294d0e::t_f57732e2098779 534-565,589-593
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "7d46b3f174c986bd845b39faf78e92a26c5d2d82",
+  "prompts": {},
+  "sessions": {
+    "s_11351a0f294d0e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a263b7-c404-7532-98d2-145214bafaa2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "文田 <wentian@U-QLPQTXHR-0107.local>"
+    }
+  }
+}
