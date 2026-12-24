@@ -1,0 +1,418 @@
+Cargo.lock
+  h_d52e93c5978515 466,977-978,980,982,984,986,1086-1097
+Cargo.toml
+  h_d52e93c5978515 32,86
+rust/codegen/src/lib.rs
+  h_d52e93c5978515 15,17-26,28-32,34-50,59,68
+rust/codegen/src/output.rs
+  h_d52e93c5978515 1-91
+rust/codegen/src/write.rs
+  h_d52e93c5978515 50,53-54,80,91,104
+rust/executor/Cargo.toml
+  h_d52e93c5978515 8
+rust/executor/src/execute.rs
+  h_d52e93c5978515 17
+rust/executor/src/execute/apply.rs
+  h_d52e93c5978515 16
+rust/executor/src/execute/state.rs
+  h_d52e93c5978515 17
+rust/executor/src/groups/window.rs
+  h_d52e93c5978515 103-115
+rust/executor/src/lib.rs
+  h_d52e93c5978515 15-30
+rust/executor/src/projection.rs
+  h_d52e93c5978515 64-65,67-85,88-89,104,120
+rust/executor/src/projection/tests.rs
+  h_d52e93c5978515 15
+rust/optimizer/Cargo.toml
+  h_d52e93c5978515 12-20
+rust/optimizer/plan/Cargo.toml
+  h_d52e93c5978515 1-13
+rust/optimizer/plan/src/aggregate.rs
+  h_d52e93c5978515 85,89,103
+rust/optimizer/plan/src/lib.rs
+  h_d52e93c5978515 15-18,185-187,191,495,548,1039,1087-1143
+rust/optimizer/src/lib.rs
+  h_d52e93c5978515 15,17,19-49
+rust/optimizer/src/logical_optimizer/mod.rs
+  h_d52e93c5978515 1-69
+rust/optimizer/src/logical_optimizer/predicate.rs
+  h_d52e93c5978515 1-167
+rust/optimizer/src/logical_optimizer/push_down.rs
+  h_d52e93c5978515 1-121
+rust/optimizer/src/logical_optimizer/rules.rs
+  h_d52e93c5978515 1-165
+rust/optimizer/src/logical_optimizer/tree.rs
+  h_d52e93c5978515 1-193
+rust/optimizer/src/logical_plan/cte.rs
+  h_d52e93c5978515 19
+rust/optimizer/src/logical_plan/join.rs
+  h_d52e93c5978515 1-82
+rust/optimizer/src/logical_plan/mod.rs
+  h_d52e93c5978515 1-1103
+rust/optimizer/src/logical_plan/nodes.rs
+  h_d52e93c5978515 68-98,135,171
+rust/optimizer/src/logical_plan/source.rs
+  h_d52e93c5978515 1-320
+rust/optimizer/src/physical_planner/access.rs
+  h_d52e93c5978515 25-29,34,40-41,68-69,76-77,88,107-108,129,135,144
+rust/optimizer/src/physical_planner/access/fulltext.rs
+  h_d52e93c5978515 21
+rust/optimizer/src/physical_planner/block.rs
+  h_d52e93c5978515 1-195
+rust/optimizer/src/physical_planner/catalog.rs
+  h_d52e93c5978515 1-563
+rust/optimizer/src/physical_planner/catalog_paths.rs
+  h_d52e93c5978515 17-18,23,27-31,109,112,165,182
+rust/optimizer/src/physical_planner/cost.rs
+  h_d52e93c5978515 17,24,30,35,37,44,54-59,63-64,68-70
+rust/optimizer/src/physical_planner/join/membership.rs
+  h_d52e93c5978515 1-259
+rust/optimizer/src/physical_planner/join/mod.rs
+  h_d52e93c5978515 15,17-41,50-72,74-75,77-102,106-115,118,166-176,178-185,188-192,194-196,199-203,207,210,213-237,239-258,260-300,302,304-322,324-325,327-370,372,374-381,383-384,386-421,423-452,454-457,460-472
+rust/optimizer/src/physical_planner/join/pair.rs
+  h_d52e93c5978515 16-21,30,33-37,40-49,52-61,63,65-74,79-84,87,90,99,121,124-126,129-136,143-146,150,160-164,169-173,187,207,211-217,219,228-229,235,242,245,248,257,261,266,270-276,281,284,289-298,301,304,307-308,311,315-323,327-339
+rust/optimizer/src/physical_planner/join/partition_exists.rs
+  h_d52e93c5978515 18,26,28,34,39,44,51,61,88-89,138,147,151,165-166,196,198-200,249-253,256,258-262,276,279
+rust/optimizer/src/physical_planner/join/placement.rs
+  h_d52e93c5978515 1-181
+rust/optimizer/src/physical_planner/lower.rs
+  h_d52e93c5978515 19,24,41,48,56,81,83,89,204,269-270,291,445-446,454-456,665,817,892-895,1115,1124,1151,1193,1269,1276,1278,1302,1392,1454,1462,1595,1601,1613,1670,1690,1726,1854,1873,1987,2005
+rust/optimizer/src/physical_planner/lower/aggregate_order.rs
+  h_d52e93c5978515 145-148,151,157-158,174,176,178-179
+rust/optimizer/src/physical_planner/lower/expression.rs
+  h_d52e93c5978515 56,72,108-110,112,114,126,129,188,911,932,1063,1183
+rust/optimizer/src/physical_planner/lower/group_parameters.rs
+  h_d52e93c5978515 20
+rust/optimizer/src/physical_planner/lower/grouped_window.rs
+  h_d52e93c5978515 76,97-99,138
+rust/optimizer/src/physical_planner/lower/projection.rs
+  h_d52e93c5978515 19,29,32-33,251
+rust/optimizer/src/physical_planner/lower/set.rs
+  h_d52e93c5978515 17,22,27-28,125,127,135,147,149,173
+rust/optimizer/src/physical_planner/mod.rs
+  h_d52e93c5978515 1-94
+rust/optimizer/src/physical_planner/query.rs
+  h_d52e93c5978515 70-72,78-83,95,132,156,202,217,263,270,276,280,286,317-330,342,344-346,376-378,380,418-423,777-778,881-886,898-899,919,943,945,951,953,965,1004,1094,1226-1233,1238,1258,1261,1263,1588,1592,1596,1598,1603,1605,1608,1614,1616,1625,1630,1644,1762-1763,1768,1779,1805,1810,1827,1832-1833,1838-1840,1845,1853,1855,1862,1865,1867,1870,1903,1911-1912,1949,1954,1958,1962,2058,2063-2064,2067,2074,2076-2077,2156,2162,2194,2209-2210,2222-2232,2321,2326,2372-2376,2440-2442,2452,2484,2493,2499,2527,2571,2579,2593,2602,2613-2614,2616-2617,2637,2653,2697,2707,2730,2748,2771,2786,2789-2792,2810,2822-2823,2841,2845,2847,2855,2864,2876,2883,2898,2936,2957,2959-2961,2964,2966,3208-3217,3406,3434,3462,3542,3575,3601,3684,3687,3700,3703,3749-3750,3753,3785,3796,3802,3811,3847-3857
+rust/optimizer/src/physical_planner/query/anti.rs
+  h_d52e93c5978515 20-21,125,129,132,194,246,248,305,311,404,459,463,503
+rust/optimizer/src/physical_planner/query/bitmap_join.rs
+  h_d52e93c5978515 18,40
+rust/optimizer/src/physical_planner/query/bounded_join.rs
+  h_d52e93c5978515 18
+rust/optimizer/src/physical_planner/query/branch_membership.rs
+  h_d52e93c5978515 19,117,298-299
+rust/optimizer/src/physical_planner/query/coalesced.rs
+  h_d52e93c5978515 18,140,143
+rust/optimizer/src/physical_planner/query/computed_semi.rs
+  h_d52e93c5978515 19,30,39,203,262-263
+rust/optimizer/src/physical_planner/query/correlated_semi.rs
+  h_d52e93c5978515 19,23,551,577,732,752,822
+rust/optimizer/src/physical_planner/query/covering.rs
+  h_d52e93c5978515 112,120
+rust/optimizer/src/physical_planner/query/derived_probe.rs
+  h_d52e93c5978515 19,303,496
+rust/optimizer/src/physical_planner/query/dimensions.rs
+  h_d52e93c5978515 22,468
+rust/optimizer/src/physical_planner/query/dimensions/indexed.rs
+  h_d52e93c5978515 19
+rust/optimizer/src/physical_planner/query/dimensions/preserved.rs
+  h_d52e93c5978515 173-176
+rust/optimizer/src/physical_planner/query/dimensions/projected.rs
+  h_d52e93c5978515 125
+rust/optimizer/src/physical_planner/query/dimensions/propagate.rs
+  h_d52e93c5978515 22
+rust/optimizer/src/physical_planner/query/exists.rs
+  h_d52e93c5978515 18,35,46,184,271,356
+rust/optimizer/src/physical_planner/query/extrema.rs
+  h_d52e93c5978515 18,90-91,128,189-190,266,268,371-372,407
+rust/optimizer/src/physical_planner/query/fixed_exists.rs
+  h_d52e93c5978515 18-19,43,72,74
+rust/optimizer/src/physical_planner/query/foreign_join.rs
+  h_d52e93c5978515 19
+rust/optimizer/src/physical_planner/query/full_constant.rs
+  h_d52e93c5978515 21,156,339,357
+rust/optimizer/src/physical_planner/query/full_keys.rs
+  h_d52e93c5978515 17,154,194,201,273,290-291,351,353-354
+rust/optimizer/src/physical_planner/query/grouping.rs
+  h_d52e93c5978515 235,305,308,356,372,393,397
+rust/optimizer/src/physical_planner/query/indexed_branch.rs
+  h_d52e93c5978515 18
+rust/optimizer/src/physical_planner/query/joined_membership.rs
+  h_d52e93c5978515 18,235,237,274,391,393-394,447,463,466
+rust/optimizer/src/physical_planner/query/lateral_join.rs
+  h_d52e93c5978515 19,310,532,797
+rust/optimizer/src/physical_planner/query/lateral_join/aggregate_lookup.rs
+  h_d52e93c5978515 20,85
+rust/optimizer/src/physical_planner/query/lateral_join/append.rs
+  h_d52e93c5978515 327
+rust/optimizer/src/physical_planner/query/lateral_join/append_lookup.rs
+  h_d52e93c5978515 21
+rust/optimizer/src/physical_planner/query/lateral_join/computed.rs
+  h_d52e93c5978515 20
+rust/optimizer/src/physical_planner/query/lateral_join/driver.rs
+  h_d52e93c5978515 20
+rust/optimizer/src/physical_planner/query/lateral_join/filtered.rs
+  h_d52e93c5978515 19
+rust/optimizer/src/physical_planner/query/lateral_join/gates.rs
+  h_d52e93c5978515 47,219
+rust/optimizer/src/physical_planner/query/lateral_join/independent.rs
+  h_d52e93c5978515 20
+rust/optimizer/src/physical_planner/query/lateral_join/parameter_gate.rs
+  h_d52e93c5978515 19
+rust/optimizer/src/physical_planner/query/lateral_join/partitions.rs
+  h_d52e93c5978515 19,176,340
+rust/optimizer/src/physical_planner/query/lateral_join/partitions/levels.rs
+  h_d52e93c5978515 247
+rust/optimizer/src/physical_planner/query/lateral_join/probe_hash.rs
+  h_d52e93c5978515 20
+rust/optimizer/src/physical_planner/query/lateral_join/projected.rs
+  h_d52e93c5978515 18-19
+rust/optimizer/src/physical_planner/query/lateral_join/qualify.rs
+  h_d52e93c5978515 310,432
+rust/optimizer/src/physical_planner/query/lateral_join/restrict.rs
+  h_d52e93c5978515 21,343
+rust/optimizer/src/physical_planner/query/lateral_join/seek.rs
+  h_d52e93c5978515 20,93,153
+rust/optimizer/src/physical_planner/query/lateral_join/semi_filter.rs
+  h_d52e93c5978515 20
+rust/optimizer/src/physical_planner/query/lateral_join/unit.rs
+  h_d52e93c5978515 235-236
+rust/optimizer/src/physical_planner/query/lateral_join/value_probe.rs
+  h_d52e93c5978515 20
+rust/optimizer/src/physical_planner/query/lateral_membership.rs
+  h_d52e93c5978515 17,268,316,386
+rust/optimizer/src/physical_planner/query/lookup_order.rs
+  h_d52e93c5978515 20
+rust/optimizer/src/physical_planner/query/memoize.rs
+  h_d52e93c5978515 173,176-177,242-243,265,267-268,284-285,339,409,469,556,608
+rust/optimizer/src/physical_planner/query/merge_group.rs
+  h_d52e93c5978515 18,118,222,341
+rust/optimizer/src/physical_planner/query/movable.rs
+  h_d52e93c5978515 19
+rust/optimizer/src/physical_planner/query/multiplicity.rs
+  h_d52e93c5978515 18
+rust/optimizer/src/physical_planner/query/nullable_any.rs
+  h_d52e93c5978515 20-21,114,116
+rust/optimizer/src/physical_planner/query/or_join.rs
+  h_d52e93c5978515 20,375
+rust/optimizer/src/physical_planner/query/ordered_union.rs
+  h_d52e93c5978515 18
+rust/optimizer/src/physical_planner/query/parallel.rs
+  h_d52e93c5978515 19,97,129
+rust/optimizer/src/physical_planner/query/parallel/collections.rs
+  h_d52e93c5978515 18,71,129,158,212,286,301,312
+rust/optimizer/src/physical_planner/query/parameterized.rs
+  h_d52e93c5978515 18
+rust/optimizer/src/physical_planner/query/partition.rs
+  h_d52e93c5978515 19
+rust/optimizer/src/physical_planner/query/partition/grouping.rs
+  h_d52e93c5978515 19-20,110,243
+rust/optimizer/src/physical_planner/query/partition/grouping/workers.rs
+  h_d52e93c5978515 19-20
+rust/optimizer/src/physical_planner/query/partition_pairs.rs
+  h_d52e93c5978515 17,223,563,594
+rust/optimizer/src/physical_planner/query/partition_pairs/computed.rs
+  h_d52e93c5978515 18,259,261
+rust/optimizer/src/physical_planner/query/partition_pairs/computed/chain.rs
+  h_d52e93c5978515 19
+rust/optimizer/src/physical_planner/query/partition_pairs/computed/chain/group.rs
+  h_d52e93c5978515 18
+rust/optimizer/src/physical_planner/query/partition_pairs/computed/merge.rs
+  h_d52e93c5978515 18
+rust/optimizer/src/physical_planner/query/partition_pairs/computed/semi.rs
+  h_d52e93c5978515 84
+rust/optimizer/src/physical_planner/query/partition_pairs/external.rs
+  h_d52e93c5978515 19
+rust/optimizer/src/physical_planner/query/partition_pairs/fractional.rs
+  h_d52e93c5978515 17,32
+rust/optimizer/src/physical_planner/query/partition_pairs/full_chain.rs
+  h_d52e93c5978515 19
+rust/optimizer/src/physical_planner/query/partition_pairs/global.rs
+  h_d52e93c5978515 36
+rust/optimizer/src/physical_planner/query/partition_pairs/global/star.rs
+  h_d52e93c5978515 218-219
+rust/optimizer/src/physical_planner/query/partition_pairs/grouped.rs
+  h_d52e93c5978515 18
+rust/optimizer/src/physical_planner/query/partition_pairs/grouped/local.rs
+  h_d52e93c5978515 18,126
+rust/optimizer/src/physical_planner/query/partition_pairs/membership.rs
+  h_d52e93c5978515 19,46,59,69,74,82,101,212
+rust/optimizer/src/physical_planner/query/partition_pairs/membership/bitmap.rs
+  h_d52e93c5978515 72,85
+rust/optimizer/src/physical_planner/query/partition_pairs/membership/driver.rs
+  h_d52e93c5978515 19,171,206
+rust/optimizer/src/physical_planner/query/partition_pairs/nested.rs
+  h_d52e93c5978515 19
+rust/optimizer/src/physical_planner/query/partition_pairs/ordered_key.rs
+  h_d52e93c5978515 20,54
+rust/optimizer/src/physical_planner/query/partition_pairs/probe.rs
+  h_d52e93c5978515 20,76
+rust/optimizer/src/physical_planner/query/partition_pairs/projected.rs
+  h_d52e93c5978515 18,37,63
+rust/optimizer/src/physical_planner/query/partition_pairs/projected/levels.rs
+  h_d52e93c5978515 310
+rust/optimizer/src/physical_planner/query/partition_pairs/projected/pruned.rs
+  h_d52e93c5978515 18
+rust/optimizer/src/physical_planner/query/partition_pairs/record.rs
+  h_d52e93c5978515 18
+rust/optimizer/src/physical_planner/query/point_join.rs
+  h_d52e93c5978515 21,456,702-704,709,713,723,969-970
+rust/optimizer/src/physical_planner/query/probe_chain.rs
+  h_d52e93c5978515 18
+rust/optimizer/src/physical_planner/query/product.rs
+  h_d52e93c5978515 18,293,523,757
+rust/optimizer/src/physical_planner/query/record_join.rs
+  h_d52e93c5978515 17
+rust/optimizer/src/physical_planner/query/reduce.rs
+  h_d52e93c5978515 26,31,42,51,54,56,106,109,162-163,265-266,330,332-333,726-727,739-740,765-768,788-790,870,878,896-897,899
+rust/optimizer/src/physical_planner/query/retained_group.rs
+  h_d52e93c5978515 18
+rust/optimizer/src/physical_planner/query/right_anti.rs
+  h_d52e93c5978515 18
+rust/optimizer/src/physical_planner/query/scan_cost.rs
+  h_d52e93c5978515 1-55
+rust/optimizer/src/physical_planner/query/set_cost.rs
+  h_d52e93c5978515 115
+rust/optimizer/src/physical_planner/query/single_row.rs
+  h_d52e93c5978515 19
+rust/optimizer/src/physical_planner/query/sorted_inputs.rs
+  h_d52e93c5978515 18,165
+rust/optimizer/src/physical_planner/query/unique_pairs.rs
+  h_d52e93c5978515 18,35,64,110,403,420,444,622
+rust/optimizer/src/physical_planner/query/unique_pairs/existence.rs
+  h_d52e93c5978515 19,115,129
+rust/optimizer/src/physical_planner/query/unique_pairs/paired.rs
+  h_d52e93c5978515 100
+rust/optimizer/src/physical_planner/query/values_join.rs
+  h_d52e93c5978515 18,34-36,38,52,58,234,337,340,505-506,613,615,642,646,722,752
+rust/optimizer/src/physical_planner/query/window.rs
+  h_d52e93c5978515 18
+rust/optimizer/src/physical_planner/query/window_join.rs
+  h_d52e93c5978515 18,60
+rust/optimizer/src/physical_planner/scan/access.rs
+  h_d52e93c5978515 1-310
+rust/optimizer/src/physical_planner/scan/covering.rs
+  h_d52e93c5978515 1-74
+rust/optimizer/src/physical_planner/scan/mod.rs
+  h_d52e93c5978515 1-20
+rust/optimizer/src/physical_planner/scan/prepared.rs
+  h_d52e93c5978515 1-180
+rust/optimizer/src/plan.rs
+  h_d52e93c5978515 1-28
+rust/optimizer/src/query_optimizer/associate.rs
+  h_d52e93c5978515 125,177,189,195,271,294,306,338,376,416
+rust/optimizer/src/query_optimizer/constant.rs
+  h_d52e93c5978515 1-64
+rust/optimizer/src/query_optimizer/full.rs
+  h_d52e93c5978515 153-165,207
+rust/optimizer/src/query_optimizer/inline.rs
+  h_d52e93c5978515 1-165
+rust/optimizer/src/query_optimizer/mod.rs
+  h_d52e93c5978515 1-183
+rust/optimizer/src/query_optimizer/normalize/mod.rs
+  h_d52e93c5978515 1-229
+rust/optimizer/src/query_optimizer/prune.rs
+  h_d52e93c5978515 18,100-101,104,148-149,155,174,232-233,237,331-332,335,472,482,555-556,559,912
+rust/optimizer/src/query_optimizer/self_join.rs
+  h_d52e93c5978515 17,217,347,351-352,355,635-636,639,861,871-872,875,1025-1026,1029
+rust/optimizer/src/query_optimizer/self_join/derived.rs
+  h_d52e93c5978515 61-62,65
+rust/optimizer/src/query_optimizer/self_join/optional.rs
+  h_d52e93c5978515 63-64,67
+rust/optimizer/src/query_optimizer/self_join/scalar.rs
+  h_d52e93c5978515 41-42,45
+rust/optimizer/src/query_optimizer/set_inputs.rs
+  h_d52e93c5978515 17,253,286-287,289,317,348-349,351
+rust/optimizer/src/query_optimizer/values_array.rs
+  h_d52e93c5978515 28,122,236
+rust/optimizer/src/query_optimizer/view.rs
+  h_d52e93c5978515 1-153
+rust/optimizer/src/tests.rs
+  h_d52e93c5978515 1-152
+rust/rewrite/src/lib.rs
+  h_d52e93c5978515 15,17
+rust/sql-types/src/sql_type.rs
+  h_d52e93c5978515 90-102
+rust/sql/src/rows.rs
+  h_d52e93c5978515 1050,1054,1152,1257,1306,1316,1344,1380,1442,1446,1479,1532,1646,1664,1676
+rust/sql/src/rows/exclusion.rs
+  h_d52e93c5978515 70-71,77
+rust/sql/src/rows/tuple.rs
+  h_d52e93c5978515 72,107,113,135,144,160,179,240,251,292,365,420,507,663,685,751,846,859,1005,1130
+rust/sql/src/rows/views/join.rs
+  h_d52e93c5978515 69,102
+rust/sql/src/select.rs
+  h_d52e93c5978515 15,17-18,23,25,38-39,41-43,45-47,137,141,160,176,179,185,191-192,195,716,895,965,1026,1058,1061-1096,1144,1166-1168,1172-1173,1175,1177,1181-1184,1198-1199,1204,1207-1208,1210-1216,1220,1226,1245-1266,1292,1499,1503,1545,1594,1607,1632,1659,1663,1669,1702-1720,1729,1777-1779,1782-1783,1785-1787,1789,1793-1797
+rust/sql/src/select/inline.rs
+  h_d52e93c5978515 15,17-19,26-27,37,54,61
+rust/sql/src/select/query_catalog.rs
+  h_d52e93c5978515 1-60
+rust/sql/src/session.rs
+  h_d52e93c5978515 561
+rust/sql/src/session/copy.rs
+  h_d52e93c5978515 501
+rust/sql/src/session/explain/measured.rs
+  h_d52e93c5978515 411-435,437,441,444
+rust/sql/src/session/explain/physical.rs
+  h_d52e93c5978515 561,652,669
+rust/sql/src/session/explain/physical/aggregate.rs
+  h_d52e93c5978515 18,128
+rust/sql/src/session/explain/physical/expressions.rs
+  h_d52e93c5978515 202
+rust/sql/src/session/prepared/scan.rs
+  h_d52e93c5978515 20-24,39-41,47-51,56-58,61-67,75,82-93,95-100,102-106,108-131,133-143,156-157,162-184,186-196,198,200
+rust/sql/src/session/tests.rs
+  h_d52e93c5978515 28
+rust/sql/src/session/tests/optimizer.rs
+  h_d52e93c5978515 1-120
+rust/sql/src/session/tests/stored_query.rs
+  h_d52e93c5978515 129-130,150,903
+rust/sql/src/session/write.rs
+  h_d52e93c5978515 39,1114-1115,1154-1156,1162,1164-1172,1174
+rust/sql/src/session/write/commands.rs
+  h_d52e93c5978515 128,137-146,150,644,650,660-662
+rust/sql/src/session/write/commands/description.rs
+  h_d52e93c5978515 47-51,65-67
+rust/sql/src/session/write/commands/membership.rs
+  h_d52e93c5978515 20,22,54-58,61-74,100,113,121-123,133,137-141,143-147,149,153,156,158-160,162
+rust/sql/src/session/write/conflict.rs
+  h_d52e93c5978515 41
+rust/sql/src/session/write/exists.rs
+  h_d52e93c5978515 185
+rust/sql/src/session/write/merge/matched.rs
+  h_d52e93c5978515 142
+rust/sql/src/session/write/merge/pair.rs
+  h_d52e93c5978515 222,278,521
+rust/sql/src/session/write/merge/singleton.rs
+  h_d52e93c5978515 76
+rust/sql/src/settings.rs
+  h_d52e93c5978515 38,55
+rust/sql/src/write.rs
+  h_d52e93c5978515 354,378-387,555
+rust/sql/src/write/view.rs
+  h_d52e93c5978515 56-57,66,507,635
+rust/values/src/scalar_value_view.rs
+  h_d52e93c5978515 133
+tests/pgtest/cases/dml/r/dp_join.result
+  h_d52e93c5978515 1-41
+tests/pgtest/cases/dml/r/join_pushdown.result
+  h_d52e93c5978515 1-28
+tests/pgtest/cases/dml/t/dp_join.test
+  h_d52e93c5978515 1-21
+tests/pgtest/cases/dml/t/join_pushdown.test
+  h_d52e93c5978515 1-33
+tools/arch/check_arch.rs
+  h_d52e93c5978515 42,44,46,48,76,82-83,89,95,104,119
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "75707882c3c05cddfbbb48249add7cdcc884d278",
+  "prompts": {},
+  "humans": {
+    "h_d52e93c5978515": {
+      "author": "文田 <wentian@U-QLPQTXHR-0107.local>"
+    }
+  }
+}

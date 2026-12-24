@@ -1,0 +1,32 @@
+rust/json/src/postgres/jsonpath.rs
+  h_d52e93c5978515 16,18-19
+rust/sql-function/src/builtins/jsonpath.rs
+  h_d52e93c5978515 35,66,160-169,181,204-206,265-266,294,297,371,399-400,419,433,457-461
+rust/sql-function/src/builtins/jsonpath/methods.rs
+  h_d52e93c5978515 258
+rust/sql-function/src/builtins/jsonpath/predicate.rs
+  h_d52e93c5978515 40-43
+rust/sql-function/src/builtins/jsonpath/query.rs
+  h_d52e93c5978515 86
+rust/sql-function/src/builtins/jsonpath/walk.rs
+  h_d52e93c5978515 15-16,19-22,25-27,30-40,42-44,46-49,53-62,64-77,79-80,83-89,91-95,101-106,108-110,112-114,118-125,127-132,135-141,143-151,154-189,191-211,214-217,220-234,236,238
+rust/sql-function/src/tests.rs
+  h_d52e93c5978515 77-104
+rust/sql-types/src/postgres/builtins/procedure.rs
+  h_d52e93c5978515 522-523
+tests/pgtest/cases/dml/r/jsonpath_results.result
+  h_d52e93c5978515 1-13
+tests/pgtest/cases/dml/t/jsonpath_results.test
+  h_d52e93c5978515 1-22
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "5b7c956e0e1621130a8f8a91374085d9c74afa42",
+  "prompts": {},
+  "humans": {
+    "h_d52e93c5978515": {
+      "author": "文田 <wentian@U-QLPQTXHR-0107.local>"
+    }
+  }
+}

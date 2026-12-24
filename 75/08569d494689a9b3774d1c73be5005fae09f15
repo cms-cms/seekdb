@@ -1,0 +1,18 @@
+rust/sql-function/src/builtins/ranges.rs
+  h_d52e93c5978515 35,48-49,53,78-85,149-158,519-531
+tests/pgtest/cases/ddl/r/range_array_order.result
+  h_d52e93c5978515 1-12
+tests/pgtest/cases/ddl/t/range_array_order.test
+  h_d52e93c5978515 1-15
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "7508569d494689a9b3774d1c73be5005fae09f15",
+  "prompts": {},
+  "humans": {
+    "h_d52e93c5978515": {
+      "author": "文田 <wentian@U-QLPQTXHR-0107.local>"
+    }
+  }
+}

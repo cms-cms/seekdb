@@ -1,0 +1,116 @@
+tests/pgtest/cases/pg19/r/arrays.result
+  h_d52e93c5978515 1-1063
+tests/pgtest/cases/pg19/r/bit.result
+  h_d52e93c5978515 1-377
+tests/pgtest/cases/pg19/r/char.result
+  h_d52e93c5978515 1-66
+tests/pgtest/cases/pg19/r/enum.result
+  h_d52e93c5978515 1-212
+tests/pgtest/cases/pg19/r/euc_kr.result
+  h_d52e93c5978515 1-4
+tests/pgtest/cases/pg19/r/json.result
+  h_d52e93c5978515 1-856
+tests/pgtest/cases/pg19/r/json_encoding.result
+  h_d52e93c5978515 1-52
+tests/pgtest/cases/pg19/r/jsonb.result
+  h_d52e93c5978515 1-1868
+tests/pgtest/cases/pg19/r/jsonb_jsonpath.result
+  h_d52e93c5978515 1-1527
+tests/pgtest/cases/pg19/r/jsonpath.result
+  h_d52e93c5978515 1-420
+tests/pgtest/cases/pg19/r/jsonpath_encoding.result
+  h_d52e93c5978515 1-28
+tests/pgtest/cases/pg19/r/md5.result
+  h_d52e93c5978515 1-28
+tests/pgtest/cases/pg19/r/multirangetypes.result
+  h_d52e93c5978515 1-1156
+tests/pgtest/cases/pg19/r/name.result
+  h_d52e93c5978515 1-70
+tests/pgtest/cases/pg19/r/oid.result
+  h_d52e93c5978515 1-59
+tests/pgtest/cases/pg19/r/oid8.result
+  h_d52e93c5978515 1-189
+tests/pgtest/cases/pg19/r/rangetypes.result
+  h_d52e93c5978515 1-609
+tests/pgtest/cases/pg19/r/regex.result
+  h_d52e93c5978515 1-207
+tests/pgtest/cases/pg19/r/sqljson.result
+  h_d52e93c5978515 1-562
+tests/pgtest/cases/pg19/r/sqljson_jsontable.result
+  h_d52e93c5978515 1-495
+tests/pgtest/cases/pg19/r/sqljson_queryfuncs.result
+  h_d52e93c5978515 1-472
+tests/pgtest/cases/pg19/r/strings.result
+  h_d52e93c5978515 1-1025
+tests/pgtest/cases/pg19/r/text.result
+  h_d52e93c5978515 1-133
+tests/pgtest/cases/pg19/r/unicode.result
+  h_d52e93c5978515 1-58
+tests/pgtest/cases/pg19/r/uuid.result
+  h_d52e93c5978515 1-83
+tests/pgtest/cases/pg19/r/varchar.result
+  h_d52e93c5978515 1-46
+tests/pgtest/cases/pg19/t/arrays.test
+  h_d52e93c5978515 1-1148
+tests/pgtest/cases/pg19/t/bit.test
+  h_d52e93c5978515 1-269
+tests/pgtest/cases/pg19/t/char.test
+  h_d52e93c5978515 1-89
+tests/pgtest/cases/pg19/t/enum.test
+  h_d52e93c5978515 1-339
+tests/pgtest/cases/pg19/t/euc_kr.test
+  h_d52e93c5978515 1-19
+tests/pgtest/cases/pg19/t/json.test
+  h_d52e93c5978515 1-989
+tests/pgtest/cases/pg19/t/json_encoding.test
+  h_d52e93c5978515 1-113
+tests/pgtest/cases/pg19/t/jsonb.test
+  h_d52e93c5978515 1-2810
+tests/pgtest/cases/pg19/t/jsonb_jsonpath.test
+  h_d52e93c5978515 1-1791
+tests/pgtest/cases/pg19/t/jsonpath.test
+  h_d52e93c5978515 1-406
+tests/pgtest/cases/pg19/t/jsonpath_encoding.test
+  h_d52e93c5978515 1-96
+tests/pgtest/cases/pg19/t/md5.test
+  h_d52e93c5978515 1-29
+tests/pgtest/cases/pg19/t/multirangetypes.test
+  h_d52e93c5978515 1-937
+tests/pgtest/cases/pg19/t/name.test
+  h_d52e93c5978515 1-91
+tests/pgtest/cases/pg19/t/oid.test
+  h_d52e93c5978515 1-78
+tests/pgtest/cases/pg19/t/oid8.test
+  h_d52e93c5978515 1-119
+tests/pgtest/cases/pg19/t/rangetypes.test
+  h_d52e93c5978515 1-684
+tests/pgtest/cases/pg19/t/regex.test
+  h_d52e93c5978515 1-174
+tests/pgtest/cases/pg19/t/sqljson.test
+  h_d52e93c5978515 1-738
+tests/pgtest/cases/pg19/t/sqljson_jsontable.test
+  h_d52e93c5978515 1-695
+tests/pgtest/cases/pg19/t/sqljson_queryfuncs.test
+  h_d52e93c5978515 1-864
+tests/pgtest/cases/pg19/t/strings.test
+  h_d52e93c5978515 1-1120
+tests/pgtest/cases/pg19/t/text.test
+  h_d52e93c5978515 1-167
+tests/pgtest/cases/pg19/t/unicode.test
+  h_d52e93c5978515 1-66
+tests/pgtest/cases/pg19/t/uuid.test
+  h_d52e93c5978515 1-214
+tests/pgtest/cases/pg19/t/varchar.test
+  h_d52e93c5978515 1-72
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "71a7d6a36434a1b9b66814541cda04d43db6e249",
+  "prompts": {},
+  "humans": {
+    "h_d52e93c5978515": {
+      "author": "文田 <wentian@U-QLPQTXHR-0107.local>"
+    }
+  }
+}

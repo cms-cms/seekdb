@@ -1,0 +1,50 @@
+tests/pgtest/cases/dml/r/series_distinct.result
+  s_11351a0f294d0e::t_d7a482845ecc31 3
+  s_11351a0f294d0e::t_69c17bc4e6bc53 6,8-12
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "69a3c1e11d25eee1b8df7eadfb0b307ac1928b96",
+  "prompts": {},
+  "sessions": {
+    "s_11351a0f294d0e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a263b7-c404-7532-98d2-145214bafaa2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "文田 <wentian@U-QLPQTXHR-0107.local>"
+    }
+  },
+  "trace_turns": {
+    "t_0e9c4e73ca92d7": 138,
+    "t_1792c74eaa94e7": 138,
+    "t_1aeec565586844": 138,
+    "t_24973a29d19d1b": 138,
+    "t_2f1f56f76d445c": 138,
+    "t_3995f76569060f": 138,
+    "t_3e682283229c10": 138,
+    "t_48e5e3e9ac0173": 138,
+    "t_69c17bc4e6bc53": 138,
+    "t_80b911f4124509": 138,
+    "t_818de99c36ceb7": 138,
+    "t_85ec7e47169284": 138,
+    "t_8a9c86766ad67d": 138,
+    "t_8b6fe321f3a368": 138,
+    "t_90ea54ad748462": 138,
+    "t_a7aa413693e639": 138,
+    "t_a957cefbb33068": 138,
+    "t_b0d193a4300546": 138,
+    "t_b5c98292babf0c": 138,
+    "t_bb4c34e4a7d0ee": 138,
+    "t_c8300b982aab9c": 138,
+    "t_d0895bd19a22f0": 138,
+    "t_d7a482845ecc31": 138,
+    "t_d9d05af5221bff": 138,
+    "t_e10251506a3e08": 138,
+    "t_e91561e645de11": 138,
+    "t_e9fc9b8df58d0a": 138,
+    "t_eae22676b093ac": 138
+  }
+}

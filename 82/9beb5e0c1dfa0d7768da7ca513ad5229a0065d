@@ -1,0 +1,27 @@
+rust/sql/src/session/explain/physical.rs
+  s_11351a0f294d0e::t_3d0307219b16c2 1475-1481,2999-3006
+rust/codegen/src/lower/expression.rs
+  s_11351a0f294d0e::t_833aa70bff0c76 349-350,352,354-357
+  s_11351a0f294d0e::t_5adfc67f0bb6b9 346-348,351,353,358-359
+rust/sql/src/session/explain/physical/expressions.rs
+  s_11351a0f294d0e::t_3d0307219b16c2 52,91,134,382
+  s_11351a0f294d0e::t_5adfc67f0bb6b9 872-873
+rust/codegen/src/query/product.rs
+  s_11351a0f294d0e::t_3d0307219b16c2 22,163-166,169-180,182-187,220-222,254
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "829beb5e0c1dfa0d7768da7ca513ad5229a0065d",
+  "prompts": {},
+  "sessions": {
+    "s_11351a0f294d0e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a263b7-c404-7532-98d2-145214bafaa2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "文田 <wentian@U-QLPQTXHR-0107.local>"
+    }
+  }
+}

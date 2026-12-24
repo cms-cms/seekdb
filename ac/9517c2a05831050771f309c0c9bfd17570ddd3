@@ -1,0 +1,64 @@
+rust/binding/src/sources.rs
+  s_11351a0f294d0e::t_77a2bc81a1f818 724-730
+rust/scalar/src/lib.rs
+  s_11351a0f294d0e::t_0dc261c00a80d9 42,1373-1375
+rust/query/src/function.rs
+  s_11351a0f294d0e::t_3c2efbd34bfbcb 371,400-401
+rust/parser/src/grammar.rs
+  s_11351a0f294d0e::t_3c2efbd34bfbcb 18,774-841,1648,1654-1655
+rust/sql-function/src/builtins/jsonpath.rs
+  s_11351a0f294d0e::t_0dc261c00a80d9 556-566
+rust/query/src/codec/walk.rs
+  s_11351a0f294d0e::t_3c2efbd34bfbcb 839-840
+rust/sql-function/src/lib.rs
+  s_11351a0f294d0e::t_0dc261c00a80d9 57
+rust/scalar/src/json_table.rs
+  s_11351a0f294d0e::t_c7712cce9eef88 66
+  s_11351a0f294d0e::t_ad97ef169972d5 18-22,24-32,36-44,47-49,51-65,67-86,88-97,102-103,105,107-109,111-114,117-120,125-130,135-165,167
+  s_11351a0f294d0e::t_0cfac99309fea3 1-17,23,33-35,45-46,50,87,98-101,104,106,110,115-116,121-124,131-134,166,168-169
+rust/sql-types/src/postgres/routines.rs
+  s_11351a0f294d0e::t_3c2efbd34bfbcb 416,422
+rust/sql/src/session/functions/json_path.rs
+  s_11351a0f294d0e::t_0dc261c00a80d9 69-71,150,166-167
+rust/codegen/src/query.rs
+  s_11351a0f294d0e::t_0dc261c00a80d9 403-410,417,419-420
+rust/binding/src/overload/sql_json/path.rs
+  s_11351a0f294d0e::t_b9d6ef5daca23e 19-24,48-50,56-65,104-105,247
+  s_11351a0f294d0e::t_77a2bc81a1f818 53,67
+rust/binding/src/overload/sql_json.rs
+  s_11351a0f294d0e::t_77a2bc81a1f818 80,89-91
+rust/sql-types/src/postgres/sql_json.rs
+  s_11351a0f294d0e::t_3c2efbd34bfbcb 107-115,117-124,126-130,136,158-159,319
+  s_11351a0f294d0e::t_b9d6ef5daca23e 116,125
+rust/codegen/src/lower/expression.rs
+  s_11351a0f294d0e::t_77a2bc81a1f818 696-698
+rust/binding/src/overload/sql_json/table.rs
+  s_11351a0f294d0e::t_2a40d527634b01 1-17,22-23,28-29,39-42,55,67,69,76-80,100,103-104,110,123,138,146,151-152,165-166,176-178,186
+  s_11351a0f294d0e::t_b9d6ef5daca23e 18-21,24-27,30-38,43-54,56-66,68,70-75,81-99,101-102,105-109,111-122,124-137,139-145,147-150,153-164,167-175,179-185
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "ac9517c2a05831050771f309c0c9bfd17570ddd3",
+  "prompts": {},
+  "sessions": {
+    "s_11351a0f294d0e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a263b7-c404-7532-98d2-145214bafaa2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "文田 <wentian@U-QLPQTXHR-0107.local>"
+    }
+  },
+  "trace_turns": {
+    "t_0cfac99309fea3": 138,
+    "t_0dc261c00a80d9": 138,
+    "t_2a40d527634b01": 138,
+    "t_3c2efbd34bfbcb": 138,
+    "t_77a2bc81a1f818": 138,
+    "t_ad97ef169972d5": 138,
+    "t_b9d6ef5daca23e": 138,
+    "t_c7712cce9eef88": 138
+  }
+}

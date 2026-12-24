@@ -1,0 +1,30 @@
+rust/scalar/src/lib.rs
+  h_d52e93c5978515 53-54,143-144
+rust/sql-function/src/builtins/comparison.rs
+  h_d52e93c5978515 15,17-65,89
+rust/sql-function/src/builtins/mod.rs
+  h_d52e93c5978515 35
+rust/sql-function/src/builtins/ranges.rs
+  h_d52e93c5978515 19,83-84,103-112,144,165,189,204,352-356,368,383,446,534-547
+rust/sql-function/src/builtins/ranges/operators.rs
+  h_d52e93c5978515 151
+rust/sql-function/src/call.rs
+  h_d52e93c5978515 61,150-154
+rust/sql-function/src/lib.rs
+  h_d52e93c5978515 31-32
+tests/pgtest/cases/ddl/r/range_array_order.result
+  h_d52e93c5978515 13-24
+tests/pgtest/cases/ddl/t/range_array_order.test
+  h_d52e93c5978515 16-31
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "e944c9377adabc5fd44110613952b04d67d933fd",
+  "prompts": {},
+  "humans": {
+    "h_d52e93c5978515": {
+      "author": "文田 <wentian@U-QLPQTXHR-0107.local>"
+    }
+  }
+}

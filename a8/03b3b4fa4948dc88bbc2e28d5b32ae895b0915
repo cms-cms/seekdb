@@ -1,0 +1,31 @@
+tests/pgtest/cases/catalog/t/builtin_resolution.test
+  s_11351a0f294d0e::t_65e461ccca6c50 25-36,38-39,53
+rust/sql/src/select/range.rs
+  s_11351a0f294d0e::t_65d73ab845a47a 71-73,100-101,117,123
+rust/sql-function/src/tests/resolve.rs
+  s_11351a0f294d0e::t_70d46875a1b11c 117-118,120,125-134
+  s_11351a0f294d0e::t_d0d9783797d435 135-136
+tests/pgtest/cases/catalog/r/builtin_resolution.result
+  s_11351a0f294d0e::t_65e461ccca6c50 28-36,44-45
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "a803b3b4fa4948dc88bbc2e28d5b32ae895b0915",
+  "prompts": {},
+  "sessions": {
+    "s_11351a0f294d0e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a263b7-c404-7532-98d2-145214bafaa2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "文田 <wentian@U-QLPQTXHR-0107.local>"
+    }
+  },
+  "trace_turns": {
+    "t_65d73ab845a47a": 152,
+    "t_65e461ccca6c50": 152,
+    "t_70d46875a1b11c": 152
+  }
+}

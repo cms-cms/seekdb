@@ -1,0 +1,28 @@
+rust/binding/src/sources.rs
+  h_d52e93c5978515 29
+rust/binding/src/tests/postgres.rs
+  h_d52e93c5978515 234-293
+rust/parser/src/ast/expression.rs
+  h_d52e93c5978515 15
+rust/parser/src/expression.rs
+  h_d52e93c5978515 17
+rust/parser/src/lib.rs
+  h_d52e93c5978515 43
+rust/query/src/select.rs
+  h_d52e93c5978515 15,18,325
+tests/pgtest/cases/dml/r/json_table.result
+  h_d52e93c5978515 1-7
+tests/pgtest/cases/dml/t/json_table.test
+  h_d52e93c5978515 1-16
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "3ed99652b34a8b5a154490787ec3c76d31819612",
+  "prompts": {},
+  "humans": {
+    "h_d52e93c5978515": {
+      "author": "文田 <wentian@U-QLPQTXHR-0107.local>"
+    }
+  }
+}
