@@ -1,0 +1,96 @@
+tests/pgtest/cases/basic/r/conditional_planning.result
+  h_d52e93c5978515 60-94
+tests/pgtest/cases/basic/r/pg_patterns.result
+  h_d52e93c5978515 47-52
+tests/pgtest/cases/basic/r/time_and_clocks.result
+  h_d52e93c5978515 121-147
+tests/pgtest/cases/basic/t/conditional_planning.test
+  h_d52e93c5978515 114-154
+tests/pgtest/cases/basic/t/pg_patterns.test
+  h_d52e93c5978515 70-72
+tests/pgtest/cases/basic/t/time_and_clocks.test
+  h_d52e93c5978515 146-201
+tests/pgtest/cases/pg19/r/.gitattributes
+  h_d52e93c5978515 1-2
+tests/pgtest/cases/pg19/r/boolean.result
+  h_d52e93c5978515 1-188
+tests/pgtest/cases/pg19/r/case.result
+  h_d52e93c5978515 1-134
+tests/pgtest/cases/pg19/r/char.result
+  h_d52e93c5978515 1-66
+tests/pgtest/cases/pg19/r/date.result
+  h_d52e93c5978515 1-455
+tests/pgtest/cases/pg19/r/expressions.result
+  h_d52e93c5978515 1-167
+tests/pgtest/cases/pg19/r/float4.result
+  h_d52e93c5978515 1-431
+tests/pgtest/cases/pg19/r/float8.result
+  h_d52e93c5978515 1-602
+tests/pgtest/cases/pg19/r/int2.result
+  h_d52e93c5978515 1-162
+tests/pgtest/cases/pg19/r/int4.result
+  h_d52e93c5978515 1-197
+tests/pgtest/cases/pg19/r/int8.result
+  h_d52e93c5978515 1-463
+tests/pgtest/cases/pg19/r/numeric.result
+  h_d52e93c5978515 1-1284
+tests/pgtest/cases/pg19/r/numerology.result
+  h_d52e93c5978515 1-118
+tests/pgtest/cases/pg19/r/strings.result
+  h_d52e93c5978515 1-1025
+tests/pgtest/cases/pg19/r/text.result
+  h_d52e93c5978515 1-133
+tests/pgtest/cases/pg19/r/time.result
+  h_d52e93c5978515 1-73
+tests/pgtest/cases/pg19/r/timestamp.result
+  h_d52e93c5978515 1-1620
+tests/pgtest/cases/pg19/r/varchar.result
+  h_d52e93c5978515 1-46
+tests/pgtest/cases/pg19/t/boolean.test
+  h_d52e93c5978515 1-160
+tests/pgtest/cases/pg19/t/case.test
+  h_d52e93c5978515 1-171
+tests/pgtest/cases/pg19/t/char.test
+  h_d52e93c5978515 1-62
+tests/pgtest/cases/pg19/t/date.test
+  h_d52e93c5978515 1-353
+tests/pgtest/cases/pg19/t/expressions.test
+  h_d52e93c5978515 1-229
+tests/pgtest/cases/pg19/t/float4.test
+  h_d52e93c5978515 1-331
+tests/pgtest/cases/pg19/t/float8.test
+  h_d52e93c5978515 1-474
+tests/pgtest/cases/pg19/t/int2.test
+  h_d52e93c5978515 1-140
+tests/pgtest/cases/pg19/t/int4.test
+  h_d52e93c5978515 1-195
+tests/pgtest/cases/pg19/t/int8.test
+  h_d52e93c5978515 1-288
+tests/pgtest/cases/pg19/t/numeric.test
+  h_d52e93c5978515 1-1431
+tests/pgtest/cases/pg19/t/numerology.test
+  h_d52e93c5978515 1-191
+tests/pgtest/cases/pg19/t/strings.test
+  h_d52e93c5978515 1-739
+tests/pgtest/cases/pg19/t/text.test
+  h_d52e93c5978515 1-102
+tests/pgtest/cases/pg19/t/time.test
+  h_d52e93c5978515 1-62
+tests/pgtest/cases/pg19/t/timestamp.test
+  h_d52e93c5978515 1-342
+tests/pgtest/cases/pg19/t/varchar.test
+  h_d52e93c5978515 1-52
+tests/pgtest/include/pg19.inc
+  h_d52e93c5978515 1-6
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "98616faed8d3789dc2eb18a5dafdc4db7709a442",
+  "prompts": {},
+  "humans": {
+    "h_d52e93c5978515": {
+      "author": "文田 <wentian@U-QLPQTXHR-0107.local>"
+    }
+  }
+}
