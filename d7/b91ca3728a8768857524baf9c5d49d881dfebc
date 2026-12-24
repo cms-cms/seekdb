@@ -1,0 +1,23 @@
+rust/sql-function/src/lib.rs
+  s_11351a0f294d0e::t_7c916ede27d266 31-33
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "d7b91ca3728a8768857524baf9c5d49d881dfebc",
+  "prompts": {},
+  "sessions": {
+    "s_11351a0f294d0e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a263b7-c404-7532-98d2-145214bafaa2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "文田 <wentian@U-QLPQTXHR-0107.local>"
+    }
+  },
+  "trace_turns": {
+    "t_7c916ede27d266": 145,
+    "t_f6bc31a47fd455": 145
+  }
+}
