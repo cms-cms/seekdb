@@ -1,0 +1,20 @@
+rust/variable-types/src/settings.rs
+  h_d52e93c5978515 105,132,209,215,308,436-439
+tests/pgtest/cases/settings/r/postgres.result
+  h_d52e93c5978515 8-18
+tests/pgtest/cases/settings/t/postgres.test
+  h_d52e93c5978515 5-25
+tests/pgtest/cases/settings/t/unsupported_options.test
+  h_d52e93c5978515 19
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "eff6fc65f72a3168d19d4c0a0b76fa775f84f7ca",
+  "prompts": {},
+  "humans": {
+    "h_d52e93c5978515": {
+      "author": "文田 <wentian@U-QLPQTXHR-0107.local>"
+    }
+  }
+}
