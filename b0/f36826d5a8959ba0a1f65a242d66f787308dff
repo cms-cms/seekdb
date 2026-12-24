@@ -1,0 +1,119 @@
+rust/binding/src/overload.rs
+  s_c84c60aede5aa0::t_7efda445debcdc 528-532,699-702,724
+rust/binding/src/state.rs
+  s_c84c60aede5aa0::t_e6664d7f4f8d82 154-161
+rust/binding/src/type_rules.rs
+  s_c84c60aede5aa0::t_1dcf5dcd0b7201 116-121
+rust/catalog-types/src/column_history.rs
+  s_c84c60aede5aa0::t_fd29b91f918515 91
+rust/catalog/src/bootstrap.rs
+  s_c84c60aede5aa0::t_cbd89e93bc5564 35,573
+rust/catalog/src/bootstrap/index.rs
+  s_c84c60aede5aa0::t_e7eecc3f110129 51-60
+rust/catalog/src/edit/operator.rs
+  s_c84c60aede5aa0::t_f60726603cdf05 22,102,115-116,150
+rust/catalog/src/integrity/opclass.rs
+  s_c84c60aede5aa0::t_2da73d2de0cff8 33
+rust/catalog/src/records.rs
+  s_c84c60aede5aa0::t_602ac74951662e 950
+rust/catalog/src/resolve/describe.rs
+  s_c84c60aede5aa0::t_654eef15194a44 1383-1386
+rust/executor/src/groups/tuple_hash.rs
+  s_c84c60aede5aa0::t_e90ccf51d95943 19,22
+rust/parser/src/ddl.rs
+  s_c84c60aede5aa0::t_f0e397c7fb283f 2125,2458
+rust/parser/src/grammar.rs
+  s_c84c60aede5aa0::t_1f345f64f16f72 574,576,578-582,889-897,909,1803-1807,1809-1818,1855,1857,2441,2455,3268,3272,3276-3277
+rust/parser/src/lex/postgres.rs
+  s_c84c60aede5aa0::t_0f5f49fffe2d8e 240-267
+rust/parser/src/parser.rs
+  s_c84c60aede5aa0::t_5373a1a4ca7f7d 577-578,580-608,611
+rust/query/src/access.rs
+  s_c84c60aede5aa0::t_1ee9431d835c94 21-37,43,73-75,159,178-180,189-200,370-377,379
+rust/row-format/src/keys/component/array.rs
+  s_c84c60aede5aa0::t_363efc958a06ae 18,51-57,178-182
+rust/scalar/src/postgres.rs
+  s_c84c60aede5aa0::t_b651c6583a34d1 347
+rust/server/src/postgres/array.rs
+  s_c84c60aede5aa0::t_a1103cf9d504c4 24,85-93,205-212
+rust/server/src/postgres/types.rs
+  s_c84c60aede5aa0::t_5db2bd994f5be4 439,446-448,545
+rust/sql-function/src/builtins/cast.rs
+  s_c84c60aede5aa0::t_46d77fa79b8a35 920,941,959-964
+rust/sql-function/src/builtins/extended.rs
+  s_c84c60aede5aa0::t_ba90d2132468c1 411,413-418
+rust/sql-function/src/resolve/coercion.rs
+  s_c84c60aede5aa0::t_41560d1ef78bca 55
+rust/sql-types/src/postgres.rs
+  s_c84c60aede5aa0::t_bae6d3ab0ebcf2 81,299-300,549-550,613
+rust/sql-types/src/postgres/array.rs
+  s_c84c60aede5aa0::t_cf68a0bee9cad8 64-65
+rust/sql-types/src/postgres/builtins/cast.rs
+  s_c84c60aede5aa0::t_60918a9386f004 42-43
+rust/sql-types/src/postgres/builtins/procedure.rs
+  s_c84c60aede5aa0::t_5a2b08a1679a12 123-128,348-349
+rust/sql-types/src/postgres/hash.rs
+  s_c84c60aede5aa0::t_fa67611c26605d 22-29
+rust/sql-types/src/sql_type.rs
+  s_c84c60aede5aa0::t_6ecb91b83596c4 139
+rust/sql/src/session/ddl/opclass.rs
+  s_c84c60aede5aa0::t_9d90c36e7b10dc 144,197
+rust/sql/src/session/ddl/routine.rs
+  s_c84c60aede5aa0::t_f4907423d768eb 426,463,483
+rust/values/src/array.rs
+  s_c84c60aede5aa0::t_1d960ede63c113 31,77-78,86-93
+tests/pgtest/cases/basic/r/bit_and_binary_cast.result
+  s_c84c60aede5aa0::t_fadd73a7f8af67 1-18
+tests/pgtest/cases/basic/r/lexical_and_variadic.result
+  s_c84c60aede5aa0::t_88d8b46cf20d23 1-47
+tests/pgtest/cases/basic/r/time_and_clocks.result
+  s_c84c60aede5aa0::t_6de9abdc86740b 1-99
+tests/pgtest/cases/basic/t/bit_and_binary_cast.test
+  s_11351a0f294d0e::t_5ccf4308e9850c 1-42
+tests/pgtest/cases/basic/t/lexical_and_variadic.test
+  s_c84c60aede5aa0::t_c1c85d48c8480d 1-184
+tests/pgtest/cases/basic/t/time_and_clocks.test
+  s_c84c60aede5aa0::t_f6783ec817b75b 1-98
+tests/pgtest/cases/catalog/r/builtin_types.result
+  s_c84c60aede5aa0::t_60b03f748d8b20 63-64
+tests/pgtest/cases/catalog/r/system_columns.result
+  s_c84c60aede5aa0::t_698a542d1c27bf 390-391
+tests/pgtest/cases/ddl/r/base_type_io.result
+  s_c84c60aede5aa0::t_ec742fbef9c783 2,4,6,8
+tests/pgtest/cases/ddl/r/binary_cast.result
+  s_c84c60aede5aa0::t_1d600e79f6455b 2,4
+tests/pgtest/cases/ddl/r/hash_membership.result
+  s_c84c60aede5aa0::t_d84e72a97eff17 2,4,6
+tests/pgtest/cases/ddl/r/internal_hash.result
+  s_c84c60aede5aa0::t_b373a7e8635fbb 4,6,8
+tests/pgtest/cases/recovery/r/native_operator.result
+  s_c84c60aede5aa0::t_42377eb5452c20 1-24
+tests/pgtest/cases/recovery/t/native_operator.test
+  s_c84c60aede5aa0::t_308ed1430ed0cb 1-30
+tests/recovery/native_server.py
+  s_c84c60aede5aa0::t_69ce9eb294012a 579-580
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "b0f36826d5a8959ba0a1f65a242d66f787308dff",
+  "prompts": {},
+  "sessions": {
+    "s_11351a0f294d0e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a263b7-c404-7532-98d2-145214bafaa2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "文田 <wentian@U-QLPQTXHR-0107.local>"
+    },
+    "s_c84c60aede5aa0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27458-f994-7d51-8ccd-7fb54b48ad6e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "文田 <wentian@U-QLPQTXHR-0107.local>"
+    }
+  }
+}

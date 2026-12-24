@@ -1,0 +1,66 @@
+Cargo.lock
+  h_d52e93c5978515 1669,1672
+rust/binding/src/overload.rs
+  h_d52e93c5978515 836,1569-1570,1575,1585
+rust/binding/src/predicate.rs
+  h_d52e93c5978515 656-666
+rust/binding/src/type_rules.rs
+  h_d52e93c5978515 126
+rust/catalog/src/descriptor.rs
+  h_d52e93c5978515 365
+rust/catalog/src/resolve/describe.rs
+  h_d52e93c5978515 610-614
+rust/codegen/src/lib.rs
+  h_d52e93c5978515 22,28-31
+rust/codegen/src/lower.rs
+  h_d52e93c5978515 20
+rust/codegen/src/lower/expression.rs
+  h_d52e93c5978515 847,936-937,1070,1073-1074,1077,1079,1094
+rust/scalar/src/lib.rs
+  h_d52e93c5978515 387
+rust/server/src/postgres/types.rs
+  h_d52e93c5978515 439-443,450
+rust/sql-function/Cargo.toml
+  h_d52e93c5978515 14,22-23
+rust/sql-function/src/builtins/cast.rs
+  h_d52e93c5978515 432-437,949-950,954
+rust/sql-function/src/builtins/extended.rs
+  h_d52e93c5978515 301,309,312,322
+rust/sql-function/src/builtins/like.rs
+  h_d52e93c5978515 114-131,145,147-151,153-164,166
+rust/sql-function/src/builtins/regexp.rs
+  h_d52e93c5978515 16-18,36,140-141,247-257,259-265,337-347,349-356,358-393,395-449,452-547,549-559,601-603,605,621-639,641,643,657,673-680,684,701,709,724-725,765,775,799,901,971-972,976-977,1087
+rust/sql-function/src/builtins/string.rs
+  h_d52e93c5978515 275
+rust/sql-types/src/sql_type/catalog.rs
+  h_d52e93c5978515 62-67,74,100
+rust/sql/src/ddl.rs
+  h_d52e93c5978515 1099,1105-1111
+rust/sql/src/select.rs
+  h_d52e93c5978515 86-94,96,99,103-107,109-124,127-139,143-145,147-150,152-186,188-199,1428,1430,1432-1437
+rust/values/src/array.rs
+  h_d52e93c5978515 86-95
+tests/pgtest/cases/basic/r/conditional_planning.result
+  h_d52e93c5978515 5-6
+tests/pgtest/cases/basic/r/pg_patterns.result
+  h_d52e93c5978515 22-34
+tests/pgtest/cases/basic/r/time_and_clocks.result
+  h_d52e93c5978515 71-76
+tests/pgtest/cases/basic/t/conditional_planning.test
+  h_d52e93c5978515 16-23
+tests/pgtest/cases/basic/t/pg_patterns.test
+  h_d52e93c5978515 13-34
+tests/pgtest/cases/basic/t/time_and_clocks.test
+  h_d52e93c5978515 66-69,72-81
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "5d08ad03c33b1d84565746ff1404d8a00546826b",
+  "prompts": {},
+  "humans": {
+    "h_d52e93c5978515": {
+      "author": "文田 <wentian@U-QLPQTXHR-0107.local>"
+    }
+  }
+}
