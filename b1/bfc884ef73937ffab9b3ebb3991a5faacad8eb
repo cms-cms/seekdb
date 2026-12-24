@@ -1,0 +1,63 @@
+rust/binding/src/overload.rs
+  s_c84c60aede5aa0::t_12bd6ad10db097 1548-1571,1839-1841
+rust/binding/src/predicate.rs
+  s_c84c60aede5aa0::t_9f3514522892c9 649-659
+rust/catalog/src/bootstrap.rs
+  s_c84c60aede5aa0::t_3075b7cc7f1e42 504-505
+rust/catalog/src/resolve/collation.rs
+  s_c84c60aede5aa0::t_359dc1aebce220 48
+rust/codegen/src/lower/expression.rs
+  s_c84c60aede5aa0::t_6eb56e92e34e38 991,996-997
+rust/parser/src/grammar.rs
+  s_c84c60aede5aa0::t_78b182892cd4a3 436,438-441,575-576,765-777,779-786,800-808,896,1812,1814-1819,1824,1866-1869
+rust/parser/src/unicode.rs
+  s_c84c60aede5aa0::t_4945e7d41c16e3 109-111
+rust/scalar/src/lib.rs
+  s_c84c60aede5aa0::t_1e9aa7264f5435 644-645,786-787,1484,1486
+rust/sql-function/src/builtins/comparison.rs
+  s_c84c60aede5aa0::t_0a454a46ba258d 58
+rust/sql-function/src/builtins/like.rs
+  s_c84c60aede5aa0::t_fb06eb6fdcad34 16-17,20,22-31,33-51,53-96,99-100,103-108,110-137,142-147
+rust/sql-function/src/builtins/mod.rs
+  s_c84c60aede5aa0::t_753f07c371f3d2 61
+rust/sql-function/src/builtins/regexp.rs
+  s_c84c60aede5aa0::t_0d2457bd41b5c1 297-306
+rust/sql-function/src/builtins/string.rs
+  s_c84c60aede5aa0::t_44172411fdd059 22-28,32-38,327-345,349-350
+rust/sql-function/src/lib.rs
+  s_c84c60aede5aa0::t_d4667455a054d2 60
+rust/sql-types/src/postgres.rs
+  s_c84c60aede5aa0::t_57c68c6057cd67 185,461
+rust/sql-types/src/postgres/builtins/procedure.rs
+  s_c84c60aede5aa0::t_81a3240022d3e1 1007-1018,1222-1223
+rust/sql-types/src/sql_type/catalog.rs
+  s_c84c60aede5aa0::t_2d0bf72434f88f 105
+rust/sql-types/src/sql_type/repr.rs
+  s_c84c60aede5aa0::t_dd93a00d93f9d1 20,36,45-49
+rust/sql-types/src/sql_type/tests.rs
+  s_c84c60aede5aa0::t_6652fd06c69f67 421-422,431
+tests/pgtest/cases/catalog/r/builtin_resolution.result
+  s_c84c60aede5aa0::t_976b14a7517e4f 13-14
+tests/pgtest/cases/catalog/t/builtin_resolution.test
+  s_c84c60aede5aa0::t_31039cf77ffc2a 8-9
+tests/pgtest/cases/dml/r/ilike.result
+  s_c84c60aede5aa0::t_1995140baf25a0 13
+tests/pgtest/cases/dml/t/ilike.test
+  s_c84c60aede5aa0::t_ad1c8d4bf9dbd0 9
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "b1bfc884ef73937ffab9b3ebb3991a5faacad8eb",
+  "prompts": {},
+  "sessions": {
+    "s_c84c60aede5aa0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27458-f994-7d51-8ccd-7fb54b48ad6e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "文田 <wentian@U-QLPQTXHR-0107.local>"
+    }
+  }
+}
