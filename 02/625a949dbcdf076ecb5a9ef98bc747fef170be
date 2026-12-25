@@ -1,0 +1,19 @@
+rust/sql/src/rows/write.rs
+  s_11351a0f294d0e::t_833aa70bff0c76 932-942
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "02625a949dbcdf076ecb5a9ef98bc747fef170be",
+  "prompts": {},
+  "sessions": {
+    "s_11351a0f294d0e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a263b7-c404-7532-98d2-145214bafaa2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "文田 <wentian@U-QLPQTXHR-0107.local>"
+    }
+  }
+}

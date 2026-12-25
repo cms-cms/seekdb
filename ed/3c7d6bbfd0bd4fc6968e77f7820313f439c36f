@@ -1,0 +1,25 @@
+rust/engine/src/access.rs
+  s_c84c60aede5aa0::t_de887aaa6140c3 845-850
+rust/engine/src/tablet.rs
+  s_c84c60aede5aa0::t_85d6b28d11d24e 465,659,673-680,734,741-753
+rust/row-store/src/scan.rs
+  s_c84c60aede5aa0::t_9f7ec4100686d5 73-76
+rust/sql/src/rows/scan.rs
+  s_c84c60aede5aa0::t_1051ab5827d042 714-716,718-724
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "ed3c7d6bbfd0bd4fc6968e77f7820313f439c36f",
+  "prompts": {},
+  "sessions": {
+    "s_c84c60aede5aa0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27458-f994-7d51-8ccd-7fb54b48ad6e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "文田 <wentian@U-QLPQTXHR-0107.local>"
+    }
+  }
+}

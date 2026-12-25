@@ -1,0 +1,55 @@
+rust/scalar/src/lib.rs
+  s_c84c60aede5aa0::t_68732fe9e1c86f 43,1388,1392,1395,1411
+rust/sql-function/src/builtins/extended.rs
+  s_c84c60aede5aa0::t_7995c384e5e485 268-269,286
+rust/sql-function/src/builtins/like.rs
+  s_11351a0f294d0e::t_93596a20b21977 20-21,30-31
+rust/sql-function/src/builtins/mod.rs
+  s_c84c60aede5aa0::t_e72e436748dfe6 63
+rust/sql-function/src/builtins/postgres.rs
+  s_11351a0f294d0e::t_3656d2c6156c6a 204
+rust/sql-function/src/builtins/regexp.rs
+  s_11351a0f294d0e::t_8e9c6ee0f1cd3c 19,23,26,57-142,150-162,169-192,228-243,388-391,397,400-407,428,445,456,477,534,536,582-584,641-642,647,653,661,681,702-726,730,742,749,770,866
+rust/sql-function/src/builtins/string.rs
+  s_11351a0f294d0e::t_b196288ebb172e 272
+rust/sql-function/src/context.rs
+  s_c84c60aede5aa0::t_b3477bc00b741b 31,61-63,66
+rust/sql-function/src/lib.rs
+  s_c84c60aede5aa0::t_f646d503f07881 62
+rust/sql-types/src/postgres/builtins/procedure.rs
+  s_c84c60aede5aa0::t_d8729c51317e19 258-259,262-263
+rust/sql/src/session/functions.rs
+  s_c84c60aede5aa0::t_94332b70cc7154 1354,1368,1375,1548,1558,1562-1567
+tests/pgtest/cases/basic/r/pg_patterns.result
+  s_c84c60aede5aa0::t_fe2a107bfa6e7b 1-21
+tests/pgtest/cases/basic/r/pg_strings.result
+  s_c84c60aede5aa0::t_d03b23a9384cfc 1-42
+tests/pgtest/cases/basic/t/pg_patterns.test
+  s_c84c60aede5aa0::t_6b3f96c3862fbb 1-12
+tests/pgtest/cases/basic/t/pg_strings.test
+  s_c84c60aede5aa0::t_7bb1d0980970ca 1-36
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "b2d54a1b1ca59bf2efa8a2a6e28410908bf87126",
+  "prompts": {},
+  "sessions": {
+    "s_11351a0f294d0e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a263b7-c404-7532-98d2-145214bafaa2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "文田 <wentian@U-QLPQTXHR-0107.local>"
+    },
+    "s_c84c60aede5aa0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27458-f994-7d51-8ccd-7fb54b48ad6e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "文田 <wentian@U-QLPQTXHR-0107.local>"
+    }
+  }
+}

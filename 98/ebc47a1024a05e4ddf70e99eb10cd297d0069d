@@ -1,0 +1,53 @@
+rust/sql/src/session/ddl/sql_body.rs
+  s_11351a0f294d0e::t_284727774ed469 22,24,135,153-155,159-166,202,213,242,256,265,291
+rust/sql/src/session/ddl/block.rs
+  s_11351a0f294d0e::t_346c9ad5864326 660-661
+tests/pgtest/cases/ddl/t/deferred_refresh.test
+  s_11351a0f294d0e::t_852644e20e9a99 50-65
+  s_11351a0f294d0e::t_f94ba09d2f1c43 47-49
+rust/sql/src/session/write.rs
+  s_11351a0f294d0e::t_284727774ed469 240-243,250
+tests/pgtest/cases/ddl/r/large_object_privileges.result
+  s_11351a0f294d0e::t_4ed7d71f3b14c0 34-37
+rust/sql/src/session.rs
+  s_11351a0f294d0e::t_284727774ed469 791
+tests/pgtest/cases/ddl/r/merge_access.result
+  s_11351a0f294d0e::t_f94ba09d2f1c43 8-11
+tests/pgtest/cases/ddl/r/deferred_refresh.result
+  s_11351a0f294d0e::t_4ed7d71f3b14c0 14-29
+tests/pgtest/cases/ddl/t/large_object_privileges.test
+  s_11351a0f294d0e::t_f94ba09d2f1c43 51,54,57,60
+  s_11351a0f294d0e::t_852644e20e9a99 43-50,52-53,55-56,58-59,61-68
+rust/sql/src/session/functions/large_object.rs
+  s_11351a0f294d0e::t_284727774ed469 100-102
+tests/pgtest/cases/ddl/t/merge_access.test
+  s_11351a0f294d0e::t_852644e20e9a99 32-39
+rust/sql/src/session/tests.rs
+  s_11351a0f294d0e::t_beb68e881d9901 213-244,249-282
+  s_11351a0f294d0e::t_346c9ad5864326 245-248
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "98ebc47a1024a05e4ddf70e99eb10cd297d0069d",
+  "prompts": {},
+  "sessions": {
+    "s_11351a0f294d0e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a263b7-c404-7532-98d2-145214bafaa2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "文田 <wentian@U-QLPQTXHR-0107.local>"
+    }
+  },
+  "trace_turns": {
+    "t_284727774ed469": 131,
+    "t_346c9ad5864326": 131,
+    "t_4ed7d71f3b14c0": 131,
+    "t_852644e20e9a99": 131,
+    "t_bc3a39d34da8b0": 131,
+    "t_beb68e881d9901": 131,
+    "t_f94ba09d2f1c43": 131
+  }
+}

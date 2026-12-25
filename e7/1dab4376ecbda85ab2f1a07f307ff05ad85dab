@@ -1,0 +1,248 @@
+rust/binding/src/case.rs
+  h_d52e93c5978515 73
+rust/binding/src/comparison.rs
+  h_d52e93c5978515 23
+rust/binding/src/cte.rs
+  h_d52e93c5978515 108,112,292,297
+rust/binding/src/delete.rs
+  h_d52e93c5978515 21-22,32,36
+rust/binding/src/expressions.rs
+  h_d52e93c5978515 75
+rust/binding/src/function.rs
+  h_d52e93c5978515 171
+rust/binding/src/function/ordered_set.rs
+  h_d52e93c5978515 28
+rust/binding/src/grouping.rs
+  h_d52e93c5978515 93,339,429
+rust/binding/src/insert.rs
+  h_d52e93c5978515 53,58,173,179,333
+rust/binding/src/lib.rs
+  h_d52e93c5978515 110-111,238,242,343,347,368,372,944,949,1018,1024,1058,1064,1087,1101,1108,1133,1135,1163
+rust/binding/src/namespace.rs
+  h_d52e93c5978515 283,443,550,761
+rust/binding/src/overload.rs
+  h_d52e93c5978515 1670
+rust/binding/src/predicate.rs
+  h_d52e93c5978515 84,123,340,780
+rust/binding/src/scalar.rs
+  h_d52e93c5978515 447,488,994,1040
+rust/binding/src/set.rs
+  h_d52e93c5978515 33,38,262,309,316
+rust/binding/src/sources.rs
+  h_d52e93c5978515 38-39,200,424,428,712,718,838,841,953,1101,1428
+rust/binding/src/subscript.rs
+  h_d52e93c5978515 48
+rust/binding/src/tail.rs
+  h_d52e93c5978515 227,328,380
+rust/binding/src/tests/postgres.rs
+  h_d52e93c5978515 124,170,177
+rust/binding/src/type_rules.rs
+  h_d52e93c5978515 131
+rust/binding/src/update.rs
+  h_d52e93c5978515 21-22,77,81,141,146
+rust/binding/src/view.rs
+  h_d52e93c5978515 130,136
+rust/binding/src/window.rs
+  h_d52e93c5978515 101,182,409
+rust/binding/src/write.rs
+  h_d52e93c5978515 118
+rust/catalog/src/bootstrap.rs
+  h_d52e93c5978515 227,311,407,550,591,729-731,734,740,746,748,754-755,758,774,780,782-783,788,801,810
+rust/catalog/src/bootstrap/aggregate.rs
+  h_d52e93c5978515 126,207-241,243-247,249-251,253-254,256,258-259,263,265-271,273-275,279,281-289,292-452
+rust/catalog/src/bootstrap/index.rs
+  h_d52e93c5978515 65,75
+rust/catalog/src/cache.rs
+  h_d52e93c5978515 72-73,79,104-145,147-150,153,156-166,169-175,185,188,192-193
+rust/catalog/src/edit/aggregate.rs
+  h_d52e93c5978515 97
+rust/catalog/src/edit/alteration.rs
+  h_d52e93c5978515 292
+rust/catalog/src/edit/brin.rs
+  h_d52e93c5978515 62
+rust/catalog/src/edit/dependencies.rs
+  h_d52e93c5978515 29,255,363-369,383,819,837,849-862,865,868-872,1523-1536,1539,1543-1557
+rust/catalog/src/edit/statistics/sample.rs
+  h_d52e93c5978515 23-24,27-47,123-127,323
+rust/catalog/src/edit/trigger.rs
+  h_d52e93c5978515 300,338
+rust/catalog/src/edit/trigger/partition.rs
+  h_d52e93c5978515 144,197
+rust/catalog/src/integrity.rs
+  h_d52e93c5978515 24-41,281-282,321,342-343,384,391,441,463,574,600,626,655,657,661,679,685,691,708,714,741,776,819,850,993,1002,1017,1024,1051,1064,1096,1100,1178,1204,1213,1229,1231,1288,1294,1334,1365,1382
+rust/catalog/src/partition.rs
+  h_d52e93c5978515 341-356,421,424,427-428,501,523-524,529-539
+rust/catalog/src/partition/attributes.rs
+  h_d52e93c5978515 115-117,119,122,127,132,136,141,143,157-158
+rust/catalog/src/records.rs
+  h_d52e93c5978515 37,40-44,47,53-113,120,144-145,157-158,170-171,182-183,195-196,207-208,223-227,238-272,422,424-425,453-456,474-493,499-506,518-520,552-563,565-569,572-573,1044
+rust/catalog/src/records/codes.rs
+  h_d52e93c5978515 109-110,128-137,145,161
+rust/catalog/src/resolve/aggregate.rs
+  h_d52e93c5978515 43,109,131,141
+rust/catalog/src/resolve/deparse.rs
+  h_d52e93c5978515 1461,1904,2296
+rust/catalog/src/resolve/describe.rs
+  h_d52e93c5978515 1358,1362
+rust/catalog/src/resolve/metadata/column_usage.rs
+  h_d52e93c5978515 139-141,148,155,158,162-163
+rust/catalog/src/resolve/namespace.rs
+  h_d52e93c5978515 1036
+rust/catalog/src/resolve/namespace/lock.rs
+  h_d52e93c5978515 72
+rust/catalog/src/resolve/procedure.rs
+  h_d52e93c5978515 81,124,132
+rust/catalog/src/resolve/routine.rs
+  h_d52e93c5978515 41,486,618-624,626-649
+rust/catalog/src/resolve/tests.rs
+  h_d52e93c5978515 266-267,270,272,278,284
+rust/catalog/src/storage.rs
+  h_d52e93c5978515 107-112,149-154,160,169-188,190,195,200,213,231,236,247,304-320,322-344,347-350,362-363,367-368,370
+rust/catalog/src/storage/lookup.rs
+  h_d52e93c5978515 59-65,78
+rust/catalog/src/storage/records.rs
+  h_d52e93c5978515 30-31,35-36,46-50
+rust/codegen/src/access.rs
+  h_d52e93c5978515 132,137
+rust/codegen/src/lower.rs
+  h_d52e93c5978515 377-402,656,711,788,1117-1119,1139,1142,1149,1227,1340
+rust/codegen/src/lower/projection.rs
+  h_d52e93c5978515 40,43-44,48,56,58-59,66-68,70,72-73,93,101-102,184-185,215
+rust/codegen/src/query.rs
+  h_d52e93c5978515 80-89
+rust/codegen/src/query/full_keys.rs
+  h_d52e93c5978515 290,351
+rust/codegen/src/query/grouping.rs
+  h_d52e93c5978515 356
+rust/codegen/src/query/lateral_join.rs
+  h_d52e93c5978515 310,532,797
+rust/codegen/src/query/lateral_join/partitions/levels.rs
+  h_d52e93c5978515 160,168
+rust/codegen/src/query/lateral_join/restrict.rs
+  h_d52e93c5978515 343
+rust/codegen/src/query/memoize.rs
+  h_d52e93c5978515 409,469
+rust/codegen/src/query/merge_group.rs
+  h_d52e93c5978515 118-125
+rust/codegen/src/query/partition/grouping/workers.rs
+  h_d52e93c5978515 124-125,127-133,135-136,138,161-162
+rust/codegen/src/query/values_join.rs
+  h_d52e93c5978515 773
+rust/ddl/src/columns/alter_table.rs
+  h_d52e93c5978515 387-396
+rust/ddl/src/index.rs
+  h_d52e93c5978515 363,384,402,456,462
+rust/ddl/src/index_backfill.rs
+  h_d52e93c5978515 26
+rust/ddl/src/lib.rs
+  h_d52e93c5978515 146-150,154-158
+rust/engine/src/access.rs
+  h_d52e93c5978515 473-488,493-494
+rust/executor/src/groups.rs
+  h_d52e93c5978515 373-396,427-428,431,439,454,468,477,562,568,573
+rust/executor/src/groups/array.rs
+  h_d52e93c5978515 17,39,45
+rust/executor/src/groups/json.rs
+  h_d52e93c5978515 17,34,41
+rust/executor/src/groups/partial.rs
+  h_d52e93c5978515 17,36,41,119
+rust/executor/src/groups/transition.rs
+  h_d52e93c5978515 170,182,190,201,205
+rust/executor/src/groups/window.rs
+  h_d52e93c5978515 18,21-22,70-86,143-157,396,430-431,510,517
+rust/executor/src/merge_join.rs
+  h_d52e93c5978515 44-56,259
+rust/optimizer/src/lib.rs
+  h_d52e93c5978515 98,130,786-790,793-799,801-812,814-830,836-867,871,873-874,876-877,939-940
+rust/parser/src/grammar.rs
+  h_d52e93c5978515 295-309,321-323,382,392-393,421-427,435,462,468,500,573,790,796,811,949,986,1028,1048-1051,1053,1063,1888,1974,2535,2844-2852,2866-2874,3053-3054,3056-3108,3116,3122,3127,3132,3143,3173,3184,3192,3197,3206,3233,3271,3277,3286,3292,3301,3311,3314,3323,3336,3345,3418,3428,3434,3440,3446,3459,3469,3475,3484,3487,3491,3495,3505,3508,3511,3529,3544-3550,3552-3554,3556-3558,3560-3568,3570-3577,3579-3631,3633-3695,3700,3707,3711-3840,4078,4231
+rust/query/src/access.rs
+  h_d52e93c5978515 19,170-171,267,276,295-298,311,321,323
+rust/query/src/codec.rs
+  h_d52e93c5978515 438
+rust/query/src/expression.rs
+  h_d52e93c5978515 30-98,100-195,308-355,634-636,653,726,743,800,816
+rust/query/src/lib.rs
+  h_d52e93c5978515 202
+rust/query/src/permutation.rs
+  h_d52e93c5978515 1-41
+rust/query/src/traversal.rs
+  h_d52e93c5978515 21,27-34,46,48-49,53-54,62-63,103-110,139-140,240-255
+rust/rewrite/src/generated.rs
+  h_d52e93c5978515 24-26,28-36,39-43,53,58,65,67,74,85,99-104
+rust/scalar/src/filter_constants.rs
+  h_d52e93c5978515 102
+rust/scalar/src/lib.rs
+  h_d52e93c5978515 639,774-780,1061,1111-1130,1445,1463,1481,1510
+rust/server/build.rs
+  h_d52e93c5978515 1-29
+rust/sql-function/src/builtins/aggregate.rs
+  h_d52e93c5978515 166,201-202,240
+rust/sql-function/src/builtins/like.rs
+  h_d52e93c5978515 15,17,20-103,117-141,152-154
+rust/sql-function/src/builtins/moments.rs
+  h_d52e93c5978515 393
+rust/sql-function/src/builtins/postgres.rs
+  h_d52e93c5978515 198,201-210,212
+rust/sql-function/src/builtins/ranges/operators.rs
+  h_d52e93c5978515 310-311,324-325,328
+rust/sql-function/src/info.rs
+  h_d52e93c5978515 18,37-44,53
+rust/sql-function/src/lib.rs
+  h_d52e93c5978515 65
+rust/sql-function/src/manager.rs
+  h_d52e93c5978515 44,54
+rust/sql-function/src/registry.rs
+  h_d52e93c5978515 24,28,30,35,37,39,45-47,49,52,55,58-61,66-69,75-80,85-102,106-107,113,120
+rust/sql-function/src/test_support.rs
+  h_d52e93c5978515 23,102,107
+rust/sql-function/src/tests.rs
+  h_d52e93c5978515 37,269,272
+rust/sql-types/src/postgres/builtins.rs
+  h_d52e93c5978515 29-32,45-57,68-69,76-79
+rust/sql-types/src/postgres/builtins/procedure.rs
+  h_d52e93c5978515 26-30,44-53,64-73,75-78,89-98,100-104,114-120,122,124-174,176-180,182-183,185-220,223-224
+rust/sql-types/src/postgres/routines.rs
+  h_d52e93c5978515 645-669,680,691
+rust/sql-types/src/sql_type/info.rs
+  h_d52e93c5978515 49-50,61-77
+rust/sql/src/diagnostic.rs
+  h_d52e93c5978515 148-153,164-171,198,203,219,224,231,237,249,258,268,273,279,299,305,312,327,335,342,349,355,361,371,389,394,403,414,423,429,441,455,460,467,475,481,486,491,497,502,509,514,519,524,534,539,550,558,567,573,580,589,597,607,616,626,646,655,670
+rust/sql/src/rows/write.rs
+  h_d52e93c5978515 569-570,695,699
+rust/sql/src/select.rs
+  h_d52e93c5978515 1460
+rust/sql/src/select/presence.rs
+  h_d52e93c5978515 95
+rust/sql/src/select/range.rs
+  h_d52e93c5978515 71
+rust/sql/src/session/copy.rs
+  h_d52e93c5978515 234-279,596,608,611,651,656,669,675,690,723,739
+rust/sql/src/session/ddl/support/aggregate.rs
+  h_d52e93c5978515 62,256
+rust/sql/src/session/explain/physical/aggregate.rs
+  h_d52e93c5978515 278
+rust/sql/src/session/explain/physical/expressions.rs
+  h_d52e93c5978515 1013,1380,1387
+rust/sql/src/session/trigger.rs
+  h_d52e93c5978515 501,559
+rust/sql/src/session/trigger/after.rs
+  h_d52e93c5978515 37-42
+rust/sql/src/session/write/merge.rs
+  h_d52e93c5978515 191-197
+rust/variable-types/src/lib.rs
+  h_d52e93c5978515 114,136
+rust/variable-types/src/settings.rs
+  h_d52e93c5978515 687,690-695,703,747-752
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "e71dab4376ecbda85ab2f1a07f307ff05ad85dab",
+  "prompts": {},
+  "humans": {
+    "h_d52e93c5978515": {
+      "author": "文田 <wentian@U-QLPQTXHR-0107.local>"
+    }
+  }
+}

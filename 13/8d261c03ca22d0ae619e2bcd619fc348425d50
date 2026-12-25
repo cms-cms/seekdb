@@ -1,0 +1,21 @@
+rust/sql/src/select.rs
+  s_c84c60aede5aa0::t_26125beafaacbe 156-158
+rust/sql/src/session/tests/simple_case.rs
+  s_c84c60aede5aa0::t_b8d64d46bf1ffb 50-51,58-66
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "138d261c03ca22d0ae619e2bcd619fc348425d50",
+  "prompts": {},
+  "sessions": {
+    "s_c84c60aede5aa0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27458-f994-7d51-8ccd-7fb54b48ad6e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "文田 <wentian@U-QLPQTXHR-0107.local>"
+    }
+  }
+}

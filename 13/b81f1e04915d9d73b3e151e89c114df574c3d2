@@ -1,0 +1,890 @@
+rust/catalog/src/temporary.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 22
+rust/sql-types/src/postgres/routines.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 119-120,211-212,260,277-278,282,285-287
+tests/pgtest/cases/ddl/t/trigger_dynamic.test
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-31
+rust/sql/src/session/point_reads.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 239,241-242,246
+rust/executor/src/memory.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 30,37,41,46-52,58-69
+rust/sql-types/src/postgres/record.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 24-28
+tests/pgtest/cases/ddl/t/block_array_assignment.test
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-67
+rust/query/src/function.rs
+  s_11351a0f294d0e::t_cb22fc9e9ac306 141
+  s_11351a0f294d0e::t_c92ac4aebd58aa 205
+  s_11351a0f294d0e::t_1a53fd260ec69c 47,64-70,75-76,83-84,92-97,101,103-108,112-137,142-143,161-184,276
+tests/pgtest/cases/ddl/t/block_parameter_names.test
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-41
+rust/sql-session/src/state.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 34-40
+tests/pgtest/cases/dml/r/returning_projection.result
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-13
+tests/pgtest/cases/ddl/t/plpgsql_range_types.test
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-40
+rust/codegen/src/lower/expression.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 48-53,61,75-78,80,199-205,210,249-250,253,255-258,277-280,282,356-367,375-380,387-389,449-453,479-480,482-483,650,652-654
+  s_11351a0f294d0e::t_1f0ab2bf0b4d21 368
+rust/catalog/src/edit/statistics/sample.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 68
+rust/sql/src/session/ddl/block/compile.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-230,237-382,384-394,396,404-410,412-776
+  s_11351a0f294d0e::t_cb22fc9e9ac306 231-236,383,395,397-403,411
+rust/sql/src/session/ddl/column_changes.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 31,36-37,45,291
+tests/pgtest/cases/dml/r/array_constructor.result
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-8
+rust/parser/src/node.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 227,240-252,304-308,971-977,980
+tests/pgtest/cases/ddl/t/plpgsql_literals.test
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-36
+tests/pgtest/cases/ddl/t/block_variable_conflict.test
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-55
+rust/executor/src/reader.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 70,91-94
+rust/sql/src/session/ddl/block.rs
+  s_11351a0f294d0e::t_4b26d227e228d5 656,658,660
+  s_11351a0f294d0e::t_1f0ab2bf0b4d21 732-733,737
+  s_11351a0f294d0e::t_cb22fc9e9ac306 655,657,659,661-662,735-736,738-742,744-746,773
+  s_11351a0f294d0e::t_1a53fd260ec69c 15-26,30-34,37-64,68,70-77,81-99,104-110,114-121,154,156-159,165,175-179,182,197-211,213-220,222-262,265-289,292,296-330,332-338,340-357,362-386,389-469,474,478-492,498-516,518-524,526-531,533-534,537,540-542,544-557,559-570,573-596,598-613,616-621,625-630,632-639,642-643,645-646,650-654,663-694,696-700,702-704,707,709-731,734,747-772,774-801,803-807,809-823,826-853,855
+  s_11351a0f294d0e::t_0e0a05dfa0974e 856
+tests/pgtest/cases/ddl/t/block_query_forms.test
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-30
+rust/sql/src/session/ddl/block/trigger.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-219
+tests/pgtest/cases/ddl/r/compact_date_cast.result
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-6
+tests/pgtest/cases/ddl/r/domain_routine_check.result
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-8
+rust/catalog/src/resolve/describe.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 622-629
+rust/sql/src/session/ddl.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 29,33-35,53,153,329,331,333,351,736-741,764-766,949
+rust/sql/src/relation_names.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 33,36,38-52,131-135
+rust/sql/src/session/tests/plpgsql.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-456
+tests/pgtest/cases/ddl/r/partition_trigger_tree.result
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-13
+tests/pgtest/cases/ddl/t/plpgsql_function_explain.test
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-17
+tests/pgtest/cases/ddl/t/sql_source_call.test
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-23
+tests/pgtest/cases/dml/r/array_numeric_equality.result
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-10
+rust/sql/src/session/ddl/block/exec/cursor.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-268
+rust/sql-types/src/postgres/polymorphic.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-85
+rust/row-format/src/lib.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 49
+rust/sql/src/write.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 22-23,58,62,71,74,82,90-93,97-101,145-146,260,262-263
+rust/parser/src/lex.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 15-16
+rust/binding/src/overload/polymorphic.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-235
+tests/pgtest/cases/ddl/r/block_variable_conflict.result
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-6
+tests/pgtest/cases/ddl/t/range_subtype_diff.test
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-20
+rust/sql/src/ddl.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 112,117,384-388,445
+rust/binding/src/tail.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 211-219,289,300,308,336
+rust/catalog/src/partition/tree.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 175,199,203-205
+tests/pgtest/cases/ddl/r/block_type_reference.result
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-9
+tests/pgtest/cases/ddl/t/plpgsql_row_trigger.test
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-42
+rust/codegen/src/lower.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 39-53,66,161,182,187,192,398-405,445-454,458
+rust/server/src/postgres/errors.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 17,60-65,75-78,85
+tests/pgtest/cases/ddl/r/block_order_alias.result
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-12
+tests/pgtest/cases/dml/t/full_hash_join.test
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-10
+rust/transaction/src/mvcc.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 1545,1553
+rust/catalog/src/resolve/namespace.rs
+  s_11351a0f294d0e::t_c92ac4aebd58aa 773,785
+  s_11351a0f294d0e::t_1a53fd260ec69c 332-338,704-705,742-745,747,774-784,786-805
+  s_11351a0f294d0e::t_6330260dd4c6e7 806
+tests/pgtest/cases/ddl/r/plpgsql_polymorphic.result
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-14
+tests/pgtest/cases/ddl/r/plpgsql_row_trigger.result
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-7
+rust/catalog/src/resolve/deparse.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 25,128-133,138,152,207,236,438-443,644,759-760,770-771,773-774,776-779
+rust/parser/src/ast/diagnostic.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 60-62
+rust/sql-function/src/resolve.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 36-38,62-69,110-111,156-164,172-183,258,260,286,290-295,305,321,327
+rust/sql-types/src/sql_type.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 49-52,60,129,138-140,150
+tests/pgtest/cases/ddl/t/block_integer_for.test
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-42
+tests/pgtest/cases/ddl/t/block_returning_projection.test
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-80
+rust/sql/src/select.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 157,172-206,235-246,268-271,408-413,534-565,588-620,705,712-714,731-734,746-750,784-812,819,821
+  s_11351a0f294d0e::t_c92ac4aebd58aa 586-587
+  s_11351a0f294d0e::t_795568a48f2da5 566-567
+tests/pgtest/cases/ddl/t/block_sql_targets.test
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-90
+rust/catalog/src/lib.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 72,110-111,116-123,366-367,475
+rust/query/src/access.rs
+  s_11351a0f294d0e::t_cb22fc9e9ac306 91
+rust/sql/src/catalog.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 80-83,113-116,160-162
+  s_11351a0f294d0e::t_6058200d1a182a 163
+rust/sql/src/session/explain.rs
+  s_11351a0f294d0e::t_c92ac4aebd58aa 62
+  s_11351a0f294d0e::t_1a53fd260ec69c 18-19,22,44-46,50-56,63-65,156-157,186-223
+  s_11351a0f294d0e::t_1c2bbee60f3c51 224-225
+tests/pgtest/cases/ddl/t/plpgsql_query_loops.test
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-126
+rust/sql/src/session/explain/sources.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-203
+rust/catalog-types/src/column_history.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 71,75
+rust/sql/src/diagnostic.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 30-35,37-39,43-50,101-107,227,280-287,314-329,336-341
+rust/values/src/lib.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 18
+tests/pgtest/cases/ddl/t/plpgsql_write_fetch.test
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-21
+tests/pgtest/cases/dml/t/returning_projection.test
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-19
+rust/sql/src/write/returning.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-112
+rust/sql/src/session.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 43-44,146-155,159,166,169-172,175,178,185-186,201-203,229,235-236,250-252,318-322,327-330,333,336-337,394-396,423-424,443-444,448,457-459,463,468-473,478-491,638,771-779,799-800,805,843-844,849,1134,1139,1144
+rust/sql/src/session/prepared.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 201-207
+rust/sql/src/session/functions/sequence.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 77-79
+tests/pgtest/cases/ddl/r/plpgsql_cursor_parameters.result
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-10
+rust/executor/src/execute/inner.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 38,61,394,405,414,416,430-435,457
+tests/pgtest/cases/ddl/r/block_named_row.result
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-10
+tests/pgtest/cases/dml/r/full_hash_join.result
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-26
+tests/pgtest/cases/ddl/t/block_exceptions.test
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-65
+tests/pgtest/cases/ddl/r/plpgsql_attempt_settings.result
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-38
+rust/sql/src/session/ddl/partition.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 232,236-237,243,262
+rust/catalog/src/expression.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 100,186,188,209,236,241-245,254-256,260
+tests/pgtest/cases/ddl/r/plpgsql_loop_control.result
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-10
+tests/pgtest/cases/ddl/t/transition_integrity.test
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-28
+tests/pgtest/cases/ddl/r/range_subtype_diff.result
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-3
+rust/catalog/src/relation.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 295,297-298,303-308,311-312,314-315,317,333,511-512
+rust/row-store/src/lib.rs
+  s_11351a0f294d0e::t_c92ac4aebd58aa 22
+rust/executor/src/projection.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 164
+tests/pgtest/cases/ddl/t/block_extra.test
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-42
+tests/pgtest/cases/ddl/r/block_labeled_field.result
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-2
+rust/executor/src/plan/write.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 24
+rust/sql-function/src/tests.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 503-510,517-519,528-534
+  s_11351a0f294d0e::t_4c347ed363d813 502
+rust/values/src/scalar_value_view.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 253-258
+tests/pgtest/cases/ddl/r/block_parameter_names.result
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-6
+tests/pgtest/cases/ddl/r/block_statement_results.result
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-18
+tests/pgtest/cases/ddl/t/function_options.test
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-16
+tests/pgtest/cases/ddl/t/plpgsql_attempt_settings.test
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-91
+rust/sql/src/session/copy.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 228-244,246-249
+rust/executor/src/nested_loop.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 17-18,38,40-84,87-90,92-98,100,102-106,108-115,117-118,129,132-141,143,147-153,161,185-188,193-194
+rust/sql-function/src/builtins/string.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 29-88
+tests/pgtest/cases/ddl/t/block_statement_results.test
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-73
+tests/pgtest/cases/ddl/t/plpgsql_cursor_lifetime.test
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-89
+tests/pgtest/cases/ddl/t/plpgsql_portal_resume.test
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-159
+rust/sql-types/src/postgres/builtins/procedure.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 296-298,313,451-452,478-481,520-521,869-872,877
+rust/catalog/src/edit/trigger.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 15,70-72,111-114,119-126,133,136-138,143,161-171,183-191,195-333
+  s_11351a0f294d0e::t_8c0e0f5159717b 27,105
+  s_11351a0f294d0e::t_22aa239345e4e6 334
+tests/pgtest/cases/ddl/t/partition_trigger_tree.test
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-36
+tests/pgtest/cases/dml/t/row_null_predicates.test
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-44
+tests/pgtest/cases/index/t/array_order.test
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-57
+tests/pgtest/cases/index/t/array_partition.test
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-20
+tests/pgtest/cases/ddl/r/deferred_refresh.result
+  s_11351a0f294d0e::t_02644a75405f59 9-13
+tests/pgtest/cases/ddl/t/plpgsql_current_of.test
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-49
+tests/pgtest/cases/ddl/t/plpgsql_variadic.test
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-25
+rust/parser/src/lib.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 17-19,100-106,109-110
+  s_11351a0f294d0e::t_c92ac4aebd58aa 108
+tests/pgtest/cases/ddl/r/block_alias.result
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-7
+rust/parser/src/scan.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 567-575,630
+rust/binding/src/projection.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 77-79
+rust/sql/src/session/ddl/block/exec/sets.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-350
+rust/sql-types/src/sql_type/stored.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 51-52,67,109,112-114,125-126
+  s_11351a0f294d0e::t_097c490e619b9d 127
+rust/executor/src/execute.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 163-169,180,209-211,217,273-274,376-388,468,731-783,785,836-838
+rust/catalog/src/index_keys.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 20,90-94,105-108
+rust/query/src/select.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 207-208
+rust/sql/src/session/ddl/block/diagnostics.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-197
+rust/sql/src/session/ddl/block/extra.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-104
+rust/sql-types/src/sql_type/info.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 113-116,158-169
+  s_11351a0f294d0e::t_30fead66800601 170
+rust/binding/src/ddl.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 618
+rust/executor/src/execute/apply.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-162
+tests/pgtest/cases/ddl/r/block_character.result
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-10
+tests/pgtest/cases/ddl/r/block_domain_array.result
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-8
+tests/pgtest/cases/ddl/r/block_assignment_cast.result
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-12
+rust/row-format/src/keys/record.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 75-77
+tests/pgtest/cases/ddl/t/block_assignment_cast.test
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-41
+rust/parser/src/parser.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 35-50,80-94,96-105,107,111-126,128-134,136-137,139-145,147,149,151-156,159,171-183,197-217
+  s_11351a0f294d0e::t_48268b66490cb7 218
+rust/ddl/src/routine.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 25,62-63
+  s_11351a0f294d0e::t_33e83cb22fc588 64-65
+tests/pgtest/cases/ddl/r/block_dynamic_command.result
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-11
+rust/catalog/src/edit/range.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 23,91-93,156,177-180,183
+  s_11351a0f294d0e::t_2b1732dedf98c0 181-182
+tests/pgtest/cases/ddl/r/block_integer_for.result
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-11
+rust/parser/src/budget.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 22-31,49-54
+  s_11351a0f294d0e::t_d4ee2197264a1c 55
+tests/pgtest/cases/ddl/t/compact_date_cast.test
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-24
+tests/pgtest/cases/ddl/r/block_output_slots.result
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-14
+rust/binding/src/subscript.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 27,33,69-100,112-116
+rust/parser/src/block.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-524
+rust/parser/src/cursor.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-59
+rust/sql/src/session/ddl/create_as.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 33
+  s_11351a0f294d0e::t_09f06dee922c66 123,179,187,194
+  s_11351a0f294d0e::t_9f4e7e4dc6a094 155-160
+rust/sql-function/src/builtins/cast.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 452-453,462-472,478-491,530-544,586-591,698
+tests/pgtest/cases/ddl/r/block_strict_params.result
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-5
+rust/sql/src/rows/write.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 16,33,38,56,107,109,118,120,124,129-135,185-187,194-201,204-206,210-211,220,222-223,225-245,253,257-266,277-331
+tests/pgtest/cases/ddl/r/plpgsql_type_refs.result
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-37
+tests/pgtest/cases/ddl/t/block_returning.test
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-30
+tests/pgtest/cases/ddl/t/plpgsql_loop_records.test
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-65
+rust/binding/src/function.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 31-32,45,47,58,90,109,112
+rust/ddl/src/lib.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 124-127
+rust/query/src/expression.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 246-247
+tests/pgtest/cases/ddl/r/block_anyarray.result
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-26
+tests/pgtest/cases/ddl/r/plpgsql_loop_records.result
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-22
+rust/binding/src/insert.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 539,611
+tests/pgtest/cases/ddl/r/plpgsql_query_loops.result
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-39
+tests/pgtest/cases/ddl/t/block_nested_writes.test
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-57
+tests/pgtest/cases/ddl/t/plpgsql_point_array.test
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-15
+rust/values/src/order_key.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-169
+rust/binding/src/overload.rs
+  s_11351a0f294d0e::t_8c0e0f5159717b 536-544
+  s_11351a0f294d0e::t_c92ac4aebd58aa 982
+  s_11351a0f294d0e::t_1a53fd260ec69c 18,59-65,86,210-212,220,239-255,303-304,309,389-391,430-436,478,483,497,500,503,505,524,527-529,533-535,545-548,704-706,709-730,747-751,872-876,880,887,889-901,906,908,914-918,942-973,984-1019,1043-1048,1058,1060-1076,1124-1127,1130-1134,1136-1137
+  s_11351a0f294d0e::t_2ce02266bfc2eb 974
+rust/optimizer/src/lib.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 89,97,340-355,357-358,407
+tests/pgtest/cases/ddl/r/bytea_encoding.result
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-6
+tests/pgtest/cases/ddl/t/plpgsql_parallel.test
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-83
+rust/sql/src/rows/deferred.rs
+  s_11351a0f294d0e::t_33beb44ba3eba1 39-40,42,71
+  s_11351a0f294d0e::t_1a53fd260ec69c 52,55-56,80,86,162,171
+tests/pgtest/cases/ddl/t/plpgsql_scope.test
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-60
+rust/sql-function/src/manager.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 85-87
+tests/pgtest/cases/ddl/t/block_array_slices.test
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-30
+tests/pgtest/cases/ddl/r/plpgsql_sets.result
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-60
+tests/pgtest/cases/ddl/r/block_raise.result
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-12
+tests/pgtest/cases/ddl/r/partition_row_triggers.result
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-44
+tests/pgtest/cases/ddl/t/plpgsql_unresolved_array.test
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-13
+tests/pgtest/cases/ddl/t/trigger_context.test
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-20
+tests/pgtest/cases/ddl/t/plpgsql_sets.test
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-120
+rust/sql/src/session/ddl/after_trigger.rs
+  s_11351a0f294d0e::t_9f4e7e4dc6a094 49-53,55,58,62-63,80-81
+  s_11351a0f294d0e::t_33beb44ba3eba1 20-21,24,26-27,29-31,33-41,64-78
+  s_11351a0f294d0e::t_034b30480121e2 44-48
+tests/pgtest/cases/ddl/t/plpgsql_cursor_parameters.test
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-69
+rust/catalog/src/edit/routine.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 24-25,31,102-104,129-138,140-141,152-159,161-163,196,216-221,328-335,350-354,356-360
+  s_11351a0f294d0e::t_c92ac4aebd58aa 160,192
+tests/pgtest/cases/ddl/r/plpgsql_parallel_access.result
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-18
+tests/pgtest/cases/ddl/r/function_comments.result
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-10
+rust/sql/src/evaluation.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 27,53-54
+  s_11351a0f294d0e::t_9ebb554f113484 55
+tests/pgtest/cases/ddl/r/sql_source_call.result
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-6
+rust/optimizer/src/logical_plan.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 97
+tests/pgtest/cases/dml/t/array_constructor.test
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-23
+tests/pgtest/cases/ddl/t/deferred_refresh.test
+  s_11351a0f294d0e::t_02644a75405f59 30-48
+tests/pgtest/cases/ddl/r/returning_current_of.result
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-12
+tests/pgtest/cases/index/t/char_padding.test
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-52
+tests/pgtest/cases/ddl/t/plpgsql_write_diagnostics.test
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-26
+rust/server/src/postgres/catalog_value.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 23-24,206-209,211-215,226,228,231-234,242,250,253-255,266-272,274,276-280
+tests/pgtest/cases/ddl/r/plpgsql_transition.result
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-10
+tests/pgtest/cases/ddl/r/plpgsql_unresolved_array.result
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-2
+rust/sql/src/session/ddl/alter_table.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 28,33-34,168
+rust/parser/src/ast/node_kind.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 46,219,225,269,391,416,421,583-588
+rust/parser/src/inspect.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 211-212,218-219
+rust/scalar/src/lib.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 214-217,222-242,248-255,257-270,608,628,646,739-740,761-762,778-780,873-876,897,1202-1203,1206-1209,1212,1224,1227,1334,1341-1344,1378,1442-1456
+rust/binding/src/sources.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 616,620,648-650,652,657-662,961-1018
+  s_11351a0f294d0e::t_2c91e017aa5ea7 1019-1020
+tests/pgtest/cases/ddl/t/block_slice_aggregate.test
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-29
+tests/pgtest/cases/dml/t/array_concat.test
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-19
+tests/pgtest/cases/ddl/t/block_type_reference.test
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-72
+tests/pgtest/cases/index/t/array_writes.test
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-33
+rust/catalog/src/partition/array_hash.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-69
+rust/sql/src/session/tests.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 27-28,1747-1771
+  s_11351a0f294d0e::t_8cbdbc70136590 1772-1775
+tests/pgtest/cases/dml/t/array_numeric_equality.test
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-7
+rust/catalog/src/edit/create.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 120
+tests/pgtest/cases/ddl/r/plpgsql_write_diagnostics.result
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-2
+tests/pgtest/cases/ddl/r/trigger_dynamic.result
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-8
+tests/pgtest/cases/ddl/r/block_extra.result
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-9
+rust/parser/src/prefix.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 127,142-146
+tests/pgtest/cases/ddl/r/block_foreach.result
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-23
+rust/catalog/src/view.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 149-162
+rust/catalog/src/integrity.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 640-650,668,695-699,702-709,716-718
+rust/binding/src/set.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 250
+rust/sql/src/session/tests/parallel.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-160
+rust/executor/src/plan.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 145-153,191
+rust/catalog/src/resolve/declaration.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 93-100,133-134,175
+rust/sql/src/session/ddl/composite.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 166
+rust/sql/src/session/functions/range.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-140
+rust/executor/src/lib.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 26-27
+rust/scalar/src/record.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 17,24-33
+  s_11351a0f294d0e::t_d72e9298d9bada 34-35
+tests/pgtest/cases/catalog/r/builtin_types.result
+  s_11351a0f294d0e::t_1a53fd260ec69c 37,51,54
+tests/pgtest/cases/ddl/r/block_record_fields.result
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-10
+tests/pgtest/cases/ddl/r/plpgsql_scope.result
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-17
+tests/pgtest/cases/ddl/r/trigger_shared_images.result
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-10
+rust/binding/src/write.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 82,84-86
+rust/query/src/codec.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 136,217,346,359,494-503,506,512
+rust/sql/src/session/ddl/block/exec/loops.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-142
+tests/pgtest/cases/ddl/t/block_domain_array.test
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-40
+rust/engine/src/access.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 132-135
+tests/pgtest/cases/ddl/t/plpgsql_cursor_motion.test
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-77
+rust/binding/src/overload/record.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 75-87,93
+tests/pgtest/cases/ddl/r/plpgsql_current_of.result
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-9
+tests/pgtest/cases/ddl/r/block_numeric_array.result
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-14
+rust/sql-error/src/lib.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 18-39,46,66-69,79,83,95-96,108-110,140,149,158,171-175,180-193,203,225-229,235-238,241,246
+  s_11351a0f294d0e::t_ebc62f5244a84d 147
+tests/pgtest/cases/ddl/t/domain_routine_check.test
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-41
+tests/pgtest/cases/dml/r/array_concat.result
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-14
+rust/sql-types/src/sql_type/catalog.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 85,153
+tests/pgtest/cases/ddl/r/plpgsql_literals.result
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-12
+tests/pgtest/cases/ddl/t/block_composite_return.test
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-38
+rust/sql/src/session/ddl/block/portal/command.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-98
+tests/pgtest/cases/ddl/r/block_nested_writes.result
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-8
+tests/pgtest/cases/ddl/t/block_dynamic_command.test
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-35
+rust/catalog/src/edit/partition.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 61,128-130,371,417-422,446,486
+tests/pgtest/cases/ddl/r/plpgsql_cursor_lifetime.result
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-37
+tests/pgtest/cases/ddl/r/function_options.result
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-6
+tests/pgtest/cases/ddl/t/block_record_typmod.test
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-24
+rust/binding/src/tests/postgres.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 130-132
+rust/binding/src/scalar.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 42,45,55,157-158,161,196-200,319,377-379,385,395,402,419-440,563-587,605,610-619,667-674,677,686-695,733,739-751
+  s_11351a0f294d0e::t_c92ac4aebd58aa 675
+rust/sql/src/session/ddl/trigger.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 17,34-87,102-105,114,176,180-188,198,202-207,209-217
+  s_11351a0f294d0e::t_c92ac4aebd58aa 138
+rust/sql/src/session/environment.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 15,18-50,52-59,61-66,212-224
+rust/server/src/postgres/types.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 84-87,237,256-262,350-351,363-371
+rust/sql/Cargo.toml
+  s_11351a0f294d0e::t_1a53fd260ec69c 28
+rust/scalar/src/assignment.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 96
+rust/sql-function/src/builtins/postgres.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 32-34,86-90,146-158,164-190,200-202,207-209,211-232,249-253,255-256,260-269,271
+tests/pgtest/cases/ddl/t/plpgsql_cursor_loops.test
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-64
+tests/pgtest/cases/ddl/t/trigger_shared_images.test
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-27
+rust/catalog/src/bootstrap.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 458-471,615
+rust/parser/src/lex/postgres.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-242
+tests/pgtest/cases/ddl/r/plpgsql_cursor_loops.result
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-20
+tests/pgtest/cases/ddl/t/plpgsql_polymorphic_edges.test
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-24
+rust/catalog/src/resolve/metadata.rs
+  s_11351a0f294d0e::t_c92ac4aebd58aa 262
+rust/sql-types/src/postgres/array.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 15-16,26,33,43-44,46-68,73-120,122-129,131-150,154-159,165-172,174-182,184-243,245-267,269-274,277-280,282,284-299,311,319-338,341-342,344,348,351-370,372-377,381-433
+tests/pgtest/cases/ddl/r/bpchar_index_images.result
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-4
+tests/pgtest/cases/ddl/r/heap_private_update.result
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-16
+tests/pgtest/cases/ddl/r/plpgsql_function_explain.result
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-18
+tests/pgtest/cases/ddl/r/plpgsql_variadic.result
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-8
+rust/catalog/src/edit/domain_check.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 216
+rust/codegen/src/lib.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 22,33,42
+rust/sql-function/Cargo.toml
+  s_11351a0f294d0e::t_1a53fd260ec69c 11-13
+tests/pgtest/cases/ddl/r/block_returning.result
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-11
+tests/pgtest/cases/ddl/r/trigger_context.result
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-10
+tests/pgtest/cases/ddl/t/block_labeled_field.test
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-17
+rust/parser/tests/postgres_strings.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-249
+tests/pgtest/cases/ddl/t/plpgsql_polymorphic.test
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-40
+tests/pgtest/cases/ddl/t/record_projection_name.test
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-7
+rust/sql/src/session/ddl/block/raise.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-241
+tests/pgtest/cases/ddl/t/heap_private_update.test
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-22
+tests/pgtest/cases/ddl/t/plpgsql_type_refs.test
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-49
+tests/pgtest/cases/ddl/t/transition_explain.test
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-27
+tests/pgtest/cases/ddl/t/block_record_fields.test
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-29
+rust/sql/src/session/ddl/range.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 18,21-62,69,72,135-138,141
+tests/pgtest/cases/dml/r/array_multidimensional.result
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-10
+tests/pgtest/cases/dml/r/row_null_predicates.result
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-37
+tests/pgtest/cases/ddl/t/block_anyarray.test
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-63
+tests/pgtest/cases/ddl/t/plpgsql_transition.test
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-50
+rust/sql/src/tests.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 108
+tests/pgtest/cases/ddl/t/block_order_alias.test
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-50
+tests/pgtest/cases/dml/t/array_multidimensional.test
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-47
+tests/pgtest/cases/ddl/r/plpgsql_point_array.result
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-6
+tests/pgtest/cases/ddl/r/plpgsql_portal_resume.result
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-58
+rust/sql/src/rows/triggers.rs
+  s_11351a0f294d0e::t_33beb44ba3eba1 161-163
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-160,164-188
+tests/pgtest/cases/index/r/array_writes.result
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-14
+tests/pgtest/cases/dml/r/returning_parameters.result
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-33
+rust/sql/src/session/ddl/checks.rs
+  s_11351a0f294d0e::t_1f0ab2bf0b4d21 171-172,174-175
+  s_11351a0f294d0e::t_1a53fd260ec69c 166-170,176-177
+  s_11351a0f294d0e::t_4b26d227e228d5 156,173,181-182,187
+tests/pgtest/cases/ddl/t/block_output_slots.test
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-50
+rust/query/src/lib.rs
+  s_11351a0f294d0e::t_c92ac4aebd58aa 192
+rust/server/src/postgres/output.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 59-60
+tests/pgtest/cases/ddl/r/block_returning_projection.result
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-35
+rust/sql-function/src/lib.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 32
+tests/pgtest/cases/ddl/r/block_record_typmod.result
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-7
+tests/pgtest/cases/ddl/r/plpgsql_polymorphic_edges.result
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-8
+tests/pgtest/cases/ddl/r/block_array_assignment.result
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-12
+rust/sql/src/session/functions.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 33,169-189,206-207,233-234,242-250,319,431-434,438-441,611,625,628-632,738,751-760,802,818-819,821-823,871-872,909-911,919,1002-1009
+  s_11351a0f294d0e::t_c92ac4aebd58aa 616
+rust/sql-types/src/postgres.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 66,166,180,183,202-204,211-212,315-323,339-340,370,372,390,395,402,404,466
+tests/pgtest/cases/ddl/t/block_numeric_array.test
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-21
+rust/codegen/src/query.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 63,129-131,218,232-235,242,388,391
+rust/row-store/src/scan.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 15,87,120-122,170,174,176-178,181,183-190,196
+tests/pgtest/cases/ddl/r/block_composite_return.result
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-10
+tests/pgtest/cases/ddl/t/block_alias.test
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-56
+rust/query/src/write.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 21-23,31,39
+tests/pgtest/cases/ddl/t/block_foreach.test
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-89
+tests/pgtest/cases/ddl/t/plpgsql_loop_control.test
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-75
+rust/sql/src/rows/transitions.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-275
+rust/variable-types/src/settings.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 45,54,111,126,133-137,243,305-317,322-323,623-642
+  s_11351a0f294d0e::t_67474be505ce5f 643
+rust/catalog/src/edit/statistics/analyze.rs
+  s_11351a0f294d0e::t_09f06dee922c66 150
+rust/parser/src/grammar.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 36,38-40,42-47,50-68,119,271,275-276,307,320,340,344-348,351,368,381,399-402,404-407,416,442,525-529,578-579,618-622,661,859-863,924-926,928,930-932,958-961,990-993,1003,1041-1048,1050,1651-1653,1667-1670,1754-1756,1760,1800,1890,1892,1977,2081,2766,2770-2784,2805-2807,2809,2842-2844,2849-2857,2860-2910,2912-2929,2931-2943,2945-2969,2971-2986,2995-3079,3082-3199,3297-3300,3311,3355-3359,3440-3442,3444-3449,3459-3460,3475-3488,3490-3498,3510,3768-3772,3776,3787-3788,3794-3817,3820,4467,4537-4540,4542-4546
+  s_11351a0f294d0e::t_8c0e0f5159717b 2836-2839,3455
+  s_11351a0f294d0e::t_c92ac4aebd58aa 3439,3443,3461-3462,3472,3489,3499-3500,4852
+rust/catalog/src/resolve/routine.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 42,48-53,102-110,161-163,165-166,170-173,181-186,188-194,200-201,234-238,256-263,342-345,522-527
+  s_11351a0f294d0e::t_cb22fc9e9ac306 73,82,91-93
+  s_11351a0f294d0e::t_c92ac4aebd58aa 160,164
+rust/sql/src/session/ddl/schema.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 113
+rust/row-format/src/codec.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 553,595-604,654
+rust/sql/src/session/write/conflict.rs
+  s_11351a0f294d0e::t_33beb44ba3eba1 17-18
+  s_11351a0f294d0e::t_dd56a9120e72d6 39,222,300-301,381-385
+  s_11351a0f294d0e::t_1f0ab2bf0b4d21 267
+tests/pgtest/cases/ddl/t/block_strict_params.test
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-31
+rust/binding/src/predicate.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 82-83,120-121,133,135-149,314
+  s_11351a0f294d0e::t_09f06dee922c66 297
+rust/parser/src/query.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 122,128-133,163,234-257,272-273,471,488,783
+rust/sql/src/rows/scan.rs
+  s_11351a0f294d0e::t_33beb44ba3eba1 140-141
+  s_11351a0f294d0e::t_c92ac4aebd58aa 399
+  s_11351a0f294d0e::t_1a53fd260ec69c 29,34,39,44-46,69,124-139,142-186,193,258-261,347-352,361,364-365,383,403,405,409
+rust/sql/src/session/write.rs
+  s_11351a0f294d0e::t_09f06dee922c66 94,109,118,198-199,257
+  s_11351a0f294d0e::t_33beb44ba3eba1 242,345
+  s_11351a0f294d0e::t_9f4e7e4dc6a094 214-227,229
+  s_11351a0f294d0e::t_dd56a9120e72d6 51-57,230-232,428
+  s_11351a0f294d0e::t_c92ac4aebd58aa 175-176,180-182,239-240
+  s_11351a0f294d0e::t_1a53fd260ec69c 25,27,31-50,58-68,132,139-141,154,164,168,185-191,193,196,211,233,307-311,313-317,326,328-330,332,334,339,344,349,352-357,359,368,370-371,373,381-382,388-393,415,417-423,425,429,431,441,443,464-465,471,474,477,515,519-520,524,538,549,659-661
+  s_11351a0f294d0e::t_439dcab2e9ee5b 183-184
+tests/pgtest/cases/index/r/array_order.result
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-52
+tests/pgtest/cases/ddl/t/plpgsql_parallel_access.test
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-103
+tests/pgtest/cases/ddl/r/plpgsql_range_types.result
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-19
+rust/codegen/src/lower/write.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 146-147,149-157
+rust/binding/src/catalog.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 47-49,63
+rust/sql/src/session/ddl/block/exec.rs
+  s_11351a0f294d0e::t_1f0ab2bf0b4d21 836-839
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-835,840-1127
+tests/pgtest/cases/dml/t/returning_parameters.test
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-51
+rust/parser/src/diagnostic.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 65-71
+rust/parser/src/ddl.rs
+  s_11351a0f294d0e::t_c92ac4aebd58aa 2639,2778,2887,2901-2903
+  s_11351a0f294d0e::t_1a53fd260ec69c 287,1487,2598-2612,2791,2804,2815-2820,2825-2827,2831,2836,2860-2869,2890,2897,2904-2908,2912-2913,2916,2960
+  s_11351a0f294d0e::t_4ba054142e07fe 2870
+rust/sql/src/session/ddl/block/exec/arrays.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-413
+tests/pgtest/cases/ddl/r/block_slice_aggregate.result
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-14
+rust/executor/src/write.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 43,51,76-79,116,120,136,146-149
+rust/scalar/src/postgres.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 18-21,52,92-184,186,189-190,195,205,207-214,217,219-257,264,266-269,291,295-298,308,316,318-320,327,333,335-340,348-358,365,372
+tests/pgtest/cases/ddl/r/block_exceptions.result
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-9
+rust/transaction/src/txn.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 618-628,1625
+rust/sql-function/src/error.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 44,47,50-51,54-58
+tests/pgtest/cases/ddl/r/block_array_slices.result
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-17
+tests/pgtest/cases/ddl/r/plpgsql_write_fetch.result
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-5
+rust/sql/src/session/ddl/block/portal/query.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-108
+tests/pgtest/cases/ddl/r/transition_explain.result
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-13
+rust/parser/src/expression.rs
+  s_11351a0f294d0e::t_c92ac4aebd58aa 816
+  s_11351a0f294d0e::t_1a53fd260ec69c 648,675
+rust/sql/src/session/ddl/block/read.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-166
+rust/executor/src/groups/array.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 39,43
+tests/pgtest/cases/ddl/r/plpgsql_cursor_motion.result
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-19
+rust/sql/src/session/ddl/block/exec/loops/query.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-90
+tests/pgtest/cases/ddl/t/block_named_row.test
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-28
+tests/pgtest/cases/index/r/array_partition.result
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-25
+tests/pgtest/cases/ddl/r/record_projection_name.result
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-6
+rust/sql-function/src/context.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 30-34,55-56
+tests/pgtest/cases/ddl/t/returning_current_of.test
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-43
+rust/catalog/src/foreign_key.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 306
+tests/pgtest/cases/ddl/r/function_lookup_diagnostics.result
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-2
+tests/pgtest/cases/ddl/t/partition_row_triggers.test
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-72
+rust/sql/src/session/explain/transition.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-129
+rust/catalog/src/partition.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 23,39,48,80-81,304
+rust/binding/src/tests.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 1454,1854-1855,1903-1904
+rust/sql/src/rows.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 28-30,35-36,47-50,52,60,102-103,110,130,342-345,480,489-491,497-499,549-554,556
+rust/sql/src/session/ddl/block/raise/conditions.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-307
+tests/pgtest/cases/ddl/r/transition_integrity.result
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-9
+rust/row-format/src/keys.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 18,24-47,49,51,64-65,68,74-80,88-89,133,138,150,152,156,172,185-189,198-201,203,207,211,217,226,242,254,258,261,287,289,293,318,326,376-422
+tests/pgtest/cases/ddl/r/block_query_forms.result
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-7
+tests/pgtest/cases/ddl/t/function_comments.test
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-23
+rust/sql/src/session/ddl/sql_body.rs
+  s_11351a0f294d0e::t_1f0ab2bf0b4d21 276-277,284
+  s_11351a0f294d0e::t_33beb44ba3eba1 142-144,281,283,305
+  s_11351a0f294d0e::t_cb22fc9e9ac306 111-124,135-136
+  s_11351a0f294d0e::t_4b26d227e228d5 132,150,189
+rust/sql/src/statement.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 26,60,126,178-187,189-208,251-252,288,341-342
+tests/pgtest/cases/ddl/r/plpgsql_parallel.result
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-57
+tests/pgtest/cases/ddl/t/bpchar_index_images.test
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-11
+tests/pgtest/cases/ddl/t/bytea_encoding.test
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-7
+rust/sql/src/session/ddl/block/exec/query.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-122
+rust/ddl/src/columns.rs
+  s_11351a0f294d0e::t_4b26d227e228d5 29
+rust/sql/src/session/ddl/create.rs
+  s_11351a0f294d0e::t_4b26d227e228d5 315
+tests/pgtest/cases/ddl/r/block_sql_targets.result
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-20
+tests/pgtest/cases/ddl/t/block_raise.test
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-76
+rust/query/src/codec/walk.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 317-321,479,523-525,542-550
+rust/sql/src/session/ddl/block/portal.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-389
+rust/sql/src/session/parallel.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-206
+tests/pgtest/cases/ddl/t/block_character.test
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-64
+tests/pgtest/cases/index/r/char_padding.result
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-19
+rust/sql/src/session/ddl/routine.rs
+  s_11351a0f294d0e::t_8c0e0f5159717b 259,417-418
+  s_11351a0f294d0e::t_c92ac4aebd58aa 125-127,569-570
+  s_11351a0f294d0e::t_1a53fd260ec69c 38,77-124,159,181-195,231-246,249-252,258,262-268,270-288,290,302-310,331,346-348,373-377,379-388,392,398,401,419,421-424,426,434,436-438,441-444,446-449,453-462,465-474,476,478-479,504-509,525-526,529,571-581,596-598
+  s_11351a0f294d0e::t_cb22fc9e9ac306 393,399,403-412,414-416,420,425,427-433,480-484
+  s_11351a0f294d0e::t_9f4e7e4dc6a094 475,477,485-490,492,494-501
+  s_11351a0f294d0e::t_33beb44ba3eba1 142-149
+tests/pgtest/cases/ddl/t/function_lookup_diagnostics.test
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-15
+rust/sql/src/rows/references.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 36,43,47-52,104,114,119,127,165,169-170,177,179-180,269,278
+rust/executor/src/execute/portal.rs
+  s_11351a0f294d0e::t_1a53fd260ec69c 1-360
+Cargo.lock
+  s_11351a0f294d0e::t_f0997a82b83d60 1541,1562,1565,1569,1587-1599
+rust/sql/src/session/ddl/block/compile/arrays.rs
+  s_11351a0f294d0e::t_9e5e230cdf31e3 1-105
+rust/sql/src/session/ddl/block/compile/cursor.rs
+  s_11351a0f294d0e::t_9c01b632712d62 1-337
+rust/sql/src/session/ddl/block/compile/declarations.rs
+  s_11351a0f294d0e::t_f07c1632828440 1-409
+rust/sql/src/session/ddl/block/compile/loops.rs
+  s_11351a0f294d0e::t_4278da6ea8b961 1-280
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "13b81f1e04915d9d73b3e151e89c114df574c3d2",
+  "prompts": {},
+  "sessions": {
+    "s_11351a0f294d0e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a263b7-c404-7532-98d2-145214bafaa2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "文田 <wentian@U-QLPQTXHR-0107.local>"
+    }
+  },
+  "trace_turns": {
+    "t_02644a75405f59": 118,
+    "t_09f06dee922c66": 118,
+    "t_1a53fd260ec69c": 118,
+    "t_1f0ab2bf0b4d21": 118,
+    "t_1f63c03d132d26": 118,
+    "t_28cf9c856630c2": 118,
+    "t_33beb44ba3eba1": 118,
+    "t_4b26d227e228d5": 118,
+    "t_8c0e0f5159717b": 118,
+    "t_9f4e7e4dc6a094": 118,
+    "t_c92ac4aebd58aa": 118,
+    "t_cb22fc9e9ac306": 118,
+    "t_dd56a9120e72d6": 118,
+    "t_ebc62f5244a84d": 118
+  }
+}

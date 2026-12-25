@@ -1,0 +1,145 @@
+rust/catalog/src/edit/acl.rs
+  s_11351a0f294d0e::t_16c3932f1e04cf 547-558
+rust/catalog/src/edit/acl/defaults.rs
+  s_11351a0f294d0e::t_d801c3ffc4cd82 200-210
+rust/catalog/src/edit/acl/scope.rs
+  s_11351a0f294d0e::t_0d2238105f5613 182,231
+rust/catalog/src/edit/database.rs
+  s_11351a0f294d0e::t_25ad287d4b6314 43
+rust/catalog/src/edit/dependencies.rs
+  s_11351a0f294d0e::t_4aa0607dfd6cf9 877-879
+rust/catalog/src/edit/ownership.rs
+  s_11351a0f294d0e::t_7eaa18da71760a 105-110,112-122,125-128,132-157,160-161,163-171,173-177,179-194,197-206,208-216,218-222,225-226
+rust/catalog/src/edit/settings.rs
+  s_11351a0f294d0e::t_67a7f004e397b4 52-62
+rust/catalog/src/settings.rs
+  s_11351a0f294d0e::t_b4cb591984b2a9 59-62
+rust/ddl/src/lib.rs
+  s_11351a0f294d0e::t_ca3348e6b40091 151-152
+rust/ddl/src/namespace.rs
+  s_11351a0f294d0e::t_0a0cc418ba302b 133,146,155,157,172,182,224,229
+rust/sql/src/session/ddl.rs
+  s_11351a0f294d0e::t_d6ae2558735e27 223-225,231
+rust/sql/src/session/tests.rs
+  s_11351a0f294d0e::t_6d50786693dd06 1514-1533,1554-1575,1610-1687
+tests/pgtest/cases/concurrency/r/default_acl_distinct_owner.result
+  s_11351a0f294d0e::t_22277f8719dd69 1-2
+tests/pgtest/cases/concurrency/r/default_acl_key_insert.result
+  s_11351a0f294d0e::t_4c02f6b1423e94 1-2
+tests/pgtest/cases/concurrency/r/default_acl_key_rollback.result
+  s_11351a0f294d0e::t_e7cc6c2e3389bf 1-2
+tests/pgtest/cases/concurrency/r/default_acl_key_update.result
+  s_11351a0f294d0e::t_d6a46d2a462bb7 1-2
+tests/pgtest/cases/concurrency/r/default_acl_repeat_grant.result
+  s_11351a0f294d0e::t_ec611e18f796f6 1-8
+tests/pgtest/cases/concurrency/r/drop_owned_acl_tuple_delete.result
+  s_11351a0f294d0e::t_78b058aa4a3ece 1-4
+tests/pgtest/cases/concurrency/r/drop_owned_acl_tuple_update.result
+  s_11351a0f294d0e::t_77ec44a57364d8 1-4
+tests/pgtest/cases/concurrency/r/drop_owned_database_tuple_update.result
+  s_11351a0f294d0e::t_471b189ebcc228 1-4
+tests/pgtest/cases/concurrency/r/drop_owned_role_scan_order.result
+  s_11351a0f294d0e::t_d3e802f2b375a0 1-8
+tests/pgtest/cases/concurrency/r/drop_owned_selected_dependency.result
+  s_11351a0f294d0e::t_be5758accac251 1-9
+tests/pgtest/cases/concurrency/r/drop_owned_wait_database_acl.result
+  s_11351a0f294d0e::t_fb36e8ba9922a4 1-2
+tests/pgtest/cases/concurrency/r/drop_owned_wait_default_acl.result
+  s_11351a0f294d0e::t_90949464233aca 1-2
+tests/pgtest/cases/concurrency/r/drop_role_acl_independent.result
+  s_11351a0f294d0e::t_58c9bae76f66f3 1-2
+tests/pgtest/cases/concurrency/r/drop_role_owner_create_table.result
+  s_11351a0f294d0e::t_4671cf635caa2a 1-2
+tests/pgtest/cases/concurrency/r/role_default_acl_create_independent.result
+  s_11351a0f294d0e::t_c6a1e4b8248a14 1-2
+tests/pgtest/cases/concurrency/r/role_default_acl_grant_independent.result
+  s_11351a0f294d0e::t_126b3cd668169e 1-2
+tests/pgtest/cases/concurrency/r/role_default_acl_schema_independent.result
+  s_11351a0f294d0e::t_6a972d5913f507 1-2
+tests/pgtest/cases/concurrency/r/role_settings_distinct.result
+  s_11351a0f294d0e::t_301c7019be41c6 1-2
+tests/pgtest/cases/concurrency/r/role_settings_grant_independent.result
+  s_11351a0f294d0e::t_4e17fc866f1bd8 1-2
+tests/pgtest/cases/concurrency/r/role_settings_key_insert.result
+  s_11351a0f294d0e::t_c5962e75887eff 1-4
+tests/pgtest/cases/concurrency/r/role_settings_key_rollback.result
+  s_11351a0f294d0e::t_f7912676a72917 1-4
+tests/pgtest/cases/concurrency/r/role_settings_key_update.result
+  s_11351a0f294d0e::t_6b600f3fdabaa3 1-4
+tests/pgtest/cases/concurrency/r/role_settings_owner_independent.result
+  s_11351a0f294d0e::t_5b07f7f3bc8326 1-2
+tests/pgtest/cases/concurrency/r/role_settings_owner_reuse.result
+  s_11351a0f294d0e::t_b8bf17b090d3dc 1-2
+tests/pgtest/cases/concurrency/t/default_acl_distinct_owner.test
+  s_11351a0f294d0e::t_079bb192d5fc98 1-18
+tests/pgtest/cases/concurrency/t/default_acl_key_insert.test
+  s_11351a0f294d0e::t_4d69a3dbf90077 1-21
+tests/pgtest/cases/concurrency/t/default_acl_key_rollback.test
+  s_11351a0f294d0e::t_c005118b8a05b3 1-21
+tests/pgtest/cases/concurrency/t/default_acl_key_update.test
+  s_11351a0f294d0e::t_64f99fb72e3316 1-22
+tests/pgtest/cases/concurrency/t/default_acl_repeat_grant.test
+  s_11351a0f294d0e::t_b1cb5d49c1bdb8 1-91
+tests/pgtest/cases/concurrency/t/drop_owned_acl_tuple_delete.test
+  s_11351a0f294d0e::t_ac6d16fbd3b6d5 1-24
+tests/pgtest/cases/concurrency/t/drop_owned_acl_tuple_update.test
+  s_11351a0f294d0e::t_4cb36a471c8ed1 1-24
+tests/pgtest/cases/concurrency/t/drop_owned_database_tuple_update.test
+  s_11351a0f294d0e::t_f5551268503429 1-24
+tests/pgtest/cases/concurrency/t/drop_owned_role_scan_order.test
+  s_11351a0f294d0e::t_b842d1bd681439 1-81
+tests/pgtest/cases/concurrency/t/drop_owned_selected_dependency.test
+  s_11351a0f294d0e::t_296ee777b57eaa 1-94
+tests/pgtest/cases/concurrency/t/drop_owned_wait_database_acl.test
+  s_11351a0f294d0e::t_2ec493b0cbca6a 1-20
+tests/pgtest/cases/concurrency/t/drop_owned_wait_default_acl.test
+  s_11351a0f294d0e::t_1975d5d37e5028 1-20
+tests/pgtest/cases/concurrency/t/drop_role_acl_independent.test
+  s_11351a0f294d0e::t_76c2574562b82e 1-22
+tests/pgtest/cases/concurrency/t/drop_role_owner_create_table.test
+  s_11351a0f294d0e::t_d42405abb7739f 1-23
+tests/pgtest/cases/concurrency/t/role_default_acl_create_independent.test
+  s_11351a0f294d0e::t_fddd5182301da9 1-19
+tests/pgtest/cases/concurrency/t/role_default_acl_grant_independent.test
+  s_11351a0f294d0e::t_46b99492091edd 1-18
+tests/pgtest/cases/concurrency/t/role_default_acl_schema_independent.test
+  s_11351a0f294d0e::t_b3db76b5fcd41b 1-19
+tests/pgtest/cases/concurrency/t/role_settings_distinct.test
+  s_11351a0f294d0e::t_5cd205acea5a65 1-14
+tests/pgtest/cases/concurrency/t/role_settings_grant_independent.test
+  s_11351a0f294d0e::t_9de069383f39d2 1-18
+tests/pgtest/cases/concurrency/t/role_settings_key_insert.test
+  s_11351a0f294d0e::t_ea2310a040f388 1-17
+tests/pgtest/cases/concurrency/t/role_settings_key_rollback.test
+  s_11351a0f294d0e::t_0be37866d2fe0d 1-17
+tests/pgtest/cases/concurrency/t/role_settings_key_update.test
+  s_11351a0f294d0e::t_a65d2f6103861c 1-18
+tests/pgtest/cases/concurrency/t/role_settings_owner_independent.test
+  s_11351a0f294d0e::t_a39cfe74678adc 1-18
+tests/pgtest/cases/concurrency/t/role_settings_owner_reuse.test
+  s_11351a0f294d0e::t_f4900c654dc695 1-18
+tests/pgtest/cases/ddl/r/default_acl_concurrent.result
+  s_11351a0f294d0e::t_4bc71b6c3244d3 1-4
+tests/pgtest/cases/ddl/r/owned_concurrent.result
+  s_11351a0f294d0e::t_0c35d62f2b1112 1-2
+tests/pgtest/cases/ddl/t/default_acl_concurrent.test
+  s_11351a0f294d0e::t_78041da55b2c7f 3-5,9-10,13-15,20-21,24-26,31
+tests/pgtest/cases/ddl/t/owned_concurrent.test
+  s_11351a0f294d0e::t_2f4572bad00621 4-7,15,18-19,27
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "7af694a236effc3958e2497f8faefd8163df34bf",
+  "prompts": {},
+  "sessions": {
+    "s_11351a0f294d0e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a263b7-c404-7532-98d2-145214bafaa2",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "文田 <wentian@U-QLPQTXHR-0107.local>"
+    }
+  }
+}

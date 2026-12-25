@@ -1,0 +1,16 @@
+rust/transaction/src/txn.rs
+  h_d52e93c5978515 1672-1687
+rust/transaction/src/txn/heap_versions.rs
+  h_d52e93c5978515 44,116-154
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "1d01bbcda0b1504addecc1e291998305a9223c45",
+  "prompts": {},
+  "humans": {
+    "h_d52e93c5978515": {
+      "author": "文田 <wentian@U-QLPQTXHR-0107.local>"
+    }
+  }
+}

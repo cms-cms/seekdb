@@ -1,0 +1,66 @@
+tests/pgtest/cases/concurrency/t/membership_wait_drop.test
+  s_11351a0f294d0e::t_ceb0b3a08504ac 1-24
+tests/pgtest/cases/concurrency/t/membership_wait_option.test
+  s_11351a0f294d0e::t_ceb0b3a08504ac 1-24
+tests/pgtest/cases/concurrency/r/membership_wait_option.result
+  s_11351a0f294d0e::t_ceb0b3a08504ac 1-4
+tests/pgtest/cases/concurrency/t/membership_cascade_wait.test
+  s_11351a0f294d0e::t_d778d289805ed8 1-24
+rust/ddl/src/namespace.rs
+  s_11351a0f294d0e::t_c210d4974ed37b 254,256
+rust/catalog/src/edit/role.rs
+  s_11351a0f294d0e::t_707669a04e1601 200-201,208-210,221-225,242-244,253,282
+  s_11351a0f294d0e::t_c210d4974ed37b 16,197-199,220,241
+rust/catalog/src/lib.rs
+  s_11351a0f294d0e::t_c210d4974ed37b 20
+rust/catalog/src/edit/membership.rs
+  s_11351a0f294d0e::t_707669a04e1601 346-349
+  s_11351a0f294d0e::t_f13d8e5cb3f4c2 19,262,272-283,286,294,297,299,301-306,308-310,315-319,321-323,325-339,343-345,350-369,372,378,464-465,469-471,475,477-478,482,489-490,492-494,498-499,501,504-508,511-517,520,522-538,542-547,549-556,558-577,579-594,596-599,605-606
+  s_11351a0f294d0e::t_15611b85cb6dee 370-371
+  s_11351a0f294d0e::t_c210d4974ed37b 39-46,295,307,312-314,373-377,451-462,466-468,472-473,476,479-481,483-488,491,497,500,502-503,518-519,521,557
+  s_11351a0f294d0e::t_d74e4d1b157724 495-496,509-510
+rust/sql/src/session/tests.rs
+  s_11351a0f294d0e::t_dd56bdd62b0e59 238-311
+tests/pgtest/cases/concurrency/t/membership_batch_wait.test
+  s_11351a0f294d0e::t_ceb0b3a08504ac 1-21
+rust/catalog/src/edit.rs
+  s_11351a0f294d0e::t_c210d4974ed37b 80
+tests/pgtest/cases/concurrency/r/membership_batch_wait.result
+  s_11351a0f294d0e::t_ceb0b3a08504ac 1-2
+tests/pgtest/cases/concurrency/r/membership_cascade_wait.result
+  s_11351a0f294d0e::t_d778d289805ed8 1-4
+rust/sql/src/session/ddl.rs
+  s_11351a0f294d0e::t_c210d4974ed37b 450-453
+tests/pgtest/cases/concurrency/r/membership_wait_revoke.result
+  s_11351a0f294d0e::t_ceb0b3a08504ac 1-4
+tests/pgtest/cases/concurrency/t/membership_wait_revoke.test
+  s_11351a0f294d0e::t_ceb0b3a08504ac 1-24
+tests/pgtest/cases/concurrency/r/membership_wait_drop.result
+  s_11351a0f294d0e::t_ceb0b3a08504ac 1-4
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "21649b605abdf0dd8d4eb9ae3e4cb9e1ba59a3f1",
+  "prompts": {},
+  "sessions": {
+    "s_11351a0f294d0e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a263b7-c404-7532-98d2-145214bafaa2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "文田 <wentian@U-QLPQTXHR-0107.local>"
+    }
+  },
+  "trace_turns": {
+    "t_15611b85cb6dee": 109,
+    "t_707669a04e1601": 109,
+    "t_c210d4974ed37b": 109,
+    "t_ceb0b3a08504ac": 109,
+    "t_d74e4d1b157724": 109,
+    "t_d778d289805ed8": 109,
+    "t_dd56bdd62b0e59": 109,
+    "t_f13d8e5cb3f4c2": 109
+  }
+}

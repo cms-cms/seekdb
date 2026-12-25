@@ -1,0 +1,16 @@
+rust/parser/src/parser.rs
+  h_d52e93c5978515 389,408-411
+tests/pgtest/cases/recovery/t/native_operator.test
+  h_d52e93c5978515 2-3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "c0188e7f6d530f65b4ccac82bd4e7e715276bb83",
+  "prompts": {},
+  "humans": {
+    "h_d52e93c5978515": {
+      "author": "文田 <wentian@U-QLPQTXHR-0107.local>"
+    }
+  }
+}

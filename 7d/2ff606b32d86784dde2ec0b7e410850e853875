@@ -1,0 +1,75 @@
+tests/pgtest/cases/concurrency/r/drop_owned_wait_type.result
+  s_11351a0f294d0e::t_b46c99fe204942 1-2
+tests/pgtest/cases/concurrency/t/drop_owned_source_order.test
+  s_11351a0f294d0e::t_b46c99fe204942 1-28
+tests/pgtest/cases/concurrency/t/drop_owned_wait_defaults_kept.test
+  s_11351a0f294d0e::t_0f6c1edf8a2a8b 24
+  s_11351a0f294d0e::t_b46c99fe204942 1-23
+tests/pgtest/cases/concurrency/r/drop_owned_wait_defaults_kept.result
+  s_11351a0f294d0e::t_b46c99fe204942 1-2
+rust/catalog/src/edit/ownership.rs
+  s_11351a0f294d0e::t_7722421b8bac83 174-181
+  s_11351a0f294d0e::t_55b96a12abba04 149-152,156,158-173,182-183,185-186,188-228,231,233-234,243,246
+rust/catalog/src/edit/acl.rs
+  s_11351a0f294d0e::t_6228c7eff555c3 501-502,568-570
+tests/pgtest/cases/concurrency/r/drop_owned_binding.result
+  s_11351a0f294d0e::t_b46c99fe204942 1-6
+rust/catalog/src/edit/acl/scope.rs
+  s_11351a0f294d0e::t_6228c7eff555c3 257-259
+rust/ddl/src/namespace.rs
+  s_11351a0f294d0e::t_6228c7eff555c3 151,186-194,203,233-235,242-250
+tests/pgtest/cases/concurrency/r/drop_owned_wait_schema.result
+  s_11351a0f294d0e::t_b46c99fe204942 1-2
+rust/catalog/src/edit/role.rs
+  s_11351a0f294d0e::t_55b96a12abba04 191-198,214-233,237,239,244-245,258,262,281
+tests/pgtest/cases/concurrency/t/drop_owned_wait_defaults.test
+  s_11351a0f294d0e::t_b46c99fe204942 1-22
+tests/pgtest/cases/concurrency/r/drop_owned_wait_function.result
+  s_11351a0f294d0e::t_b46c99fe204942 1-2
+tests/pgtest/cases/concurrency/t/drop_owned_wait_function.test
+  s_11351a0f294d0e::t_b46c99fe204942 1-25
+tests/pgtest/cases/concurrency/t/drop_role_dependency_before_row.test
+  s_11351a0f294d0e::t_b46c99fe204942 1-20
+tests/pgtest/cases/concurrency/t/drop_owned_binding.test
+  s_11351a0f294d0e::t_b46c99fe204942 1-30
+tests/pgtest/cases/concurrency/t/drop_owned_wait_type.test
+  s_11351a0f294d0e::t_b46c99fe204942 1-25
+rust/catalog/src/edit/acl/defaults.rs
+  s_11351a0f294d0e::t_6228c7eff555c3 91-94,122-151
+tests/pgtest/cases/concurrency/t/drop_owned_wait_schema.test
+  s_11351a0f294d0e::t_b46c99fe204942 1-24
+tests/pgtest/cases/concurrency/r/drop_owned_wait_defaults.result
+  s_11351a0f294d0e::t_b46c99fe204942 1-2
+tests/pgtest/cases/concurrency/r/drop_owned_source_order.result
+  s_11351a0f294d0e::t_b46c99fe204942 1-4
+rust/catalog/src/edit/membership.rs
+  s_11351a0f294d0e::t_55b96a12abba04 274,277-278
+rust/sql/src/session/tests.rs
+  s_11351a0f294d0e::t_b14a3a7f7cd86e 238-308
+tests/pgtest/cases/concurrency/r/drop_role_dependency_before_row.result
+  s_11351a0f294d0e::t_b46c99fe204942 1-4
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "7d2ff606b32d86784dde2ec0b7e410850e853875",
+  "prompts": {},
+  "sessions": {
+    "s_11351a0f294d0e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a263b7-c404-7532-98d2-145214bafaa2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "文田 <wentian@U-QLPQTXHR-0107.local>"
+    }
+  },
+  "trace_turns": {
+    "t_0f6c1edf8a2a8b": 105,
+    "t_55b96a12abba04": 105,
+    "t_6228c7eff555c3": 105,
+    "t_7722421b8bac83": 105,
+    "t_b14a3a7f7cd86e": 105,
+    "t_b46c99fe204942": 105
+  }
+}

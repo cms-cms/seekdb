@@ -1,0 +1,77 @@
+tests/pgtest/cases/basic/r/calendar_fields.result
+  s_c84c60aede5aa0::t_14072e87423a2a 1-51
+tests/pgtest/cases/basic/r/conditional_planning.result
+  s_c84c60aede5aa0::t_aee156908b02cb 1-10
+tests/pgtest/cases/basic/r/input_diagnostics.result
+  s_c84c60aede5aa0::t_319ca11ad63fe7 1-63
+tests/pgtest/cases/basic/r/numeric_literals.result
+  s_c84c60aede5aa0::t_9b2a3e16c51923 1-35
+tests/pgtest/cases/basic/r/numeric_queries.result
+  s_c84c60aede5aa0::t_8e041b56ccd430 1-22
+tests/pgtest/cases/basic/r/pg_clocks.result
+  s_11351a0f294d0e::t_4665e2cd72108c 1-22
+tests/pgtest/cases/basic/r/predicates_and_case.result
+  s_c84c60aede5aa0::t_22ab8318796e36 1-52
+tests/pgtest/cases/basic/r/row_comparison.result
+  s_c84c60aede5aa0::t_4a7b0d0f7c26ee 14-17
+tests/pgtest/cases/basic/r/statements.result
+  s_c84c60aede5aa0::t_b41e782db9b8b5 6-7
+tests/pgtest/cases/basic/r/string_and_like.result
+  s_11351a0f294d0e::t_b8dfd6eab25df8 1-80
+tests/pgtest/cases/basic/r/update_from.result
+  s_11351a0f294d0e::t_7e5701c7274e8c 1-20
+tests/pgtest/cases/basic/t/calendar_fields.test
+  s_c84c60aede5aa0::t_0f405656a89909 1-52
+tests/pgtest/cases/basic/t/conditional_planning.test
+  s_c84c60aede5aa0::t_cf5ac6b7ec0b0d 1-29
+tests/pgtest/cases/basic/t/input_diagnostics.test
+  s_c84c60aede5aa0::t_9c72a21d250cf9 1-52
+tests/pgtest/cases/basic/t/numeric_literals.test
+  s_c84c60aede5aa0::t_2b1745fc8bcf26 1-89
+tests/pgtest/cases/basic/t/numeric_queries.test
+  s_c84c60aede5aa0::t_3f3c8c20ff1f1a 1-17
+tests/pgtest/cases/basic/t/pg_clocks.test
+  s_c84c60aede5aa0::t_7bd7d25b7fd5f5 1-26
+tests/pgtest/cases/basic/t/predicates_and_case.test
+  s_c84c60aede5aa0::t_8a059bdae4be5d 1-68
+tests/pgtest/cases/basic/t/row_comparison.test
+  s_11351a0f294d0e::t_dc8ba8d5b7c0d5 11-16
+tests/pgtest/cases/basic/t/statements.test
+  s_c84c60aede5aa0::t_fbb0e699a33c4d 15
+tests/pgtest/cases/basic/t/string_and_like.test
+  s_11351a0f294d0e::t_09159d21bea38b 1-53
+tests/pgtest/cases/basic/t/update_from.test
+  s_11351a0f294d0e::t_7da9c198220697 1-21
+tests/pgtest/cases/concurrency/r/heap_update_wait.result
+  s_c84c60aede5aa0::t_4eca5934f535c5 1-8
+tests/pgtest/cases/concurrency/t/heap_update_wait.test
+  s_c84c60aede5aa0::t_24345dbfe96223 1-35
+tests/pgtest/cases/index/r/view_bpchar_index.result
+  s_c84c60aede5aa0::t_458fa89ad304f2 1-13
+tests/pgtest/cases/index/t/view_bpchar_index.test
+  s_c84c60aede5aa0::t_37107f6b1a7d28 1-15
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "bcf71647478542ee2f377de5b630e6824b229ece",
+  "prompts": {},
+  "sessions": {
+    "s_11351a0f294d0e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a263b7-c404-7532-98d2-145214bafaa2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "文田 <wentian@U-QLPQTXHR-0107.local>"
+    },
+    "s_c84c60aede5aa0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27458-f994-7d51-8ccd-7fb54b48ad6e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "文田 <wentian@U-QLPQTXHR-0107.local>"
+    }
+  }
+}

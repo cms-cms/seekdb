@@ -1,0 +1,54 @@
+rust/codegen/src/lower.rs
+  s_11351a0f294d0e::t_586890556c8134 514-520,533-545,1545-1560
+  s_11351a0f294d0e::t_455ff10991e7f1 1505-1506,1509-1510
+rust/sql/src/session/explain/physical/aggregate.rs
+  s_11351a0f294d0e::t_3102408af4646b 52,60
+  s_11351a0f294d0e::t_1516e915d6a3a4 26-51,53-59,61-71,153-158
+  s_11351a0f294d0e::t_e47b96db752887 422
+  s_11351a0f294d0e::t_30eccdfb1b125d 159
+rust/sql/src/session/explain/physical/expressions.rs
+  s_11351a0f294d0e::t_3102408af4646b 64
+  s_11351a0f294d0e::t_1516e915d6a3a4 63,102,148
+rust/codegen/src/lower/grouped_window.rs
+  s_11351a0f294d0e::t_455ff10991e7f1 73-92
+rust/codegen/src/lower/aggregate_order.rs
+  s_11351a0f294d0e::t_3102408af4646b 42
+rust/sql/src/session/explain/physical/subplan.rs
+  s_11351a0f294d0e::t_76bc26c6748098 422
+  s_11351a0f294d0e::t_dabd46a94983d6 436
+  s_11351a0f294d0e::t_e47b96db752887 209,222,224-234,258,293,434-435
+rust/sql/src/session/explain/physical.rs
+  s_11351a0f294d0e::t_06fd0f4dcd8a90 2977-2980,3325-3336
+  s_11351a0f294d0e::t_1516e915d6a3a4 2253-2258,2892,2976,2985-2991,2996,3050-3056,3324,3337-3338,3341-3347,3359-3360,3363-3374
+  s_11351a0f294d0e::t_3102408af4646b 2968-2974,3059-3062,3339-3340,3361-3362
+  s_11351a0f294d0e::t_e47b96db752887 1232,1821,1864,2699-2709,2733,2981-2984,3057
+  s_11351a0f294d0e::t_90325b59253b4a 3375-3378
+rust/sql/src/session/explain/physical/window.rs
+  s_11351a0f294d0e::t_3102408af4646b 218,220-228,281-282,285-290
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "c9f9b489464eea88bc992ad20c6a3a875122c0bc",
+  "prompts": {},
+  "sessions": {
+    "s_11351a0f294d0e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a263b7-c404-7532-98d2-145214bafaa2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "文田 <wentian@U-QLPQTXHR-0107.local>"
+    }
+  },
+  "trace_turns": {
+    "t_06fd0f4dcd8a90": 138,
+    "t_1516e915d6a3a4": 138,
+    "t_3102408af4646b": 138,
+    "t_455ff10991e7f1": 138,
+    "t_586890556c8134": 138,
+    "t_76bc26c6748098": 138,
+    "t_dabd46a94983d6": 138,
+    "t_e47b96db752887": 138
+  }
+}

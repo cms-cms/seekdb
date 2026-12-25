@@ -1,0 +1,52 @@
+rust/ddl/src/namespace.rs
+  s_11351a0f294d0e::t_8777c56dd8c525 128-130,273-274
+  s_11351a0f294d0e::t_4a2f7e21db08e5 139,152-162,167,228-231,233,275,277
+tests/pgtest/cases/concurrency/t/database_grant_role_oid.test
+  s_11351a0f294d0e::t_9216afb5fc93a9 1-35
+tests/pgtest/cases/concurrency/t/reassign_database_waiters.test
+  s_11351a0f294d0e::t_9216afb5fc93a9 1-42
+tests/pgtest/cases/concurrency/r/reassign_database_waiters.result
+  s_11351a0f294d0e::t_9216afb5fc93a9 1-4
+tests/pgtest/cases/concurrency/t/reassign_role_waiter.test
+  s_11351a0f294d0e::t_9216afb5fc93a9 1-23
+rust/catalog/src/edit/acl.rs
+  s_11351a0f294d0e::t_4a2f7e21db08e5 568-572
+rust/catalog/src/settings.rs
+  s_11351a0f294d0e::t_8777c56dd8c525 59,69-108
+  s_11351a0f294d0e::t_fbfbc1038c3f36 109-110
+rust/sql/src/session/tests.rs
+  s_11351a0f294d0e::t_b5393910f74c74 135-195
+tests/pgtest/cases/concurrency/r/database_grant_role_oid.result
+  s_11351a0f294d0e::t_9216afb5fc93a9 1-4
+tests/pgtest/cases/concurrency/t/reassign_source_replaced.test
+  s_11351a0f294d0e::t_9216afb5fc93a9 1-27
+tests/pgtest/cases/concurrency/r/reassign_source_replaced.result
+  s_11351a0f294d0e::t_9216afb5fc93a9 1-3
+rust/catalog/src/edit/role.rs
+  s_11351a0f294d0e::t_4a2f7e21db08e5 196-198
+  s_11351a0f294d0e::t_8777c56dd8c525 143,145,148,155-156,184-193
+tests/pgtest/cases/concurrency/r/reassign_role_waiter.result
+  s_11351a0f294d0e::t_9216afb5fc93a9 1-2
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "66fa66ff3040422638f8edcc47362fb2ac2a27f4",
+  "prompts": {},
+  "sessions": {
+    "s_11351a0f294d0e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a263b7-c404-7532-98d2-145214bafaa2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "文田 <wentian@U-QLPQTXHR-0107.local>"
+    }
+  },
+  "trace_turns": {
+    "t_4a2f7e21db08e5": 100,
+    "t_8777c56dd8c525": 100,
+    "t_9216afb5fc93a9": 100,
+    "t_b5393910f74c74": 100
+  }
+}

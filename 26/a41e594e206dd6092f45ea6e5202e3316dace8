@@ -1,0 +1,47 @@
+rust/catalog/src/edit/role.rs
+  s_11351a0f294d0e::t_18b7fa4b35281d 17,106-108,149
+rust/sql/src/session.rs
+  s_11351a0f294d0e::t_388dc1036b99bd 272
+  s_11351a0f294d0e::t_18b7fa4b35281d 198-201,269-271
+tests/pgtest/cases/ddl/t/role_lifecycle_aliases.test
+  s_11351a0f294d0e::t_3ca70a9ba08797 19-26
+rust/variable-types/src/session.rs
+  s_11351a0f294d0e::t_388dc1036b99bd 78,93,179,266-268
+  s_11351a0f294d0e::t_3ca70a9ba08797 178
+  s_11351a0f294d0e::t_dbce647618a6a0 269-270
+rust/catalog/src/integrity.rs
+  s_11351a0f294d0e::t_18b7fa4b35281d 27-29
+tests/pgtest/cases/ddl/r/role_rename_acl.result
+  s_11351a0f294d0e::t_e9a4715d03166a 1-22
+rust/server/src/postgres.rs
+  s_11351a0f294d0e::t_18b7fa4b35281d 106
+rust/catalog/src/lib.rs
+  s_11351a0f294d0e::t_18b7fa4b35281d 581-586
+tests/pgtest/cases/ddl/t/role_rename_protection.test
+  s_11351a0f294d0e::t_3ca70a9ba08797 31-55
+tests/pgtest/cases/ddl/r/role_rename_protection.result
+  s_11351a0f294d0e::t_3ca70a9ba08797 3-8
+tests/pgtest/cases/ddl/t/role_rename_acl.test
+  s_11351a0f294d0e::t_bfb7b9037565eb 1-45
+rust/sql/src/session/tests.rs
+  s_11351a0f294d0e::t_3ca70a9ba08797 1089-1106,1109-1128
+  s_11351a0f294d0e::t_dcf93ef87ce239 1107-1108
+rust/catalog/src/resolve/namespace.rs
+  s_11351a0f294d0e::t_18b7fa4b35281d 189,319
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "26a41e594e206dd6092f45ea6e5202e3316dace8",
+  "prompts": {},
+  "sessions": {
+    "s_11351a0f294d0e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a263b7-c404-7532-98d2-145214bafaa2",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "文田 <wentian@U-QLPQTXHR-0107.local>"
+    }
+  }
+}

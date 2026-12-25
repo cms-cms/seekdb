@@ -1,0 +1,33 @@
+rust/binding/src/case.rs
+  s_c84c60aede5aa0::t_e4d1f576b62d43 81,83-85,87,97-98,101
+rust/binding/src/overload.rs
+  s_c84c60aede5aa0::t_2d36e8e21b98dd 1991-1999
+rust/query/src/expression.rs
+  s_c84c60aede5aa0::t_eef496de857c8b 507-520
+rust/sql-function/src/builtins/cast.rs
+  s_c84c60aede5aa0::t_6cd3b045a55fdc 698-701
+rust/sql-function/src/builtins/clock.rs
+  s_c84c60aede5aa0::t_c12222a95834b3 29-37,43-66
+rust/sql-function/src/builtins/timestamp_input.rs
+  s_c84c60aede5aa0::t_5bd93c58eea84c 85
+rust/sql-types/src/postgres/date_input.rs
+  s_c84c60aede5aa0::t_0da2f64474b358 133-143,153
+rust/sql-types/src/postgres/time.rs
+  s_c84c60aede5aa0::t_c22319995f1fe7 28-29,68-69,72,120-127
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "17c8837ebd557ec3ac4e58dc9647adb22d6f7f48",
+  "prompts": {},
+  "sessions": {
+    "s_c84c60aede5aa0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27458-f994-7d51-8ccd-7fb54b48ad6e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "文田 <wentian@U-QLPQTXHR-0107.local>"
+    }
+  }
+}
