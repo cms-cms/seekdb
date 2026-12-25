@@ -1,0 +1,14 @@
+rust/optimizer/src/query_optimizer/conditional.rs
+  h_d52e93c5978515 16,25,102,165,197,210,226,240,284,310,330,388,450,465,474,496,552
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "f95f606b7ea45feea7a98354c8a9032151f3696a",
+  "prompts": {},
+  "humans": {
+    "h_d52e93c5978515": {
+      "author": "文田 <wentian@U-QLPQTXHR-0107.local>"
+    }
+  }
+}
