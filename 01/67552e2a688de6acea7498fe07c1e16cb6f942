@@ -1,0 +1,16 @@
+rust/sql/src/session/tests/plpgsql.rs
+  h_d52e93c5978515 1388-1394
+tests/pgtest/cases/ddl/t/sql_routines_and_procedures.test
+  h_d52e93c5978515 145-147
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "0167552e2a688de6acea7498fe07c1e16cb6f942",
+  "prompts": {},
+  "humans": {
+    "h_d52e93c5978515": {
+      "author": "文田 <wentian@U-QLPQTXHR-0107.local>"
+    }
+  }
+}
