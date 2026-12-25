@@ -1,0 +1,14 @@
+rust/sql/src/session/ddl/routine/signature.rs
+  h_d52e93c5978515 252-253,256,344
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "5b4ee18bd7a516e6dc19c766f2b56998ef3e5b28",
+  "prompts": {},
+  "humans": {
+    "h_d52e93c5978515": {
+      "author": "文田 <wentian@U-QLPQTXHR-0107.local>"
+    }
+  }
+}
