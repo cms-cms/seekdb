@@ -1,0 +1,172 @@
+.github/script/seekdb/postgres_tests.sh
+  h_d52e93c5978515 1-53
+.github/script/seekdb/setup_pg19_client.sh
+  h_d52e93c5978515 1-83
+.github/workflows/seekdb.yml
+  h_d52e93c5978515 222,227-228
+rust/binding/src/lib.rs
+  h_d52e93c5978515 95,248-250,252-259,299
+rust/binding/src/statement.rs
+  h_d52e93c5978515 17,22-23,35-64
+rust/binding/src/tests.rs
+  h_d52e93c5978515 306,320,836,840,941,968,1175,1204-1205,1489,1494-1501,1506,1510-1518
+rust/binding/src/write.rs
+  h_d52e93c5978515 120,127,146,148,159,162,164,168
+rust/catalog/src/edit/dependencies.rs
+  h_d52e93c5978515 123,176,297-300
+rust/catalog/src/integrity.rs
+  h_d52e93c5978515 406,674
+rust/catalog/src/resolve/deparse.rs
+  h_d52e93c5978515 63-64
+rust/catalog/src/resolve/describe.rs
+  h_d52e93c5978515 1512
+rust/catalog/src/view.rs
+  h_d52e93c5978515 23-24,610-619
+rust/catalog/src/view/update.rs
+  h_d52e93c5978515 17
+rust/ddl/src/command.rs
+  h_d52e93c5978515 250-255
+rust/ddl/src/command/execute.rs
+  h_d52e93c5978515 23
+rust/optimizer/src/physical_planner/scan/access.rs
+  h_d52e93c5978515 196
+rust/parser/src/ast/node_kind.rs
+  h_d52e93c5978515 304-305
+rust/parser/src/grammar.rs
+  h_d52e93c5978515 1769-1771,3169-3173,3194-3198,3727-3728
+rust/parser/src/lib.rs
+  h_d52e93c5978515 56
+rust/plan-builder/src/write.rs
+  h_d52e93c5978515 62,94,110
+rust/query/src/lib.rs
+  h_d52e93c5978515 206-207,239
+rust/query/src/select.rs
+  h_d52e93c5978515 24-26,28
+rust/query/src/statement.rs
+  h_d52e93c5978515 15-17,19,21-24,27-30,33-42,45-53,56-64,69-76,78-82
+rust/query/src/write.rs
+  h_d52e93c5978515 18-43,82,89-148
+rust/rewrite/src/generated.rs
+  h_d52e93c5978515 18,152-153,159,162
+rust/rewrite/src/lib.rs
+  h_d52e93c5978515 15,17-18,21-22,24-29,31-37,39-53,57-59,61-63,65,67,69-72,74,79-80
+rust/rewrite/src/write.rs
+  h_d52e93c5978515 15-16,18-46,49-55,58-75,77-87,89,92-107,110,113-117,119-135,137-142,144-149,151-163,166-169,171-189,191-245,247
+rust/sql/src/diagnostic.rs
+  h_d52e93c5978515 361,382
+rust/sql/src/rows.rs
+  h_d52e93c5978515 32,38,564,573,578,580,586,593,627,645,653,662,680,693,695-696
+rust/sql/src/rows/views.rs
+  h_d52e93c5978515 15,56-71,73,133,156
+rust/sql/src/rows/views/join.rs
+  h_d52e93c5978515 15,17,33,56,76-77,79,89,93-94,103
+rust/sql/src/rows/write.rs
+  h_d52e93c5978515 360,377,381,402
+rust/sql/src/select.rs
+  h_d52e93c5978515 1130-1133,1140-1153
+rust/sql/src/session/copy.rs
+  h_d52e93c5978515 485,565
+rust/sql/src/session/ddl/routine/atomic.rs
+  h_d52e93c5978515 103,106,284,286
+rust/sql/src/session/explain/mutation.rs
+  h_d52e93c5978515 15-16,19,23-24,143,216,219,225,231,252,254,256
+rust/sql/src/session/explain/mutation/modify.rs
+  h_d52e93c5978515 19,305,455,558,581-582,587-588,704,795
+rust/sql/src/session/explain/mutation/view.rs
+  h_d52e93c5978515 15,21,59,61,99-108,122,129,137,151-153,155-157
+rust/sql/src/session/explain/physical.rs
+  h_d52e93c5978515 3540-3559
+rust/sql/src/session/tests.rs
+  h_d52e93c5978515 2567-2582
+rust/sql/src/session/write.rs
+  h_d52e93c5978515 259-260,265,455-456,480,556-563,599,748,753,781,851,1048,1131,1139,1455,1511,1517,1519,1522,1534,1565,1585,1611,1613,1685,1692,1729-1730,1732,1737-1738,1773,1969
+rust/sql/src/session/write/commands.rs
+  h_d52e93c5978515 160,162,189,251,281,293,638
+rust/sql/src/session/write/commands/membership.rs
+  h_d52e93c5978515 126
+rust/sql/src/session/write/conflict.rs
+  h_d52e93c5978515 137,396
+rust/sql/src/session/write/cte.rs
+  h_d52e93c5978515 49,185
+rust/sql/src/session/write/merge/matched.rs
+  h_d52e93c5978515 51,75-77
+rust/sql/src/session/write/view.rs
+  h_d52e93c5978515 18,139,142,231,239,241
+rust/sql/src/session/write/view/join.rs
+  h_d52e93c5978515 15,25,34,83
+rust/sql/src/write.rs
+  h_d52e93c5978515 24,223,307-308,313,319,323,332-334,343,351-353,360,370,376,378,387,431,437,446,466,500-502,575
+rust/sql/src/write/view.rs
+  h_d52e93c5978515 19,33,114-117,133,154-159,166-172,178-181,191,194,199-216,225,228,233-235,237-245,248-250,283,288,293
+tests/pg_regress/ci.list
+  h_d52e93c5978515 1-33
+tests/pg_regress/run.py
+  h_d52e93c5978515 26,28,200-201,207-220,224,348,365-406,503-504,521,524,597,599-609,615,628-629,634-636,656,688-689,748-755,779-781,803
+tests/pgtest/cases/catalog/r/rewrite_nested_views.result
+  h_d52e93c5978515 1-7
+tests/pgtest/cases/catalog/r/view_write_events.result
+  h_d52e93c5978515 14
+tests/pgtest/cases/catalog/r/view_write_projection.result
+  h_d52e93c5978515 1,3-7,9-10
+tests/pgtest/cases/catalog/t/rewrite_nested_views.test
+  h_d52e93c5978515 2-12
+tests/pgtest/cases/catalog/t/view_write_events.test
+  h_d52e93c5978515 11
+tests/pgtest/cases/catalog/t/view_write_projection.test
+  h_d52e93c5978515 2-21
+tests/pgtest/cases/ddl/r/create_rule_unsupported.result
+  h_d52e93c5978515 1-8,11-14
+tests/pgtest/cases/ddl/r/rule_trigger_view.result
+  h_d52e93c5978515 6-12
+tests/pgtest/cases/ddl/r/trigger_generated_images.result
+  h_d52e93c5978515 2,8
+tests/pgtest/cases/ddl/r/trigger_row_suppression_order.result
+  h_d52e93c5978515 12-13,18-23
+tests/pgtest/cases/ddl/r/trigger_view_also.result
+  h_d52e93c5978515 12-13
+tests/pgtest/cases/ddl/r/view_rule.result
+  h_d52e93c5978515 17
+tests/pgtest/cases/ddl/r/view_update_join_subquery.result
+  h_d52e93c5978515 2-4,8-11
+tests/pgtest/cases/ddl/r/view_update_rule.result
+  h_d52e93c5978515 9-10,14-15
+tests/pgtest/cases/ddl/t/create_rule_unsupported.test
+  h_d52e93c5978515 2-6,8,10-11,13-14,16,18-23,26-53
+tests/pgtest/cases/ddl/t/rule_trigger_view.test
+  h_d52e93c5978515 24,26,28,35-36,38
+tests/pgtest/cases/ddl/t/trigger_deferred_batch.test
+  h_d52e93c5978515 26,29,34,39,42
+tests/pgtest/cases/ddl/t/trigger_generated_images.test
+  h_d52e93c5978515 3,14-19
+tests/pgtest/cases/ddl/t/trigger_view_also.test
+  h_d52e93c5978515 22
+tests/pgtest/cases/ddl/t/trigger_view_also_update.test
+  h_d52e93c5978515 23,29-32
+tests/pgtest/cases/ddl/t/view_rule.test
+  h_d52e93c5978515 4
+tests/pgtest/cases/ddl/t/view_update_join_subquery.test
+  h_d52e93c5978515 10
+tests/pgtest/cases/ddl/t/view_update_rule.test
+  h_d52e93c5978515 7,16,26,30-32
+tests/pgtest/cases/dml/t/joined_view_update.test
+  h_d52e93c5978515 8-9
+tests/pgtest/cases/recovery/r/generated_rule.result
+  h_d52e93c5978515 3
+tests/pgtest/cases/recovery/t/generated_rule.test
+  h_d52e93c5978515 4,6,17
+tests/pgtest/cases/transaction/t/simple_batch.test
+  h_d52e93c5978515 10-30
+tests/pgtest/protocol_test.go
+  h_d52e93c5978515 1863,1879-1890,1898-1902,1906-1907
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "749614352298ec3868e3a1eb9033f0a1dc521bd4",
+  "prompts": {},
+  "humans": {
+    "h_d52e93c5978515": {
+      "author": "文田 <wentian@U-QLPQTXHR-0107.local>"
+    }
+  }
+}

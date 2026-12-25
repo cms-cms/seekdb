@@ -1,0 +1,16 @@
+rust/sql/src/session/ddl/routine/signature.rs
+  h_d52e93c5978515 331-333,373-375,417
+tests/pgtest/cases/dml/t/random_stream_builtins.test
+  h_d52e93c5978515 80
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "90065f39d11929d47ba6fd7005969ef1a00ada36",
+  "prompts": {},
+  "humans": {
+    "h_d52e93c5978515": {
+      "author": "文田 <wentian@U-QLPQTXHR-0107.local>"
+    }
+  }
+}
