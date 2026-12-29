@@ -1,0 +1,18 @@
+rust/optimizer/src/physical_planner/query/product.rs
+  h_d52e93c5978515 205-208
+rust/sql/src/diagnostic.rs
+  h_d52e93c5978515 880-887,890
+rust/sql/src/session/explain/physical/expressions.rs
+  h_d52e93c5978515 542-547,550-566,595-596,598,897
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "cc74d40a47e71e82fbca1515b4f624e6bab915b9",
+  "prompts": {},
+  "humans": {
+    "h_d52e93c5978515": {
+      "author": "文田 <wentian@U-QLPQTXHR-0107.local>"
+    }
+  }
+}
