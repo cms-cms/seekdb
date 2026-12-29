@@ -1,0 +1,23 @@
+rust/sql-types/src/postgres/range.rs
+  s_1cf06bdfcc14e6::t_f123929542d99f 60-65,86-92,98-99,101-106,108,111-112,114,116-117,119,122-126,128-135,137,139-140,142-146,148-149,151-155
+rust/values/src/array.rs
+  s_1cf06bdfcc14e6::t_33e69270fd4123 23-36,107,118,120-123
+rust/values/src/text_output.rs
+  s_1cf06bdfcc14e6::t_c7537cd53a86f9 70-117
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "013aca0088ea5117246e12dc96c502d2e4ab92a1",
+  "prompts": {},
+  "sessions": {
+    "s_1cf06bdfcc14e6": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "2b151439-4996-4299-b4dc-fdd22e783067",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": "文田 <wentian@U-QLPQTXHR-0107.local>"
+    }
+  }
+}
