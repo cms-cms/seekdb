@@ -1,0 +1,57 @@
+rust/optimizer/src/physical_planner/builder/expression.rs
+  s_52974b410bf05e::t_ceed84ba469446 361,476,478
+rust/optimizer/src/physical_planner/query/product.rs
+  s_52974b410bf05e::t_69b0e554e86281 22,165,230
+rust/physical-expr/src/evaluate.rs
+  s_52974b410bf05e::t_e80ce6002e1448 773
+rust/physical-expr/src/expression.rs
+  s_52974b410bf05e::t_e46ec85d1c3e28 134,281
+rust/sql/src/session/explain/physical.rs
+  s_52974b410bf05e::t_65af5d2db9f42a 1474-1477,1858,2687-2691,2715-2722,2995
+rust/sql/src/session/explain/physical/expressions.rs
+  s_52974b410bf05e::t_227bcfe0f623f0 656-663,900,1140-1147,1165
+rust/sql/src/session/explain/physical/subplan.rs
+  s_52974b410bf05e::t_5058e242fd5edd 213,400,412
+rust/variable-types/src/settings.rs
+  s_52974b410bf05e::t_af88160f430cef 214
+tests/pgtest/cases/ddl/r/range_semantics.result
+  s_52974b410bf05e::t_c9ba42a0f15d31 81-82
+tests/pgtest/cases/ddl/r/rangetypes.result
+  s_52974b410bf05e::t_2ef27a31b840ef 566,569,572,575,578,581,584,587,590,593,596,602,605
+tests/pgtest/cases/ddl/t/enum.test
+  s_52974b410bf05e::t_fc6796095fba17 6-7,12
+tests/pgtest/cases/ddl/t/range_index_scan.test
+  s_52974b410bf05e::t_147f44b42f6e58 14-15
+tests/pgtest/cases/ddl/t/range_semantics.test
+  s_52974b410bf05e::t_68f32d790128fc 155-160
+tests/pgtest/cases/dml/r/cte_product_filter.result
+  s_52974b410bf05e::t_2f104bec4a0b95 3,5
+tests/pgtest/cases/dml/r/cte_scan_paths.result
+  s_52974b410bf05e::t_27528f272abf93 3,6
+tests/pgtest/cases/dml/r/derived_scalar_reuse.result
+  s_52974b410bf05e::t_0bcc367e30137d 6,9,29,34
+tests/pgtest/cases/dml/r/oid8.result
+  s_52974b410bf05e::t_5709b0775c7d4b 72,75-84
+tests/pgtest/cases/dml/r/series_distinct.result
+  s_52974b410bf05e::t_c2ebdfe8db8d87 3,6,8-15
+tests/pgtest/cases/dml/t/bit.test
+  s_52974b410bf05e::t_ce324c934a02f9 17
+tests/pgtest/cases/settings/t/unsupported_options.test
+  s_52974b410bf05e::t_54df12c3455265 11-12,20
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "aec0f3f1deb9664648d819b9e3c3bfcf708ea3d7",
+  "prompts": {},
+  "sessions": {
+    "s_52974b410bf05e": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "b1ce8efd-bc28-437c-8736-cf8c95762e6e",
+        "model": "gemini-helium-high"
+      },
+      "human_author": "文田 <wentian@U-QLPQTXHR-0107.local>"
+    }
+  }
+}
