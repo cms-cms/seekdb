@@ -1,0 +1,26 @@
+rust/row-format/src/keys.rs
+  h_d52e93c5978515 475
+rust/row-format/src/keys/component.rs
+  h_d52e93c5978515 66-72,83,131,282
+rust/row-format/src/keys/component/array.rs
+  h_d52e93c5978515 84-86,232-234,296-297,319,376
+rust/row-format/src/keys/component/numeric_range.rs
+  h_d52e93c5978515 54-57,96-100,124
+rust/sql/tests/ranges.rs
+  h_d52e93c5978515 54-77
+tests/pgtest/cases/ddl/r/range_index_scan.result
+  h_d52e93c5978515 22-29
+tests/pgtest/cases/ddl/t/range_index_scan.test
+  h_d52e93c5978515 32-52
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "1e7a064a16ff4f8041ea421792082de4a1b2bebe",
+  "prompts": {},
+  "humans": {
+    "h_d52e93c5978515": {
+      "author": "文田 <wentian@U-QLPQTXHR-0107.local>"
+    }
+  }
+}
