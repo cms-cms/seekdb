@@ -1,0 +1,25 @@
+rust/server/src/postgres/types.rs
+  s_1cf06bdfcc14e6::t_075bd474af4d8d 171-178
+rust/sql-function/src/builtins/cast.rs
+  s_1cf06bdfcc14e6::t_ef101966cc1b14 372-378,387,390
+rust/sql-types/src/sql_type/info.rs
+  s_1cf06bdfcc14e6::t_12a92b6bea3638 328-336
+rust/sql/src/session.rs
+  s_1cf06bdfcc14e6::t_9f72395696d343 103,111
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "64198ed9a061d32e1d14bec8594273e2418b2ee3",
+  "prompts": {},
+  "sessions": {
+    "s_1cf06bdfcc14e6": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "2b151439-4996-4299-b4dc-fdd22e783067",
+        "model": "gemini-helium-high"
+      },
+      "human_author": "文田 <wentian@U-QLPQTXHR-0107.local>"
+    }
+  }
+}
