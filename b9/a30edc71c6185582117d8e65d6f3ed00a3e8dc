@@ -1,0 +1,23 @@
+rust/sql/tests/ranges.rs
+  s_6e573b2ada4587::t_712ec8dfcbf07e 129-163
+tests/pgtest/cases/ddl/r/range_semantics.result
+  s_6e573b2ada4587::t_98a20a1e7c2966 50-55
+tests/pgtest/cases/ddl/t/range_semantics.test
+  s_6e573b2ada4587::t_d51e9b0cd1da4d 75-84
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "b9a30edc71c6185582117d8e65d6f3ed00a3e8dc",
+  "prompts": {},
+  "sessions": {
+    "s_6e573b2ada4587": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "dc01c18d-bfb4-4a34-adf5-f47be0b65237",
+        "model": "gemini-4-carbon-medium"
+      },
+      "human_author": "文田 <wentian@U-QLPQTXHR-0107.local>"
+    }
+  }
+}
