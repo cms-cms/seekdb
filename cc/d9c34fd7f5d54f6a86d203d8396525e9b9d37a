@@ -1,0 +1,18 @@
+rust/catalog/src/resolve/deparse.rs
+  h_d52e93c5978515 584,608
+tests/pgtest/cases/ddl/r/view_record_fields.result
+  h_d52e93c5978515 8-9
+tests/pgtest/cases/ddl/t/view_record_fields.test
+  h_d52e93c5978515 11-15
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "ccd9c34fd7f5d54f6a86d203d8396525e9b9d37a",
+  "prompts": {},
+  "humans": {
+    "h_d52e93c5978515": {
+      "author": "文田 <wentian@U-QLPQTXHR-0107.local>"
+    }
+  }
+}
