@@ -1,0 +1,20 @@
+rust/sql/src/select/range.rs
+  h_d52e93c5978515 165-176,178-180
+rust/sql/tests/ranges.rs
+  h_d52e93c5978515 101-122
+tests/pgtest/cases/ddl/r/range_semantics.result
+  h_d52e93c5978515 75-80
+tests/pgtest/cases/ddl/t/range_semantics.test
+  h_d52e93c5978515 141-154
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "cc1014842a620ba3213248e5cfe5175267227feb",
+  "prompts": {},
+  "humans": {
+    "h_d52e93c5978515": {
+      "author": "文田 <wentian@U-QLPQTXHR-0107.local>"
+    }
+  }
+}
