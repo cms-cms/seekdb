@@ -1,0 +1,33 @@
+rust/sql/src/session/copy.rs
+  s_1cf06bdfcc14e6::t_be136bb8652f90 591,617,682
+rust/sql/src/session/copy/binary.rs
+  s_6e573b2ada4587::t_43167fb4e65973 110
+rust/sql/src/session/copy/options.rs
+  s_1cf06bdfcc14e6::t_7960f42215b13c 17,89,247
+rust/sql/src/session/copy/text.rs
+  s_1cf06bdfcc14e6::t_252e68a8de420e 217,228-234,296,401-402,417-420
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "6173afde444b6212156ea1b499755069738b4a47",
+  "prompts": {},
+  "sessions": {
+    "s_1cf06bdfcc14e6": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "2b151439-4996-4299-b4dc-fdd22e783067",
+        "model": "gemini-helium-high"
+      },
+      "human_author": "文田 <wentian@U-QLPQTXHR-0107.local>"
+    },
+    "s_6e573b2ada4587": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "dc01c18d-bfb4-4a34-adf5-f47be0b65237",
+        "model": "gemini-4-carbon-medium"
+      },
+      "human_author": "文田 <wentian@U-QLPQTXHR-0107.local>"
+    }
+  }
+}
