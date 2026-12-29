@@ -1,0 +1,26 @@
+rust/physical-expr/src/record.rs
+  h_d52e93c5978515 258,274-283
+rust/sql/src/rows/write.rs
+  h_d52e93c5978515 300
+rust/sql/src/session/ddl/routine/record.rs
+  h_d52e93c5978515 150
+rust/sql/src/session/functions.rs
+  h_d52e93c5978515 1091
+rust/sql/tests/ranges.rs
+  h_d52e93c5978515 144-195
+tests/pgtest/cases/ddl/r/range_semantics.result
+  h_d52e93c5978515 58-61
+tests/pgtest/cases/ddl/t/range_semantics.test
+  h_d52e93c5978515 92-111
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "bedc087d9a3cc2bd14b19c65d519412d0eafcff3",
+  "prompts": {},
+  "humans": {
+    "h_d52e93c5978515": {
+      "author": "文田 <wentian@U-QLPQTXHR-0107.local>"
+    }
+  }
+}
