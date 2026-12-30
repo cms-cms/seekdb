@@ -1,0 +1,50 @@
+rust/binding/src/overload.rs
+  h_d52e93c5978515 573,602
+rust/binding/src/state.rs
+  h_d52e93c5978515 28-29,36,44-45
+rust/binding/src/temporal.rs
+  h_d52e93c5978515 31
+rust/catalog/src/resolve/declaration.rs
+  h_d52e93c5978515 167-170
+rust/catalog/src/resolve/deparse.rs
+  h_d52e93c5978515 2231
+rust/server/tests/ddl_ranges.rs
+  h_d52e93c5978515 100,116-135
+rust/sql-function/src/builtins/ranges.rs
+  h_d52e93c5978515 22
+rust/sql-function/src/builtins/ranges/operators.rs
+  h_d52e93c5978515 263-271,284-285
+rust/sql-function/src/lib.rs
+  h_d52e93c5978515 31
+rust/sql-types/src/sql_type/info.rs
+  h_d52e93c5978515 196,235-238,241-246,333,336-341
+rust/sql-types/src/sql_type/stored.rs
+  h_d52e93c5978515 79-80,112,160,165,199
+rust/sql/src/select.rs
+  h_d52e93c5978515 108-113,605
+rust/sql/src/session.rs
+  h_d52e93c5978515 200
+rust/sql/src/session/functions.rs
+  h_d52e93c5978515 1038-1051,1053-1057
+rust/sql/src/session/write.rs
+  h_d52e93c5978515 683-688,860,969
+rust/sql/src/temporal.rs
+  h_d52e93c5978515 170,181
+rust/sql/tests/ranges.rs
+  h_d52e93c5978515 353
+tests/pgtest/cases/ddl/r/range_semantics.result
+  h_d52e93c5978515 97-107
+tests/pgtest/cases/ddl/t/range_semantics.test
+  h_d52e93c5978515 189-198,201-218
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "f7b0628d28c631ef2ed31d15eae1317ce74ae221",
+  "prompts": {},
+  "humans": {
+    "h_d52e93c5978515": {
+      "author": "文田 <wentian@U-QLPQTXHR-0107.local>"
+    }
+  }
+}
