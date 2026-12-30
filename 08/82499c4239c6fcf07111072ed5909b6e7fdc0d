@@ -1,0 +1,25 @@
+rust/catalog/src/resolve/deparse.rs
+  s_52974b410bf05e::t_de49925a884b3b 2234-2238
+rust/values/src/text_output.rs
+  s_52974b410bf05e::t_2ea6a6b3882119 106
+tests/pgtest/cases/ddl/r/range_semantics.result
+  s_52974b410bf05e::t_9a581daf26a81a 58-59
+tests/pgtest/cases/ddl/t/range_index_scan.test
+  s_52974b410bf05e::t_daaddf36fdbe6e 83-101
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "0882499c4239c6fcf07111072ed5909b6e7fdc0d",
+  "prompts": {},
+  "sessions": {
+    "s_52974b410bf05e": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "b1ce8efd-bc28-437c-8736-cf8c95762e6e",
+        "model": "gemini-helium-high"
+      },
+      "human_author": "文田 <wentian@U-QLPQTXHR-0107.local>"
+    }
+  }
+}
