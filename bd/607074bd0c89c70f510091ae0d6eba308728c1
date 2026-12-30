@@ -1,0 +1,24 @@
+rust/sql/src/session/write/conflict.rs
+  s_11351a0f294d0e::t_32f926bd58bb02 17,237,495-500,502
+  s_11351a0f294d0e::t_4de9ecf21d2600 234-236,238-243,245,307
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "bd607074bd0c89c70f510091ae0d6eba308728c1",
+  "prompts": {},
+  "sessions": {
+    "s_11351a0f294d0e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a263b7-c404-7532-98d2-145214bafaa2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "文田 <wentian@U-QLPQTXHR-0107.local>"
+    }
+  },
+  "trace_turns": {
+    "t_32f926bd58bb02": 252,
+    "t_4de9ecf21d2600": 252
+  }
+}
