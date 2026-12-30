@@ -1,0 +1,23 @@
+tests/pgtest/cases/ddl/r/range_semantics.result
+  s_11351a0f294d0e::t_963fdf421ea082 101-103
+tests/pgtest/cases/ddl/t/range_semantics.test
+  s_11351a0f294d0e::t_963fdf421ea082 198-204
+rust/sql/src/session/functions.rs
+  s_11351a0f294d0e::t_c41467fa30ea5d 1068-1071
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "91a3fb4510fc7d2dbb0521b36826933ecf0deb26",
+  "prompts": {},
+  "sessions": {
+    "s_11351a0f294d0e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a263b7-c404-7532-98d2-145214bafaa2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": null
+    }
+  }
+}
