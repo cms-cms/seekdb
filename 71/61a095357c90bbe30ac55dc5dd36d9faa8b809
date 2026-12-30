@@ -1,0 +1,22 @@
+rust/ddl/src/expressions.rs
+  s_11351a0f294d0e::t_d155a1842f9599 40
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "7161a095357c90bbe30ac55dc5dd36d9faa8b809",
+  "prompts": {},
+  "sessions": {
+    "s_11351a0f294d0e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a263b7-c404-7532-98d2-145214bafaa2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "文田 <wentian@U-QLPQTXHR-0107.local>"
+    }
+  },
+  "trace_turns": {
+    "t_d155a1842f9599": 250
+  }
+}
