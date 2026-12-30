@@ -1,0 +1,38 @@
+rust/binding/src/overload.rs
+  h_d52e93c5978515 568-573,578
+rust/binding/src/state.rs
+  h_d52e93c5978515 33-40
+rust/binding/src/temporal.rs
+  h_d52e93c5978515 31
+rust/catalog/src/resolve/deparse.rs
+  h_d52e93c5978515 2231,2233-2242
+rust/server/tests/ddl_ranges.rs
+  h_d52e93c5978515 98-115
+rust/sql/src/session/write/conflict.rs
+  h_d52e93c5978515 441,464,496
+rust/sql/src/temporal.rs
+  h_d52e93c5978515 170,175-185
+tests/pgtest/cases/ddl/r/range_semantics.result
+  h_d52e93c5978515 85-96
+tests/pgtest/cases/ddl/t/range_semantics.test
+  h_d52e93c5978515 170-190
+tests/pgtest/cases/dml/r/conflict_expression.result
+  h_d52e93c5978515 23-24
+tests/pgtest/cases/dml/r/partial_conflict.result
+  h_d52e93c5978515 15-18
+tests/pgtest/cases/dml/t/conflict_expression.test
+  h_d52e93c5978515 51-57
+tests/pgtest/cases/dml/t/partial_conflict.test
+  h_d52e93c5978515 40-55
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "584c91883e70e5547af6fd1906beca345a1b4517",
+  "prompts": {},
+  "humans": {
+    "h_d52e93c5978515": {
+      "author": "文田 <wentian@U-QLPQTXHR-0107.local>"
+    }
+  }
+}
